@@ -1,0 +1,6 @@
+neo4j>=5.0.0
+pandas>=2.0.0
+rapidfuzz>=3.0.0
+streamlit>=1.30.0
+streamlit-agraph>=0.0.45
+pyvis>=0.3.2
