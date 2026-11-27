@@ -1,12 +1,15 @@
 """Bulk-load processed CSVs into Neo4j using constraints and batched MERGE."""
 
 from __future__ import annotations
+from dotenv import load_dotenv
 
 import os
 from pathlib import Path
 
 import pandas as pd
 from neo4j import GraphDatabase, RoutingControl
+
+load_dotenv()
 
 DATA_DIR = Path("data/processed")
 CONSTRAINTS_PATH = Path("cypher/schema_constraints.cypher")

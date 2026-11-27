@@ -7,334 +7,334 @@ DrugClass,Salicylates,Stomach Ulcer,Salicylates irritate the gastric lining and 
 DrugClass,Platelet aggregation inhibitors,Stomach Ulcer,Antiplatelet agents increase the risk of severe gastrointestinal bleeding.
 DrugClass,Angiotensin Converting Enzyme Inhibitors,Pregnancy,ACE inhibitors carry fetal toxicity risk during pregnancy.
 DrugClass,Sulfonylureas,Liver Disease,Impaired hepatic metabolism increases severe hypoglycemia risk.
-Drug,indomethacin,Alcohol Use,Severe interaction with alcohol.
-Drug,methoxsalen,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,ziprasidone,Alcohol Use,Severe interaction with alcohol.
+Drug,sertraline,Alcohol Use,Severe interaction with alcohol.
+Drug,glipizide,Alcohol Use,Severe interaction with alcohol.
+Drug,nortriptyline,Alcohol Use,Severe interaction with alcohol.
+Drug,sufentanil,Alcohol Use,Severe interaction with alcohol.
+Drug,levorphanol,Alcohol Use,Severe interaction with alcohol.
+Drug,benzphetamine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,benzphetamine,Alcohol Use,Severe interaction with alcohol.
+Drug,tranylcypromine,Alcohol Use,Severe interaction with alcohol.
 Drug,trospium,Alcohol Use,Severe interaction with alcohol.
-Drug,acetohydroxamic acid,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,miglitol,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorambucil,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,suvorexant,Alcohol Use,Severe interaction with alcohol.
-Drug,cyclophosphamide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,ketamine,Alcohol Use,Severe interaction with alcohol.
-Drug,brompheniramine,Alcohol Use,Severe interaction with alcohol.
-Drug,bisoprolol,Alcohol Use,Severe interaction with alcohol.
-Drug,phentermine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,phentermine,Alcohol Use,Severe interaction with alcohol.
-Drug,guanabenz,Alcohol Use,Severe interaction with alcohol.
-Drug,meloxicam,Alcohol Use,Severe interaction with alcohol.
-Drug,aliskiren,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,ivermectin,Alcohol Use,Severe interaction with alcohol.
-Drug,fentanyl,Alcohol Use,Severe interaction with alcohol.
-Drug,oxazepam,Alcohol Use,Severe interaction with alcohol.
-Drug,piroxicam,Alcohol Use,Severe interaction with alcohol.
-Drug,lurasidone,Alcohol Use,Severe interaction with alcohol.
-Drug,terazosin,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorthalidone,Alcohol Use,Severe interaction with alcohol.
-Drug,metoclopramide,Alcohol Use,Severe interaction with alcohol.
-Drug,guanfacine,Alcohol Use,Severe interaction with alcohol.
-Drug,oxybutynin,Alcohol Use,Severe interaction with alcohol.
-Drug,empagliflozin,Alcohol Use,Severe interaction with alcohol.
-Drug,desvenlafaxine,Alcohol Use,Severe interaction with alcohol.
+Drug,rosiglitazone,Alcohol Use,Severe interaction with alcohol.
+Drug,clevidipine,Alcohol Use,Severe interaction with alcohol.
+Drug,mycophenolate mofetil,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,zonisamide,Alcohol Use,Severe interaction with alcohol.
+Drug,dexchlorpheniramine maleate,Alcohol Use,Severe interaction with alcohol.
 Drug,zaleplon,Alcohol Use,Severe interaction with alcohol.
-Drug,quazepam,Alcohol Use,Severe interaction with alcohol.
-Drug,timolol,Alcohol Use,Severe interaction with alcohol.
+Drug,zolpidem,Alcohol Use,Severe interaction with alcohol.
+Drug,oxazepam,Alcohol Use,Severe interaction with alcohol.
+Drug,quinapril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,saxagliptin,Alcohol Use,Severe interaction with alcohol.
 Drug,mefenamic acid,Alcohol Use,Severe interaction with alcohol.
-Drug,irbesartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,quetiapine,Alcohol Use,Severe interaction with alcohol.
-Drug,spironolactone,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen,Alcohol Use,Severe interaction with alcohol.
-Drug,buprenorphine,Alcohol Use,Severe interaction with alcohol.
-Drug,perphenazine,Alcohol Use,Severe interaction with alcohol.
-Drug,lamotrigine,Alcohol Use,Severe interaction with alcohol.
-Drug,zolmitriptan,Alcohol Use,Severe interaction with alcohol.
-Drug,lisinopril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,pentobarbital,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,pentobarbital,Alcohol Use,Severe interaction with alcohol.
+Drug,amoxapine,Alcohol Use,Severe interaction with alcohol.
 Drug,levetiracetam,Alcohol Use,Severe interaction with alcohol.
-Drug,sitagliptin,Alcohol Use,Severe interaction with alcohol.
-Drug,fluvastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,fluvastatin,Alcohol Use,Severe interaction with alcohol.
-Drug,fluorouracil,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,abacavir,Alcohol Use,Severe interaction with alcohol.
-Drug,doxylamine,Alcohol Use,Severe interaction with alcohol.
-Drug,trazodone,Alcohol Use,Severe interaction with alcohol.
+Drug,desvenlafaxine,Alcohol Use,Severe interaction with alcohol.
+Drug,phenobarbital,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,phenobarbital,Alcohol Use,Severe interaction with alcohol.
+Drug,atenolol,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,atenolol,Alcohol Use,Severe interaction with alcohol.
+Drug,lixisenatide,Alcohol Use,Severe interaction with alcohol.
+Drug,dimenhydrinate,Alcohol Use,Severe interaction with alcohol.
+Drug,pindolol,Alcohol Use,Severe interaction with alcohol.
+Drug,cyproheptadine,Alcohol Use,Severe interaction with alcohol.
+Drug,azilsartan medoxomil,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,azilsartan medoxomil,Alcohol Use,Severe interaction with alcohol.
+Drug,chlordiazepoxide,Alcohol Use,Severe interaction with alcohol.
+Drug,alogliptin,Alcohol Use,Severe interaction with alcohol.
+Drug,irbesartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,desipramine,Alcohol Use,Severe interaction with alcohol.
+Drug,propranolol,Alcohol Use,Severe interaction with alcohol.
+Drug,lisinopril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
 Drug,triazolam,Pregnancy,Pregnancy Category X: evidence of fetal risk.
 Drug,triazolam,Alcohol Use,Severe interaction with alcohol.
-Drug,sufentanil,Alcohol Use,Severe interaction with alcohol.
+Drug,acarbose,Alcohol Use,Severe interaction with alcohol.
+Drug,nebivolol,Alcohol Use,Severe interaction with alcohol.
+Drug,brexpiprazole,Alcohol Use,Severe interaction with alcohol.
+Drug,cetirizine,Alcohol Use,Severe interaction with alcohol.
+Drug,codeine,Alcohol Use,Severe interaction with alcohol.
+Drug,orphenadrine,Alcohol Use,Severe interaction with alcohol.
+Drug,hydromorphone,Alcohol Use,Severe interaction with alcohol.
+Drug,oxcarbazepine,Alcohol Use,Severe interaction with alcohol.
+Drug,olopatadine,Alcohol Use,Severe interaction with alcohol.
+Drug,lorazepam,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,lorazepam,Alcohol Use,Severe interaction with alcohol.
+Drug,clonazepam,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,clonazepam,Alcohol Use,Severe interaction with alcohol.
+Drug,vincristine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,metformin,Alcohol Use,Severe interaction with alcohol.
+Drug,tolmetin,Alcohol Use,Severe interaction with alcohol.
+Drug,enalapril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,clemastine,Alcohol Use,Severe interaction with alcohol.
+Drug,tiagabine,Alcohol Use,Severe interaction with alcohol.
+Drug,etoposide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,nitroglycerin,Alcohol Use,Severe interaction with alcohol.
+Drug,hydroxyurea,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,nadolol,Alcohol Use,Severe interaction with alcohol.
+Drug,tramadol,Alcohol Use,Severe interaction with alcohol.
+Drug,tigecycline,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,verapamil,Alcohol Use,Severe interaction with alcohol.
+Drug,metolazone,Alcohol Use,Severe interaction with alcohol.
+Drug,fluvastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,fluvastatin,Alcohol Use,Severe interaction with alcohol.
+Drug,ifosfamide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,ifosfamide,Alcohol Use,Severe interaction with alcohol.
+Drug,asenapine,Alcohol Use,Severe interaction with alcohol.
+Drug,fluoxetine,Alcohol Use,Severe interaction with alcohol.
+Drug,labetalol,Alcohol Use,Severe interaction with alcohol.
+Drug,imipramine,Alcohol Use,Severe interaction with alcohol.
+Drug,temazepam,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,temazepam,Alcohol Use,Severe interaction with alcohol.
+Drug,sitagliptin,Alcohol Use,Severe interaction with alcohol.
+Drug,ramelteon,Alcohol Use,Severe interaction with alcohol.
+Drug,benazepril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,benazepril,Alcohol Use,Severe interaction with alcohol.
+Drug,suvorexant,Alcohol Use,Severe interaction with alcohol.
+Drug,olmesartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,tolterodine,Alcohol Use,Severe interaction with alcohol.
 Drug,promethazine,Alcohol Use,Severe interaction with alcohol.
-Drug,propranolol,Alcohol Use,Severe interaction with alcohol.
-Drug,azelastine,Alcohol Use,Severe interaction with alcohol.
-Drug,paroxetine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,paroxetine,Alcohol Use,Severe interaction with alcohol.
+Drug,selegiline,Alcohol Use,Severe interaction with alcohol.
+Drug,fosinopril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,captopril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,terazosin,Alcohol Use,Severe interaction with alcohol.
 Drug,duloxetine,Alcohol Use,Severe interaction with alcohol.
-Drug,clonidine,Alcohol Use,Severe interaction with alcohol.
-Drug,trandolapril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,citalopram,Alcohol Use,Severe interaction with alcohol.
+Drug,oxaprozin,Alcohol Use,Severe interaction with alcohol.
+Drug,minocycline,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,gabapentin,Alcohol Use,Severe interaction with alcohol.
 Drug,fenoprofen,Pregnancy,Pregnancy Category D: evidence of fetal risk.
 Drug,fenoprofen,Alcohol Use,Severe interaction with alcohol.
-Drug,hydrocodone,Alcohol Use,Severe interaction with alcohol.
-Drug,minocycline,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,perampanel,Alcohol Use,Severe interaction with alcohol.
+Drug,metronidazole,Alcohol Use,Severe interaction with alcohol.
+Drug,doxorubicin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,nateglinide,Alcohol Use,Severe interaction with alcohol.
+Drug,amobarbital,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,amobarbital,Alcohol Use,Severe interaction with alcohol.
+Drug,losartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,esmolol,Alcohol Use,Severe interaction with alcohol.
+Drug,hydroxyzine,Alcohol Use,Severe interaction with alcohol.
+Drug,pitavastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,pitavastatin,Alcohol Use,Severe interaction with alcohol.
+Drug,lamotrigine,Alcohol Use,Severe interaction with alcohol.
+Drug,repaglinide,Alcohol Use,Severe interaction with alcohol.
+Drug,lisdexamfetamine,Alcohol Use,Severe interaction with alcohol.
+Drug,acetohydroxamic acid,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,sildenafil,Alcohol Use,Severe interaction with alcohol.
+Drug,buprenorphine,Alcohol Use,Severe interaction with alcohol.
+Drug,topiramate,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,topiramate,Alcohol Use,Severe interaction with alcohol.
+Drug,choline magnesium trisalicylate,Alcohol Use,Severe interaction with alcohol.
+Drug,moexipril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,eszopiclone,Alcohol Use,Severe interaction with alcohol.
+Drug,clomipramine,Alcohol Use,Severe interaction with alcohol.
+Drug,valproic acid,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,valproic acid,Alcohol Use,Severe interaction with alcohol.
+Drug,efavirenz,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,efavirenz,Alcohol Use,Severe interaction with alcohol.
+Drug,ivermectin,Alcohol Use,Severe interaction with alcohol.
+Drug,doxazosin,Alcohol Use,Severe interaction with alcohol.
 Drug,ramipril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,metformin,Alcohol Use,Severe interaction with alcohol.
-Drug,orphenadrine,Alcohol Use,Severe interaction with alcohol.
+Drug,citalopram,Alcohol Use,Severe interaction with alcohol.
+Drug,orlistat,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,indapamide,Alcohol Use,Severe interaction with alcohol.
 Drug,valsartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,risperidone,Alcohol Use,Severe interaction with alcohol.
-Drug,hydromorphone,Alcohol Use,Severe interaction with alcohol.
-Drug,loperamide,Alcohol Use,Severe interaction with alcohol.
-Drug,buspirone,Alcohol Use,Severe interaction with alcohol.
-Drug,tramadol,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorothiazide,Alcohol Use,Severe interaction with alcohol.
-Drug,methylphenidate,Alcohol Use,Severe interaction with alcohol.
-Drug,methsuximide,Alcohol Use,Severe interaction with alcohol.
-Drug,hydrochlorothiazide,Alcohol Use,Severe interaction with alcohol.
-Drug,glyburide,Alcohol Use,Severe interaction with alcohol.
-Drug,cyproheptadine,Alcohol Use,Severe interaction with alcohol.
-Drug,desipramine,Alcohol Use,Severe interaction with alcohol.
-Drug,venlafaxine,Alcohol Use,Severe interaction with alcohol.
-Drug,ziprasidone,Alcohol Use,Severe interaction with alcohol.
-Drug,carvedilol,Alcohol Use,Severe interaction with alcohol.
-Drug,morphine,Alcohol Use,Severe interaction with alcohol.
-Drug,etoposide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,alprazolam,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,alprazolam,Alcohol Use,Severe interaction with alcohol.
-Drug,lomitapide,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,lomitapide,Alcohol Use,Severe interaction with alcohol.
-Drug,isocarboxazid,Alcohol Use,Severe interaction with alcohol.
-Drug,mercaptopurine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,ibuprofen,Alcohol Use,Severe interaction with alcohol.
-Drug,flurazepam,Alcohol Use,Severe interaction with alcohol.
-Drug,doxepin,Alcohol Use,Severe interaction with alcohol.
-Drug,nalbuphine,Alcohol Use,Severe interaction with alcohol.
-Drug,aripiprazole,Alcohol Use,Severe interaction with alcohol.
-Drug,levocetirizine,Alcohol Use,Severe interaction with alcohol.
-Drug,amiloride,Alcohol Use,Severe interaction with alcohol.
-Drug,carboplatin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,gentamicin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,carbamazepine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,carbamazepine,Alcohol Use,Severe interaction with alcohol.
-Drug,acarbose,Alcohol Use,Severe interaction with alcohol.
-Drug,olmesartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,chlorpheniramine,Alcohol Use,Severe interaction with alcohol.
-Drug,metolazone,Alcohol Use,Severe interaction with alcohol.
-Drug,olanzapine,Alcohol Use,Severe interaction with alcohol.
-Drug,meprobamate,Alcohol Use,Severe interaction with alcohol.
-Drug,perindopril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,estazolam,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,estazolam,Alcohol Use,Severe interaction with alcohol.
-Drug,zoledronic acid,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,zolpidem,Alcohol Use,Severe interaction with alcohol.
+Drug,acebutolol,Alcohol Use,Severe interaction with alcohol.
+Drug,butorphanol,Alcohol Use,Severe interaction with alcohol.
+Drug,ketamine,Alcohol Use,Severe interaction with alcohol.
+Drug,tetracycline,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,lurasidone,Alcohol Use,Severe interaction with alcohol.
+Drug,vilazodone,Alcohol Use,Severe interaction with alcohol.
+Drug,diclofenac,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,diclofenac,Alcohol Use,Severe interaction with alcohol.
+Drug,glimepiride,Alcohol Use,Severe interaction with alcohol.
+Drug,paroxetine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,paroxetine,Alcohol Use,Severe interaction with alcohol.
+Drug,carbinoxamine,Alcohol Use,Severe interaction with alcohol.
+Drug,trazodone,Alcohol Use,Severe interaction with alcohol.
+Drug,quetiapine,Alcohol Use,Severe interaction with alcohol.
+Drug,magnesium salicylate,Alcohol Use,Severe interaction with alcohol.
 Drug,midazolam,Pregnancy,Pregnancy Category D: evidence of fetal risk.
 Drug,midazolam,Alcohol Use,Severe interaction with alcohol.
 Drug,bendroflumethiazide,Alcohol Use,Severe interaction with alcohol.
-Drug,fluoxetine,Alcohol Use,Severe interaction with alcohol.
-Drug,mycophenolate mofetil,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,methadone,Alcohol Use,Severe interaction with alcohol.
-Drug,bromocriptine,Alcohol Use,Severe interaction with alcohol.
-Drug,olopatadine,Alcohol Use,Severe interaction with alcohol.
-Drug,mirtazapine,Alcohol Use,Severe interaction with alcohol.
-Drug,sildenafil,Alcohol Use,Severe interaction with alcohol.
-Drug,sulindac,Alcohol Use,Severe interaction with alcohol.
-Drug,simvastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,simvastatin,Alcohol Use,Severe interaction with alcohol.
-Drug,nimodipine,Alcohol Use,Severe interaction with alcohol.
-Drug,clomipramine,Alcohol Use,Severe interaction with alcohol.
-Drug,nitroglycerin,Alcohol Use,Severe interaction with alcohol.
-Drug,eszopiclone,Alcohol Use,Severe interaction with alcohol.
-Drug,glipizide,Alcohol Use,Severe interaction with alcohol.
-Drug,eprosartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,tadalafil,Alcohol Use,Severe interaction with alcohol.
-Drug,ramelteon,Alcohol Use,Severe interaction with alcohol.
-Drug,raloxifene,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,fluvoxamine,Alcohol Use,Severe interaction with alcohol.
-Drug,hydroxyzine,Alcohol Use,Severe interaction with alcohol.
-Drug,protriptyline,Alcohol Use,Severe interaction with alcohol.
-Drug,carbinoxamine,Alcohol Use,Severe interaction with alcohol.
-Drug,leflunomide,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,leflunomide,Alcohol Use,Severe interaction with alcohol.
-Drug,vigabatrin,Alcohol Use,Severe interaction with alcohol.
-Drug,vortioxetine,Alcohol Use,Severe interaction with alcohol.
-Drug,clonazepam,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,clonazepam,Alcohol Use,Severe interaction with alcohol.
-Drug,aspirin,Alcohol Use,Severe interaction with alcohol.
-Drug,nadolol,Alcohol Use,Severe interaction with alcohol.
-Drug,torasemide,Alcohol Use,Severe interaction with alcohol.
-Drug,linagliptin,Alcohol Use,Severe interaction with alcohol.
-Drug,lacosamide,Alcohol Use,Severe interaction with alcohol.
-Drug,tetracycline,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,thiothixene,Alcohol Use,Severe interaction with alcohol.
-Drug,topotecan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,lixisenatide,Alcohol Use,Severe interaction with alcohol.
 Drug,diethylpropion,Alcohol Use,Severe interaction with alcohol.
-Drug,clemastine,Alcohol Use,Severe interaction with alcohol.
-Drug,chloral hydrate,Alcohol Use,Severe interaction with alcohol.
-Drug,vinblastine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,orlistat,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,telmisartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,telmisartan,Alcohol Use,Severe interaction with alcohol.
-Drug,repaglinide,Alcohol Use,Severe interaction with alcohol.
-Drug,doxazosin,Alcohol Use,Severe interaction with alcohol.
-Drug,fosinopril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,erythromycin,Alcohol Use,Severe interaction with alcohol.
-Drug,rosiglitazone,Alcohol Use,Severe interaction with alcohol.
-Drug,thioridazine,Alcohol Use,Severe interaction with alcohol.
-Drug,etodolac,Alcohol Use,Severe interaction with alcohol.
-Drug,tiagabine,Alcohol Use,Severe interaction with alcohol.
-Drug,asenapine,Alcohol Use,Severe interaction with alcohol.
-Drug,prochlorperazine,Alcohol Use,Severe interaction with alcohol.
-Drug,doxorubicin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,penicillamine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,lovastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,lovastatin,Alcohol Use,Severe interaction with alcohol.
-Drug,captopril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,tolterodine,Alcohol Use,Severe interaction with alcohol.
-Drug,ethosuximide,Alcohol Use,Severe interaction with alcohol.
-Drug,loxapine,Alcohol Use,Severe interaction with alcohol.
-Drug,tranylcypromine,Alcohol Use,Severe interaction with alcohol.
-Drug,oxcarbazepine,Alcohol Use,Severe interaction with alcohol.
-Drug,levomilnacipran,Alcohol Use,Severe interaction with alcohol.
-Drug,meperidine,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorpromazine,Alcohol Use,Severe interaction with alcohol.
-Drug,pitavastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,pitavastatin,Alcohol Use,Severe interaction with alcohol.
-Drug,brivaracetam,Alcohol Use,Severe interaction with alcohol.
-Drug,amoxapine,Alcohol Use,Severe interaction with alcohol.
-Drug,furosemide,Alcohol Use,Severe interaction with alcohol.
-Drug,pentobarbital,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,pentobarbital,Alcohol Use,Severe interaction with alcohol.
-Drug,ketoprofen,Alcohol Use,Severe interaction with alcohol.
-Drug,zonisamide,Alcohol Use,Severe interaction with alcohol.
-Drug,tazarotene,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,dactinomycin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,acebutolol,Alcohol Use,Severe interaction with alcohol.
-Drug,doxycycline,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,doxycycline,Alcohol Use,Severe interaction with alcohol.
-Drug,dapagliflozin,Alcohol Use,Severe interaction with alcohol.
-Drug,brexpiprazole,Alcohol Use,Severe interaction with alcohol.
-Drug,ifosfamide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,ifosfamide,Alcohol Use,Severe interaction with alcohol.
-Drug,tigecycline,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,metoprolol,Alcohol Use,Severe interaction with alcohol.
-Drug,eplerenone,Alcohol Use,Severe interaction with alcohol.
-Drug,amitriptyline,Alcohol Use,Severe interaction with alcohol.
-Drug,oxaprozin,Alcohol Use,Severe interaction with alcohol.
-Drug,tobramycin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,clevidipine,Alcohol Use,Severe interaction with alcohol.
-Drug,phenelzine,Alcohol Use,Severe interaction with alcohol.
+Drug,doxylamine,Alcohol Use,Severe interaction with alcohol.
 Drug,thiotepa,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,cefotetan,Alcohol Use,Severe interaction with alcohol.
-Drug,diclofenac,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,diclofenac,Alcohol Use,Severe interaction with alcohol.
-Drug,trifluoperazine,Alcohol Use,Severe interaction with alcohol.
-Drug,perampanel,Alcohol Use,Severe interaction with alcohol.
-Drug,labetalol,Alcohol Use,Severe interaction with alcohol.
-Drug,choline magnesium trisalicylate,Alcohol Use,Severe interaction with alcohol.
-Drug,cetirizine,Alcohol Use,Severe interaction with alcohol.
-Drug,cyclobenzaprine,Alcohol Use,Severe interaction with alcohol.
-Drug,nateglinide,Alcohol Use,Severe interaction with alcohol.
-Drug,dihydroergotamine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,losartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,atorvastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,atorvastatin,Alcohol Use,Severe interaction with alcohol.
-Drug,paliperidone,Alcohol Use,Severe interaction with alcohol.
-Drug,indapamide,Alcohol Use,Severe interaction with alcohol.
-Drug,cimetidine,Alcohol Use,Severe interaction with alcohol.
-Drug,bupropion,Alcohol Use,Severe interaction with alcohol.
-Drug,vincristine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,betaxolol,Alcohol Use,Severe interaction with alcohol.
-Drug,enalapril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,acitretin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,acitretin,Alcohol Use,Severe interaction with alcohol.
-Drug,escitalopram,Alcohol Use,Severe interaction with alcohol.
-Drug,saxagliptin,Alcohol Use,Severe interaction with alcohol.
-Drug,magnesium salicylate,Alcohol Use,Severe interaction with alcohol.
-Drug,amobarbital,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,amobarbital,Alcohol Use,Severe interaction with alcohol.
-Drug,temazepam,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,temazepam,Alcohol Use,Severe interaction with alcohol.
-Drug,nefazodone,Alcohol Use,Severe interaction with alcohol.
-Drug,oxycodone,Alcohol Use,Severe interaction with alcohol.
-Drug,dexchlorpheniramine maleate,Alcohol Use,Severe interaction with alcohol.
-Drug,hyoscyamine,Alcohol Use,Severe interaction with alcohol.
-Drug,quinapril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,phendimetrazine,Alcohol Use,Severe interaction with alcohol.
-Drug,pindolol,Alcohol Use,Severe interaction with alcohol.
-Drug,diazepam,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,diazepam,Alcohol Use,Severe interaction with alcohol.
-Drug,nebivolol,Alcohol Use,Severe interaction with alcohol.
-Drug,pravastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,pravastatin,Alcohol Use,Severe interaction with alcohol.
-Drug,salsalate,Alcohol Use,Severe interaction with alcohol.
-Drug,topiramate,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,topiramate,Alcohol Use,Severe interaction with alcohol.
-Drug,nabumetone,Alcohol Use,Severe interaction with alcohol.
-Drug,naproxen,Alcohol Use,Severe interaction with alcohol.
-Drug,verapamil,Alcohol Use,Severe interaction with alcohol.
-Drug,lorazepam,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,lorazepam,Alcohol Use,Severe interaction with alcohol.
-Drug,dimenhydrinate,Alcohol Use,Severe interaction with alcohol.
-Drug,levorphanol,Alcohol Use,Severe interaction with alcohol.
-Drug,dexbrompheniramine,Alcohol Use,Severe interaction with alcohol.
-Drug,tapentadol,Alcohol Use,Severe interaction with alcohol.
-Drug,codeine,Alcohol Use,Severe interaction with alcohol.
-Drug,ergotamine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,phenytoin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,phenytoin,Alcohol Use,Severe interaction with alcohol.
-Drug,glimepiride,Alcohol Use,Severe interaction with alcohol.
-Drug,selegiline,Alcohol Use,Severe interaction with alcohol.
-Drug,canagliflozin,Alcohol Use,Severe interaction with alcohol.
-Drug,azilsartan medoxomil,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,azilsartan medoxomil,Alcohol Use,Severe interaction with alcohol.
-Drug,tolmetin,Alcohol Use,Severe interaction with alcohol.
-Drug,dextroamphetamine,Alcohol Use,Severe interaction with alcohol.
-Drug,moexipril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,butorphanol,Alcohol Use,Severe interaction with alcohol.
-Drug,cariprazine,Alcohol Use,Severe interaction with alcohol.
-Drug,iloperidone,Alcohol Use,Severe interaction with alcohol.
-Drug,vardenafil,Alcohol Use,Severe interaction with alcohol.
-Drug,efavirenz,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,efavirenz,Alcohol Use,Severe interaction with alcohol.
-Drug,alogliptin,Alcohol Use,Severe interaction with alcohol.
-Drug,chlordiazepoxide,Alcohol Use,Severe interaction with alcohol.
-Drug,gabapentin,Alcohol Use,Severe interaction with alcohol.
-Drug,amikacin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,avanafil,Alcohol Use,Severe interaction with alcohol.
-Drug,methotrexate,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,methotrexate,Alcohol Use,Severe interaction with alcohol.
-Drug,prazosin,Alcohol Use,Severe interaction with alcohol.
-Drug,hydroxyurea,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,nortriptyline,Alcohol Use,Severe interaction with alcohol.
-Drug,ketorolac,Alcohol Use,Severe interaction with alcohol.
-Drug,vilazodone,Alcohol Use,Severe interaction with alcohol.
-Drug,trimipramine,Alcohol Use,Severe interaction with alcohol.
+Drug,mercaptopurine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,loperamide,Alcohol Use,Severe interaction with alcohol.
+Drug,amitriptyline,Alcohol Use,Severe interaction with alcohol.
 Drug,alprostadil,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,primidone,Alcohol Use,Severe interaction with alcohol.
-Drug,esmolol,Alcohol Use,Severe interaction with alcohol.
-Drug,lisdexamfetamine,Alcohol Use,Severe interaction with alcohol.
-Drug,pioglitazone,Alcohol Use,Severe interaction with alcohol.
-Drug,isotretinoin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,isotretinoin,Alcohol Use,Severe interaction with alcohol.
+Drug,paliperidone,Alcohol Use,Severe interaction with alcohol.
+Drug,zoledronic acid,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,vortioxetine,Alcohol Use,Severe interaction with alcohol.
+Drug,levocetirizine,Alcohol Use,Severe interaction with alcohol.
+Drug,phendimetrazine,Alcohol Use,Severe interaction with alcohol.
+Drug,acetaminophen,Alcohol Use,Severe interaction with alcohol.
+Drug,avanafil,Alcohol Use,Severe interaction with alcohol.
+Drug,ethosuximide,Alcohol Use,Severe interaction with alcohol.
+Drug,chlorothiazide,Alcohol Use,Severe interaction with alcohol.
+Drug,fentanyl,Alcohol Use,Severe interaction with alcohol.
+Drug,morphine,Alcohol Use,Severe interaction with alcohol.
 Drug,rosuvastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
 Drug,rosuvastatin,Alcohol Use,Severe interaction with alcohol.
-Drug,niacin,Alcohol Use,Severe interaction with alcohol.
-Drug,alfentanil,Alcohol Use,Severe interaction with alcohol.
-Drug,benazepril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,benazepril,Alcohol Use,Severe interaction with alcohol.
-Drug,azathioprine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,benzphetamine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,benzphetamine,Alcohol Use,Severe interaction with alcohol.
-Drug,sertraline,Alcohol Use,Severe interaction with alcohol.
-Drug,phenobarbital,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,phenobarbital,Alcohol Use,Severe interaction with alcohol.
-Drug,valproic acid,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,valproic acid,Alcohol Use,Severe interaction with alcohol.
-Drug,metronidazole,Alcohol Use,Severe interaction with alcohol.
+Drug,chlorpheniramine,Alcohol Use,Severe interaction with alcohol.
+Drug,risperidone,Alcohol Use,Severe interaction with alcohol.
+Drug,methylphenidate,Alcohol Use,Severe interaction with alcohol.
+Drug,doxycycline,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,doxycycline,Alcohol Use,Severe interaction with alcohol.
+Drug,guanabenz,Alcohol Use,Severe interaction with alcohol.
+Drug,ergotamine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,bromocriptine,Alcohol Use,Severe interaction with alcohol.
+Drug,escitalopram,Alcohol Use,Severe interaction with alcohol.
+Drug,fluvoxamine,Alcohol Use,Severe interaction with alcohol.
+Drug,methotrexate,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,methotrexate,Alcohol Use,Severe interaction with alcohol.
+Drug,lovastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,lovastatin,Alcohol Use,Severe interaction with alcohol.
+Drug,eprosartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,naproxen,Alcohol Use,Severe interaction with alcohol.
+Drug,trimipramine,Alcohol Use,Severe interaction with alcohol.
+Drug,miglitol,Alcohol Use,Severe interaction with alcohol.
 Drug,amphetamine,Alcohol Use,Severe interaction with alcohol.
+Drug,cariprazine,Alcohol Use,Severe interaction with alcohol.
+Drug,estazolam,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,estazolam,Alcohol Use,Severe interaction with alcohol.
+Drug,phentermine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,phentermine,Alcohol Use,Severe interaction with alcohol.
+Drug,lacosamide,Alcohol Use,Severe interaction with alcohol.
+Drug,hyoscyamine,Alcohol Use,Severe interaction with alcohol.
+Drug,empagliflozin,Alcohol Use,Severe interaction with alcohol.
+Drug,metoprolol,Alcohol Use,Severe interaction with alcohol.
+Drug,thioridazine,Alcohol Use,Severe interaction with alcohol.
+Drug,buspirone,Alcohol Use,Severe interaction with alcohol.
+Drug,atorvastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,atorvastatin,Alcohol Use,Severe interaction with alcohol.
+Drug,diazepam,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,diazepam,Alcohol Use,Severe interaction with alcohol.
+Drug,ibuprofen,Alcohol Use,Severe interaction with alcohol.
+Drug,chlorpromazine,Alcohol Use,Severe interaction with alcohol.
+Drug,phenytoin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,phenytoin,Alcohol Use,Severe interaction with alcohol.
+Drug,cyclophosphamide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,cefotetan,Alcohol Use,Severe interaction with alcohol.
+Drug,flurazepam,Alcohol Use,Severe interaction with alcohol.
+Drug,torasemide,Alcohol Use,Severe interaction with alcohol.
+Drug,olanzapine,Alcohol Use,Severe interaction with alcohol.
+Drug,protriptyline,Alcohol Use,Severe interaction with alcohol.
+Drug,metoclopramide,Alcohol Use,Severe interaction with alcohol.
+Drug,venlafaxine,Alcohol Use,Severe interaction with alcohol.
+Drug,clonidine,Alcohol Use,Severe interaction with alcohol.
+Drug,linagliptin,Alcohol Use,Severe interaction with alcohol.
 Drug,oxymorphone,Alcohol Use,Severe interaction with alcohol.
+Drug,zolmitriptan,Alcohol Use,Severe interaction with alcohol.
+Drug,iloperidone,Alcohol Use,Severe interaction with alcohol.
+Drug,hydrochlorothiazide,Alcohol Use,Severe interaction with alcohol.
+Drug,chloral hydrate,Alcohol Use,Severe interaction with alcohol.
+Drug,meloxicam,Alcohol Use,Severe interaction with alcohol.
+Drug,vardenafil,Alcohol Use,Severe interaction with alcohol.
+Drug,nalbuphine,Alcohol Use,Severe interaction with alcohol.
+Drug,timolol,Alcohol Use,Severe interaction with alcohol.
+Drug,brompheniramine,Alcohol Use,Severe interaction with alcohol.
+Drug,cimetidine,Alcohol Use,Severe interaction with alcohol.
+Drug,meprobamate,Alcohol Use,Severe interaction with alcohol.
+Drug,nabumetone,Alcohol Use,Severe interaction with alcohol.
+Drug,perphenazine,Alcohol Use,Severe interaction with alcohol.
+Drug,salsalate,Alcohol Use,Severe interaction with alcohol.
+Drug,aripiprazole,Alcohol Use,Severe interaction with alcohol.
+Drug,carbamazepine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,carbamazepine,Alcohol Use,Severe interaction with alcohol.
+Drug,tobramycin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,gentamicin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,piroxicam,Alcohol Use,Severe interaction with alcohol.
+Drug,aspirin,Alcohol Use,Severe interaction with alcohol.
+Drug,carboplatin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,prochlorperazine,Alcohol Use,Severe interaction with alcohol.
+Drug,tapentadol,Alcohol Use,Severe interaction with alcohol.
+Drug,penicillamine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
 Drug,fludarabine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,pregabalin,Alcohol Use,Severe interaction with alcohol.
-Drug,flurbiprofen,Alcohol Use,Severe interaction with alcohol.
-Drug,imipramine,Alcohol Use,Severe interaction with alcohol.
-Drug,atenolol,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,atenolol,Alcohol Use,Severe interaction with alcohol.
 Drug,clozapine,Alcohol Use,Severe interaction with alcohol.
+Drug,azathioprine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,prazosin,Alcohol Use,Severe interaction with alcohol.
+Drug,methadone,Alcohol Use,Severe interaction with alcohol.
+Drug,ketorolac,Alcohol Use,Severe interaction with alcohol.
+Drug,tadalafil,Alcohol Use,Severe interaction with alcohol.
+Drug,isotretinoin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,isotretinoin,Alcohol Use,Severe interaction with alcohol.
+Drug,tazarotene,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,primidone,Alcohol Use,Severe interaction with alcohol.
+Drug,betaxolol,Alcohol Use,Severe interaction with alcohol.
+Drug,nimodipine,Alcohol Use,Severe interaction with alcohol.
+Drug,dextroamphetamine,Alcohol Use,Severe interaction with alcohol.
+Drug,lomitapide,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,lomitapide,Alcohol Use,Severe interaction with alcohol.
+Drug,chlorambucil,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,topotecan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,cyclobenzaprine,Alcohol Use,Severe interaction with alcohol.
+Drug,thiothixene,Alcohol Use,Severe interaction with alcohol.
+Drug,leflunomide,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,leflunomide,Alcohol Use,Severe interaction with alcohol.
+Drug,ketoprofen,Alcohol Use,Severe interaction with alcohol.
+Drug,oxybutynin,Alcohol Use,Severe interaction with alcohol.
+Drug,glyburide,Alcohol Use,Severe interaction with alcohol.
+Drug,chlorthalidone,Alcohol Use,Severe interaction with alcohol.
+Drug,bisoprolol,Alcohol Use,Severe interaction with alcohol.
+Drug,amiloride,Alcohol Use,Severe interaction with alcohol.
+Drug,fluorouracil,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,niacin,Alcohol Use,Severe interaction with alcohol.
+Drug,dihydroergotamine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,carvedilol,Alcohol Use,Severe interaction with alcohol.
+Drug,flurbiprofen,Alcohol Use,Severe interaction with alcohol.
+Drug,meperidine,Alcohol Use,Severe interaction with alcohol.
+Drug,abacavir,Alcohol Use,Severe interaction with alcohol.
+Drug,vigabatrin,Alcohol Use,Severe interaction with alcohol.
+Drug,methsuximide,Alcohol Use,Severe interaction with alcohol.
+Drug,methoxsalen,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,pioglitazone,Alcohol Use,Severe interaction with alcohol.
+Drug,mirtazapine,Alcohol Use,Severe interaction with alcohol.
+Drug,vinblastine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,trifluoperazine,Alcohol Use,Severe interaction with alcohol.
+Drug,raloxifene,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,bupropion,Alcohol Use,Severe interaction with alcohol.
+Drug,spironolactone,Alcohol Use,Severe interaction with alcohol.
+Drug,loxapine,Alcohol Use,Severe interaction with alcohol.
+Drug,alfentanil,Alcohol Use,Severe interaction with alcohol.
+Drug,pravastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,pravastatin,Alcohol Use,Severe interaction with alcohol.
+Drug,dapagliflozin,Alcohol Use,Severe interaction with alcohol.
+Drug,telmisartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,telmisartan,Alcohol Use,Severe interaction with alcohol.
+Drug,quazepam,Alcohol Use,Severe interaction with alcohol.
+Drug,oxycodone,Alcohol Use,Severe interaction with alcohol.
+Drug,furosemide,Alcohol Use,Severe interaction with alcohol.
+Drug,aliskiren,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,brivaracetam,Alcohol Use,Severe interaction with alcohol.
+Drug,azelastine,Alcohol Use,Severe interaction with alcohol.
+Drug,pregabalin,Alcohol Use,Severe interaction with alcohol.
+Drug,phenelzine,Alcohol Use,Severe interaction with alcohol.
+Drug,doxepin,Alcohol Use,Severe interaction with alcohol.
+Drug,amikacin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,canagliflozin,Alcohol Use,Severe interaction with alcohol.
+Drug,sulindac,Alcohol Use,Severe interaction with alcohol.
+Drug,isocarboxazid,Alcohol Use,Severe interaction with alcohol.
+Drug,alprazolam,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,alprazolam,Alcohol Use,Severe interaction with alcohol.
+Drug,nefazodone,Alcohol Use,Severe interaction with alcohol.
+Drug,acitretin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,acitretin,Alcohol Use,Severe interaction with alcohol.
+Drug,dexbrompheniramine,Alcohol Use,Severe interaction with alcohol.
+Drug,trandolapril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,etodolac,Alcohol Use,Severe interaction with alcohol.
+Drug,indomethacin,Alcohol Use,Severe interaction with alcohol.
+Drug,levomilnacipran,Alcohol Use,Severe interaction with alcohol.
+Drug,hydrocodone,Alcohol Use,Severe interaction with alcohol.
+Drug,guanfacine,Alcohol Use,Severe interaction with alcohol.
+Drug,perindopril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,dactinomycin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,eplerenone,Alcohol Use,Severe interaction with alcohol.
+Drug,simvastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,simvastatin,Alcohol Use,Severe interaction with alcohol.
+Drug,erythromycin,Alcohol Use,Severe interaction with alcohol.
 Drug,bactrim,Pregnancy,Pregnancy Category D: evidence of fetal risk.
 Drug,bactrim,Alcohol Use,Severe interaction with alcohol.
 Drug,septra,Pregnancy,Pregnancy Category D: evidence of fetal risk.
