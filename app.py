@@ -1,466 +1,543 @@
-"""Streamlit web application for PharmaGuard KG Clinical Decision Support System."""
+"""PharmaGuard KG web app: check a new prescription against a patient's profile."""
 
 from __future__ import annotations
 
 import json
+from html import escape
+
 import streamlit as st
 import streamlit.components.v1 as components
 from pyvis.network import Network
 
+from src.db import NEO4J_URI
 from src.inference_engine import (
+    CRITICAL,
+    WARNING,
     analyze_prescription,
     get_condition_options,
     get_drug_options,
 )
 
-st.set_page_config(
-    page_title="PharmaGuard KG — Clinical Decision Support",
-    page_icon=":material/medication:",
-    layout="wide",
-)
+st.set_page_config(page_title="PharmaGuard KG", page_icon="💊", layout="wide")
 
-NODE_STYLES = {
-    "Patient": {"color": "#3B82F6", "size": 28, "shape": "dot"},
-    "NewDrug": {"color": "#EF4444", "size": 28, "shape": "diamond"},
-    "CurrentDrug": {"color": "#F59E0B", "size": 24, "shape": "dot"},
-    "MedicalCondition": {"color": "#A855F7", "size": 22, "shape": "box"},
-    "DrugClass": {"color": "#14B8A6", "size": 22, "shape": "box"},
-    "SideEffect": {"color": "#F97316", "size": 20, "shape": "triangle"},
+# One colour per node type, shared by the graph and its legend.
+NODE_COLORS = {
+    "Patient": ("#3D4852", "Patient"),
+    "NewDrug": ("#1F5F5B", "New drug"),
+    "CurrentDrug": ("#8A6A2F", "Current drug"),
+    "MedicalCondition": ("#6A5687", "Condition"),
+    "DrugClass": ("#4F6F8F", "Drug class"),
+    "SideEffect": ("#A2552A", "Adverse effect"),
+}
+EDGE_COLORS = {"critical": "#B3261E", "moderate": "#B7791F", "context": "#B4AFA5"}
+
+EXAMPLES = {
+    "Warfarin patient with an ulcer, prescribed ibuprofen": {
+        "conditions": ["Diabetes", "Stomach Ulcer"],
+        "current": ["warfarin"],
+        "new": "ibuprofen",
+    },
+    "Asthma patient prescribed propranolol": {
+        "conditions": ["Asthma"],
+        "current": ["metformin"],
+        "new": "propranolol",
+    },
+    "Atorvastatin added to acetaminophen": {
+        "conditions": [],
+        "current": ["acetaminophen"],
+        "new": "atorvastatin",
+    },
+    "Acetaminophen for a patient with acne": {
+        "conditions": ["Acne"],
+        "current": [],
+        "new": "acetaminophen",
+    },
 }
 
-LEGEND_ITEMS = [
-    ("Patient", "Patient"),
-    ("NewDrug", "New Drug"),
-    ("CurrentDrug", "Current Drug"),
-    ("MedicalCondition", "Condition"),
-    ("DrugClass", "Drug Class"),
-    ("SideEffect", "Side Effect"),
+INFERENCE_RULES = [
+    ("IR-01", "Direct drug-drug interaction", "New drug —INTERACTS_WITH— current drug"),
+    ("IR-02", "Direct contraindication", "New drug —CONTRAINDICATED_FOR→ condition"),
+    ("IR-03", "Class-inherited contraindication", "New drug —BELONGS_TO→ class —CONTRAINDICATED_FOR→ condition"),
+    ("IR-04", "Cumulative toxicity", "New drug —HAS_ADVERSE_EFFECT→ effect ←HAS_ADVERSE_EFFECT— current drug"),
+    ("IR-05", "Alternative recommendation", "Another drug —TREATS→ same condition, and passes the exclusion checks"),
 ]
-
-# Inline SVG icons (Lucide-style) used inside the custom HTML banners.
-SVG_PATHS = {
-    "critical": (
-        '<path d="m15 9-6 6"/><path d="m9 9 6 6"/>'
-        '<path d="M2.586 16.726A2 2 0 0 1 2 15.312V8.688a2 2 0 0 1 .586-1.414l4.688-4.688'
-        'A2 2 0 0 1 8.688 2h6.624a2 2 0 0 1 1.414.586l4.688 4.688A2 2 0 0 1 22 8.688v6.624'
-        'a2 2 0 0 1-.586 1.414l-4.688 4.688a2 2 0 0 1-1.414.586H8.688a2 2 0 0 1-1.414-.586z"/>'
-    ),
-    "warning": (
-        '<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/>'
-        '<path d="M12 9v4"/><path d="M12 17h.01"/>'
-    ),
-    "safe": '<circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>',
-    "info": '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>',
-}
-
-KG_RULES = [
-    {"Rule ID": "IR-01", "Rule": "Direct Drug-Drug Interaction",
-     "IF": "The new drug interacts with one or more current drugs through INTERACTS_WITH.",
-     "THEN": "Detect the interaction and retrieve its severity and description."},
-    {"Rule ID": "IR-02", "Rule": "Direct Contraindication",
-     "IF": "The new drug has a CONTRAINDICATED_FOR relationship with one of the patient's conditions.",
-     "THEN": "Detect a direct contraindication."},
-    {"Rule ID": "IR-03", "Rule": "Drug Class-Inherited Contraindication",
-     "IF": "The new drug belongs to a DrugClass that is contraindicated for one of the patient's conditions.",
-     "THEN": "Detect an inherited contraindication through a multi-hop graph path."},
-    {"Rule ID": "IR-04", "Rule": "Cumulative Organ Toxicity",
-     "IF": "The new drug and a current drug share the same HAS_ADVERSE_EFFECT relationship.",
-     "THEN": "Detect overlapping adverse effects and the potentially affected organ."},
-    {"Rule ID": "IR-05", "Rule": "Alternative Drug Recommendation",
-     "IF": "Another drug treats the same condition and passes the safety exclusion criteria.",
-     "THEN": "Recommend the drug as a potential alternative."},
-]
-
 VERDICT_RULES = [
-    {"Rule ID": "DR-01", "Rule": "Critical DDI",
-     "IF": "At least one Critical Drug-Drug Interaction is detected.",
-     "THEN": "Critical Contraindication"},
-    {"Rule ID": "DR-02", "Rule": "Contraindication",
-     "IF": "At least one direct or inherited contraindication is detected.",
-     "THEN": "Critical Contraindication"},
-    {"Rule ID": "DR-03", "Rule": "Non-critical DDI",
-     "IF": "No critical findings, but at least one DDI is detected.",
-     "THEN": "Moderate Warning"},
-    {"Rule ID": "DR-04", "Rule": "Cumulative toxicity only",
-     "IF": "No critical findings or DDIs, but cumulative toxicity is detected.",
-     "THEN": "Moderate Warning"},
-    {"Rule ID": "DR-05", "Rule": "No findings",
-     "IF": "No DDIs, contraindications, or cumulative toxicities are detected.",
-     "THEN": "Safe"},
+    ("DR-01", "Critical interaction found", "Critical Contraindication"),
+    ("DR-02", "Direct or inherited contraindication found", "Critical Contraindication"),
+    ("DR-03", "Only non-critical interactions found", "Moderate Warning"),
+    ("DR-04", "Only overlapping adverse effects found", "Moderate Warning"),
+    ("DR-05", "Nothing found", "Safe"),
 ]
 
+VERDICT_COPY = {
+    CRITICAL: ("critical", "Do not dispense", "لا يُصرف: يوجد تداخل دوائي حرج أو مانع استعمال."),
+    WARNING: ("warning", "Dispense with monitoring", "يُصرف مع المتابعة: يوجد تداخل متوسط أو آثار جانبية مشتركة."),
+    "Safe": ("safe", "No issues found", "لم يُعثر على تداخلات أو موانع استعمال في قاعدة المعرفة."),
+}
 
-@st.cache_data(ttl=600)
+GRAPH_FIT_SCRIPT = """
+<script>
+  (function () {
+    function fit() { if (window.network) { network.fit({ animation: false }); } }
+    window.addEventListener("resize", fit);
+    setTimeout(fit, 300);
+  })();
+</script>
+"""
+
+CSS = """
+<style>
+  .block-container { padding-top: 2.2rem; max-width: 1250px; }
+  h1, h2, h3 { letter-spacing: -0.01em; }
+  .pg-brand { font-family: Georgia, 'Times New Roman', serif; font-size: 2.1rem; font-weight: 700;
+              color: #1F5F5B; line-height: 1.1; margin: 0; }
+  .pg-brand span { color: #22262A; font-weight: 400; }
+  .pg-tagline { color: #5E6369; margin: .25rem 0 1.4rem; font-size: .97rem; }
+  .pg-case { border-top: 1px solid #DDD9CF; border-bottom: 1px solid #DDD9CF; padding: .7rem 0;
+             margin-bottom: 1.1rem; font-size: .97rem; color: #3A3F45; }
+  .pg-case b { color: #22262A; }
+  .pg-verdict { border-left: 6px solid; padding: 1rem 1.25rem; margin-bottom: 1.4rem; background: #fff;
+                border-radius: 0 6px 6px 0; box-shadow: 0 1px 2px rgba(0,0,0,.05); }
+  .pg-verdict.critical { border-color: #B3261E; }
+  .pg-verdict.warning  { border-color: #B7791F; }
+  .pg-verdict.safe     { border-color: #2E7D4F; }
+  .pg-verdict .tag { font-size: .72rem; text-transform: uppercase; letter-spacing: .09em; font-weight: 600; }
+  .pg-verdict.critical .tag { color: #B3261E; }
+  .pg-verdict.warning .tag  { color: #8F5E12; }
+  .pg-verdict.safe .tag     { color: #2E7D4F; }
+  .pg-verdict .headline { font-size: 1.55rem; font-weight: 650; margin: .1rem 0 .25rem; color: #22262A; }
+  .pg-verdict .why { color: #3A3F45; }
+  .pg-verdict .ar { color: #6B7076; font-size: .92rem; margin-top: .45rem; direction: rtl; text-align: left; }
+  .pg-finding { background: #fff; border: 1px solid #E4E0D6; border-radius: 6px; padding: .8rem 1rem;
+                margin-bottom: .7rem; }
+  .pg-finding .top { display: flex; align-items: baseline; gap: .6rem; }
+  .pg-finding .title { font-weight: 600; color: #22262A; }
+  .pg-finding .body { color: #3A3F45; margin: .3rem 0 .45rem; font-size: .94rem; }
+  .pg-finding .path { font-family: ui-monospace, Consolas, monospace; font-size: .78rem; color: #6B7076;
+                      border-top: 1px dashed #E4E0D6; padding-top: .4rem; }
+  .pg-finding .path .rule { color: #1F5F5B; font-weight: 600; margin-right: .5rem; }
+  .pg-pill { font-size: .7rem; font-weight: 600; padding: .1rem .5rem; border-radius: 999px;
+             text-transform: uppercase; letter-spacing: .05em; white-space: nowrap; }
+  .pg-pill.critical { background: #FBE9E7; color: #B3261E; }
+  .pg-pill.moderate { background: #FBF1DC; color: #8F5E12; }
+  .pg-legend { display: flex; flex-wrap: wrap; gap: .35rem 1rem; font-size: .8rem; color: #5E6369; }
+  .pg-legend i { display: inline-block; width: .7rem; height: .7rem; border-radius: 2px; margin-right: .35rem;
+                 vertical-align: -1px; }
+  .pg-rules { width: 100%; border-collapse: collapse; font-size: .9rem; margin-bottom: 1rem; }
+  .pg-rules th { text-align: left; font-weight: 600; color: #5E6369; font-size: .75rem;
+                 text-transform: uppercase; letter-spacing: .06em; padding: .35rem .6rem;
+                 border-bottom: 1px solid #DDD9CF; }
+  .pg-rules td { padding: .45rem .6rem; border-bottom: 1px solid #ECE9E1; vertical-align: top; }
+  .pg-rules tr.off td { color: #A3A6AA; }
+  .pg-rules tr.on td:first-child { font-weight: 700; color: #1F5F5B; }
+  .pg-rules td.mark { width: 5.5rem; white-space: nowrap; }
+  .pg-rules td.path { font-family: ui-monospace, Consolas, monospace; font-size: .78rem; }
+  .pg-muted { color: #6B7076; font-size: .9rem; }
+  .pg-footer { color: #8A8E93; font-size: .8rem; margin-top: 2.5rem; border-top: 1px solid #DDD9CF;
+               padding-top: .8rem; }
+</style>
+"""
+
+
+@st.cache_data(ttl=600, show_spinner=False)
 def load_options() -> tuple[list[dict[str, str]], list[str]]:
     return get_drug_options(), get_condition_options()
 
 
-def format_drug_label(d: dict[str, str]) -> str:
-    aliases = f" ({d['aliases']})" if d.get("aliases") else ""
-    return f"{d['name']}{aliases}"
+def drug_label(drug: dict[str, str], max_aliases: int = 2) -> str:
+    """'Acetaminophen (Paracetamol, Tylenol, ...)' - a few aliases keep the list searchable by brand."""
+    aliases = [a.strip() for a in (drug.get("aliases") or "").split(";") if a.strip()]
+    if not aliases:
+        return drug["name"]
+    shown = ", ".join(aliases[:max_aliases]) + (", …" if len(aliases) > max_aliases else "")
+    return f"{drug['name']} ({shown})"
 
 
-def svg_icon(name: str, size: int = 24) -> str:
-    return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" '
-        'viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
-        'stroke-linecap="round" stroke-linejoin="round" '
-        f'style="flex-shrink:0; margin-top:3px;">{SVG_PATHS[name]}</svg>'
-    )
+def join_names(names: list[str]) -> str:
+    if len(names) <= 1:
+        return "".join(names)
+    return ", ".join(names[:-1]) + " and " + names[-1]
 
 
-def rtl_box(
-    html_body: str,
-    bg: str,
-    border: str,
-    text_color: str = "#E2E8F0",
-    icon: str | None = None,
-) -> None:
-    """Render an isolated RTL block with proper BiDi alignment and an optional icon."""
-    icon_html = svg_icon(icon) if icon else ""
-    st.markdown(
-        f"""
-        <div dir="rtl" style="
-            direction: rtl;
-            display: flex;
-            align-items: flex-start;
-            gap: 12px;
-            background-color: {bg};
-            border-right: 4px solid {border};
-            color: {text_color};
-            padding: 14px 18px;
-            border-radius: 8px;
-            margin-bottom: 14px;
-            line-height: 1.75;
-            font-size: 15px;
-        ">
-            {icon_html}
-            <div style="flex: 1; text-align: right; unicode-bidi: plaintext;">
-                {html_body}
-            </div>
-        </div>
-        """,
-        unsafe_allow_html=True,
-    )
+def plural(n: int, word: str) -> str:
+    return f"{n} {word}" if n == 1 else f"{n} {word}s"
 
 
-def get_triggered_rules(res: dict) -> set[str]:
-    """Work out which inference/verdict rules fired for this result."""
-    fired: set[str] = set()
+def apply_example() -> None:
+    """Selectbox callback: copy the chosen example into the input widgets."""
+    example = EXAMPLES.get(st.session_state.get("example"))
+    if not example:
+        return
+    known_drugs = st.session_state["_drug_ids"]
+    known_conditions = st.session_state["_conditions"]
+    st.session_state["conditions"] = [c for c in example["conditions"] if c in known_conditions]
+    st.session_state["current"] = [d for d in example["current"] if d in known_drugs]
+    if example["new"] in known_drugs:
+        st.session_state["new"] = example["new"]
 
-    ddis = res["ddi_alerts"]
-    contras = res["contraindications"]
-    tox = res["cumulative_toxicities"]
-    critical_ddi = any(d["severity"] == "Critical" for d in ddis)
 
-    if ddis:
-        fired.add("IR-01")
-    if any(not c.get("via_class") for c in contras):
-        fired.add("IR-02")
-    if any(c.get("via_class") for c in contras):
-        fired.add("IR-03")
-    if tox:
-        fired.add("IR-04")
-    if res["alternatives"]:
-        fired.add("IR-05")
+def summarize(res: dict) -> str:
+    """One plain sentence explaining why the verdict was reached."""
+    name = res["new_drug"]["name"]
+    critical = sum(1 for d in res["ddi_alerts"] if d["severity"] == "Critical")
+    moderate = len(res["ddi_alerts"]) - critical
+    contras = len({c["condition"] for c in res["contraindications"]})
+    shared = len({t["side_effect"] for t in res["cumulative_toxicities"]})
 
-    if critical_ddi:
-        fired.add("DR-01")
+    parts = []
+    if critical:
+        parts.append(plural(critical, "critical interaction"))
     if contras:
-        fired.add("DR-02")
-    if ddis and not critical_ddi and not contras:
-        fired.add("DR-03")
-    if tox and not ddis and not contras:
-        fired.add("DR-04")
-    if not (ddis or contras or tox):
-        fired.add("DR-05")
-
-    return fired
-
-
-def render_rules_table(res: dict) -> None:
-    """Show the reference rule tables, with the rules that fired checked."""
-    fired = get_triggered_rules(res)
-
-    def with_status(rules: list[dict[str, str]]) -> list[dict]:
-        rows = [{"Triggered": r["Rule ID"] in fired, **r} for r in rules]
-        return sorted(rows, key=lambda r: not r["Triggered"])  # triggered first
-
-    column_config = {
-        "Triggered": st.column_config.CheckboxColumn("Triggered", width="small"),
-        "Rule ID": st.column_config.TextColumn("Rule ID", width="small"),
-    }
-
-    st.markdown("#### :material/account_tree: Knowledge Graph Inference Rules")
-    st.dataframe(
-        with_status(KG_RULES),
-        use_container_width=True,
-        hide_index=True,
-        column_config=column_config,
-    )
-
-    st.markdown("#### :material/gavel: Prescription Risk Assessment Rules")
-    st.dataframe(
-        with_status(VERDICT_RULES),
-        use_container_width=True,
-        hide_index=True,
-        column_config=column_config,
-    )
-
-    st.caption(
-        "A `Safe` verdict means no risks were detected by the implemented rules "
-        "and available knowledge graph data. It does not guarantee clinical safety."
-    )
+        parts.append(plural(contras, "contraindication"))
+    if moderate:
+        parts.append(plural(moderate, "moderate interaction"))
+    if shared:
+        parts.append(plural(shared, "shared adverse effect"))
+    if not parts:
+        return f"The knowledge graph holds no interaction or contraindication for {name} with this patient."
+    return f"{name} has {join_names(parts)} for this patient."
 
 
-def legend_shape(shape: str, color: str) -> str:
-    """CSS shape that mirrors the node shape used in the graph."""
-    base = f"display:inline-block; width:12px; height:12px; background:{color};"
-    if shape == "diamond":
-        return f'<span style="{base} clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);"></span>'
-    if shape == "triangle":
-        return f'<span style="{base} clip-path:polygon(50% 0,100% 100%,0 100%);"></span>'
-    if shape == "box":
-        return f'<span style="{base} border-radius:3px;"></span>'
-    return f'<span style="{base} border-radius:50%;"></span>'
-
-
-def render_legend() -> None:
-    items = "".join(
-        f'<span style="display:inline-flex; align-items:center; gap:6px;">'
-        f'{legend_shape(NODE_STYLES[key]["shape"], NODE_STYLES[key]["color"])}{label}</span>'
-        for key, label in LEGEND_ITEMS
-    )
+def render_verdict(res: dict) -> None:
+    css_class, headline, arabic = VERDICT_COPY[res["verdict"]]
     st.markdown(
         f"""
-        <div style="display:flex; flex-wrap:wrap; gap:16px; font-size:12px;
-                    color:#CBD5E1; margin-top:6px;">
-            {items}
+        <div class="pg-verdict {css_class}" data-testid="verdict">
+          <div class="tag">{escape(res["verdict"])}</div>
+          <div class="headline">{headline}</div>
+          <div class="why">{escape(summarize(res))}</div>
+          <div class="ar" lang="ar">{arabic}</div>
         </div>
         """,
         unsafe_allow_html=True,
     )
 
 
-def render_subgraph(subgraph: dict[str, list[dict[str, str]]]) -> None:
-    """Render a non-overlapping interactive PyVis network graph."""
-    net = Network(
-        height="540px",
-        width="100%",
-        directed=True,
-        bgcolor="#0E1117",
-        font_color="#F8FAFC",
-    )
+def finding(title: str, body: str, rule: str, path: str, severity: str) -> str:
+    pill = "critical" if severity == "Critical" else "moderate"
+    return f"""
+    <div class="pg-finding">
+      <div class="top"><span class="pg-pill {pill}">{escape(severity)}</span>
+        <span class="title">{escape(title)}</span></div>
+      <div class="body">{escape(body)}</div>
+      <div class="path"><span class="rule">{rule}</span>{escape(path)}</div>
+    </div>"""
 
-    for n in subgraph["nodes"]:
-        style = NODE_STYLES.get(n["type"], {"color": "#64748B", "size": 20, "shape": "dot"})
+
+def render_findings(res: dict) -> None:
+    new = res["new_drug"]["name"]
+    blocks: list[str] = []
+
+    for ddi in res["ddi_alerts"]:
+        blocks.append(finding(
+            f"Interaction with {ddi['other_drug_name']}",
+            ddi["description"],
+            "IR-01",
+            f"{new} —INTERACTS_WITH— {ddi['other_drug_name']}",
+            ddi["severity"],
+        ))
+
+    for c in res["contraindications"]:
+        if c["via_class"]:
+            title = f"Contraindicated in {c['condition']} (inherited from its class)"
+            rule = "IR-03"
+            path = f"{new} —BELONGS_TO→ {c['via_class']} —CONTRAINDICATED_FOR→ {c['condition']}"
+        else:
+            title = f"Contraindicated in {c['condition']}"
+            rule = "IR-02"
+            path = f"{new} —CONTRAINDICATED_FOR→ {c['condition']}"
+        blocks.append(finding(title, c["reason"], rule, path, "Critical"))
+
+    # One card per current drug rather than one line per shared effect.
+    by_drug: dict[str, list[dict]] = {}
+    for tox in res["cumulative_toxicities"]:
+        by_drug.setdefault(tox["other_drug_name"], []).append(tox)
+    for other, items in by_drug.items():
+        effects = [t["side_effect"] for t in items]
+        organs = sorted({t["organ"] for t in items})
+        blocks.append(finding(
+            f"Overlapping adverse effects with {other}",
+            f"Both drugs can cause {join_names(effects)}. Affected systems: {', '.join(organs)}.",
+            "IR-04",
+            f"{new} —HAS_ADVERSE_EFFECT→ (effect) ←HAS_ADVERSE_EFFECT— {other}",
+            "Moderate",
+        ))
+
+    if blocks:
+        st.markdown("".join(blocks), unsafe_allow_html=True)
+    else:
+        st.markdown(
+            '<p class="pg-muted">Nothing in the graph links this drug to the patient\'s '
+            "conditions or current medications.</p>",
+            unsafe_allow_html=True,
+        )
+
+
+# Column of each node type in the left-to-right layout of the explanation graph.
+GRAPH_COLUMNS = {"Patient": 0, "MedicalCondition": 1, "CurrentDrug": 1,
+                 "DrugClass": 2, "SideEffect": 2, "NewDrug": 3}
+
+
+def layout_positions(nodes: list[dict[str, str]]) -> dict[str, tuple[int, int]]:
+    """Place nodes in columns: patient, their conditions and drugs, shared classes/effects, new drug."""
+    columns: dict[int, list[str]] = {}
+    for node in nodes:
+        columns.setdefault(GRAPH_COLUMNS[node["type"]], []).append(node["id"])
+    positions = {}
+    for col, ids in columns.items():
+        for row, node_id in enumerate(ids):
+            positions[node_id] = (col * 235, int((row - (len(ids) - 1) / 2) * 84))
+    return positions
+
+
+def render_graph(subgraph: dict[str, list[dict[str, str]]]) -> None:
+    """Draw the explanation subgraph: the patient, the drugs and every path behind a finding."""
+    # font_color=False: otherwise pyvis overwrites the per-node font set below.
+    net = Network(height="400px", width="100%", directed=True, bgcolor="#FFFFFF",
+                  font_color=False, cdn_resources="in_line")
+    positions = layout_positions(subgraph["nodes"])
+
+    for node in subgraph["nodes"]:
+        color, type_label = NODE_COLORS[node["type"]]
+        x, y = positions[node["id"]]
         net.add_node(
-            n["id"],
-            label=n["label"],
-            title=f"{n['type']}: {n['label']}",
-            color=style["color"],
-            size=style["size"],
-            shape=style["shape"],
-            font={
-                "size": 14,
-                "color": "#F8FAFC",
-                "strokeWidth": 4,
-                "strokeColor": "#0E1117",
-            },
+            node["id"],
+            label=node["label"],
+            title=f"{type_label}: {node['label']}",
+            x=x,
+            y=y,
+            shape="ellipse" if node["type"] == "Patient" else "box",
+            color={"background": color, "border": color,
+                   "highlight": {"background": color, "border": "#22262A"}},
+            font={"color": "#FFFFFF", "size": 21, "face": "Segoe UI, Helvetica, Arial, sans-serif"},
+            widthConstraint={"maximum": 200},
+            margin=10,
+            borderWidth=1,
         )
 
-    for e in subgraph["edges"]:
-        edge_color = "#EF4444" if "INTERACTS_WITH" in e["label"] or "CONTRAINDICATED" in e["label"] else "#94A3B8"
+    for edge in subgraph["edges"]:
+        color = EDGE_COLORS[edge["kind"]]
         net.add_edge(
-            e["source"],
-            e["target"],
-            label=e["label"],
-            color=edge_color,
-            arrows="to",
-            font={
-                "size": 11,
-                "color": "#CBD5E1",
-                "strokeWidth": 4,
-                "strokeColor": "#0E1117",
-                "align": "top",
-            },
+            edge["source"],
+            edge["target"],
+            # Adverse-effect edges are unlabelled: there can be many and the colour says enough.
+            label="" if edge["label"] == "HAS_ADVERSE_EFFECT" else edge["label"].replace("_", " ").lower(),
+            color=color,
+            width=1.2 if edge["kind"] == "context" else 2.4,
+            arrows="" if edge["label"].startswith("INTERACTS_WITH") else "to",
+            font={"size": 15, "color": "#5E6369", "strokeWidth": 5, "strokeColor": "#FFFFFF", "align": "middle"},
         )
 
-    options = {
-        "physics": {
-            "enabled": True,
-            "solver": "barnesHut",
-            "barnesHut": {
-                "gravitationalConstant": -9000,
-                "centralGravity": 0.15,
-                "springLength": 210,
-                "springConstant": 0.03,
-                "damping": 0.25,
-                "avoidOverlap": 1.0,
-            },
-            "stabilization": {"iterations": 250},
-        },
-        "edges": {
-            "smooth": {"enabled": True, "type": "dynamic"},
-        },
-        "interaction": {
-            "hover": True,
-            "navigationButtons": True,
-            "zoomView": True,
-        },
-    }
-    net.set_options(json.dumps(options))
-    html = net.generate_html()
-    components.html(html, height=560, scrolling=False)
-    render_legend()
+    net.set_options(json.dumps({
+        "physics": {"enabled": False},
+        "edges": {"smooth": {"enabled": True, "type": "curvedCW", "roundness": 0.12}},
+        "interaction": {"hover": True, "zoomView": True, "dragNodes": True},
+    }))
+    html = net.generate_html().replace("border: 1px solid lightgray;", "border: 1px solid #E4E0D6;")
+    # Re-centre whenever the iframe is resized.
+    html = html.replace("</body>", GRAPH_FIT_SCRIPT + "</body>")
+    components.html(html, height=420, scrolling=False)
+
+    used = {n["type"] for n in subgraph["nodes"]}
+    legend = "".join(
+        f'<span><i style="background:{color}"></i>{label}</span>'
+        for key, (color, label) in NODE_COLORS.items() if key in used
+    )
+    legend += (
+        f'<span><i style="background:{EDGE_COLORS["critical"]};height:3px;width:1.1rem;vertical-align:3px"></i>'
+        "critical path</span>"
+        f'<span><i style="background:{EDGE_COLORS["moderate"]};height:3px;width:1.1rem;vertical-align:3px"></i>'
+        "moderate path</span>"
+    )
+    st.markdown(f'<div class="pg-legend">{legend}</div>', unsafe_allow_html=True)
 
 
-def main() -> None:
-    st.title(":material/medication: PharmaGuard KG — Clinical Decision Support System")
-    st.caption("Neo4j Knowledge Graph + Cypher Multi-hop Inference Engine for Polypharmacy Safety")
-
-    drugs, conditions = load_options()
-    drug_map = {d["drug_id"]: format_drug_label(d) for d in drugs}
-    drug_ids = list(drug_map.keys())
-
-    with st.sidebar:
-        st.header(":material/stethoscope: Patient & Prescription")
-
-        if st.button(
-            "Load Warfarin + Ibuprofen Demo",
-            icon=":material/bolt:",
-            use_container_width=True,
-        ):
-            st.session_state["selected_conditions"] = [
-                c for c in ("Diabetes", "Stomach Ulcer") if c in conditions
-            ]
-            st.session_state["selected_current"] = (
-                ["warfarin"] if "warfarin" in drug_map else []
-            )
-            st.session_state["selected_new"] = (
-                "ibuprofen" if "ibuprofen" in drug_map else drug_ids[0]
-            )
-
-        selected_conditions = st.multiselect(
-            "Chronic Medical Conditions",
-            options=conditions,
-            default=st.session_state.get("selected_conditions", []),
-            key="selected_conditions",
-        )
-        selected_current = st.multiselect(
-            "Current Medications (Polypharmacy Basket)",
-            options=drug_ids,
-            format_func=lambda x: drug_map[x],
-            default=st.session_state.get("selected_current", []),
-            key="selected_current",
-        )
-        default_new = st.session_state.get(
-            "selected_new", "ibuprofen" if "ibuprofen" in drug_map else drug_ids[0]
-        )
-        selected_new = st.selectbox(
-            "New Prescribed Drug",
-            options=drug_ids,
-            index=drug_ids.index(default_new) if default_new in drug_ids else 0,
-            format_func=lambda x: drug_map[x],
-            key="selected_new",
-        )
-
-        analyze_clicked = st.button(
-            "Analyze Prescription",
-            icon=":material/search:",
-            type="primary",
-            use_container_width=True,
-        )
-
-    if not analyze_clicked and "last_result" not in st.session_state:
-        rtl_box(
-            'اختر الأمراض المزمنة والأدوية الحالية والدواء الجديد من القائمة الجانبية، أو اضغط على زر '
-            '<bdo dir="ltr"><code>Load Warfarin + Ibuprofen Demo</code></bdo> لتجربة سيناريو الاستدلال مباشرة.',
-            bg="#1E293B",
-            border="#64748B",
-            icon="info",
+def render_alternatives(res: dict) -> None:
+    alternatives = res["alternatives"]
+    if not alternatives:
+        st.markdown(
+            '<p class="pg-muted">No other drug in the graph treats the same condition and '
+            "passes the safety checks for this patient.</p>",
+            unsafe_allow_html=True,
         )
         return
 
-    if analyze_clicked or "last_result" not in st.session_state:
-        st.session_state["last_result"] = analyze_prescription(
-            selected_conditions, selected_current, selected_new
+    rows = [
+        {
+            "Drug": a["name"],
+            "Also sold as": ", ".join(
+                [x.strip() for x in (a["aliases"] or "").split(";") if x.strip()][:3]
+            ) or "—",
+            "Treats": ", ".join(a["treats"]),
+            "Availability": a["rx_otc"] or "—",
+            "With current drugs": (
+                "No known interaction"
+                if a["moderate_interactions"] == 0
+                else f"{plural(a['moderate_interactions'], 'moderate interaction')} - monitor"
+            ),
+        }
+        for a in alternatives
+    ]
+    st.dataframe(rows, width="stretch", hide_index=True)
+    st.markdown(
+        '<p class="pg-muted">Ranked by: single-ingredient first, drugs covered by both data '
+        "sources, over-the-counter availability, then fewest moderate interactions. Candidates with "
+        "a critical interaction or a contraindication for this patient are left out.</p>",
+        unsafe_allow_html=True,
+    )
+
+
+def render_rules(res: dict) -> None:
+    fired = set(res["triggered_rules"])
+
+    def table(headers: tuple[str, str, str], rules: list[tuple[str, str, str]], mono: bool) -> str:
+        body = "".join(
+            f'<tr class="{"on" if rid in fired else "off"}">'
+            f'<td class="mark">{"● " if rid in fired else "○ "}{rid}</td>'
+            f"<td>{escape(name)}</td>"
+            f'<td class="{"path" if mono else ""}">{escape(detail)}</td></tr>'
+            for rid, name, detail in rules
+        )
+        head = "".join(f"<th>{h}</th>" for h in headers)
+        return f'<table class="pg-rules"><tr>{head}</tr>{body}</table>'
+
+    left, right = st.columns(2, gap="large")
+    with left:
+        st.markdown("**Graph inference rules** (Cypher)")
+        st.markdown(table(("Rule", "Finds", "Graph pattern"), INFERENCE_RULES, True), unsafe_allow_html=True)
+    with right:
+        st.markdown("**Verdict rules** (Python)")
+        st.markdown(table(("Rule", "When", "Verdict"), VERDICT_RULES, False), unsafe_allow_html=True)
+
+
+def render_case_line(res: dict) -> None:
+    conditions = join_names([f"<b>{escape(c)}</b>" for c in res["conditions"]]) or "no recorded conditions"
+    current = join_names([f"<b>{escape(d['name'])}</b>" for d in res["current_drugs"]]) or "no other medication"
+    info = res["new_drug"]
+    facts = [x for x in (
+        ", ".join(info["classes"][:2]),
+        info["rx_otc"],
+        f"pregnancy category {info['pregnancy_category']}" if info["pregnancy_category"] else "",
+    ) if x]
+    extra = f" <span class='pg-muted'>({escape('; '.join(facts))})</span>" if facts else ""
+    st.markdown(
+        f'<div class="pg-case">Checking <b>{escape(info["name"])}</b>{extra} for a patient with '
+        f"{conditions}, taking {current}.</div>",
+        unsafe_allow_html=True,
+    )
+
+
+def sidebar_inputs(drugs: list[dict[str, str]], conditions: list[str]) -> tuple[list[str], list[str], str, bool]:
+    labels = {d["drug_id"]: drug_label(d) for d in drugs}
+    drug_ids = list(labels)
+    st.session_state["_drug_ids"] = set(drug_ids)
+    st.session_state["_conditions"] = set(conditions)
+    if "new" not in st.session_state:
+        st.session_state["new"] = "ibuprofen" if "ibuprofen" in labels else drug_ids[0]
+
+    with st.sidebar:
+        st.subheader("Patient")
+        selected_conditions = st.multiselect(
+            "Medical conditions", options=conditions, key="conditions", placeholder="None"
+        )
+        selected_current = st.multiselect(
+            "Current medications", options=drug_ids, format_func=labels.get, key="current",
+            placeholder="None",
         )
 
-    res = st.session_state["last_result"]
-    verdict = res["verdict"]
-
-    if verdict == "Critical Contraindication":
-        rtl_box(
-            '<bdo dir="ltr"><strong>Critical Contraindication</strong></bdo> — حظر الصرف: توجد موانع استعمال أو تداخلات حرجة!',
-            bg="#450A0A",
-            border="#EF4444",
-            text_color="#FECACA",
-            icon="critical",
+        st.subheader("Prescription")
+        selected_new = st.selectbox(
+            "Drug to prescribe", options=drug_ids, format_func=labels.get, key="new"
         )
-    elif verdict == "Moderate Warning":
-        rtl_box(
-            '<bdo dir="ltr"><strong>Moderate Warning</strong></bdo> — تحذير: يوجد تداخل متوسط أو تراكم آثار جانبية، يتطلب مراقبة.',
-            bg="#451A03",
-            border="#F59E0B",
-            text_color="#FDE68A",
-            icon="warning",
+        if selected_new in selected_current:
+            st.caption(f"{labels[selected_new]} is already a current medication, so it is not checked against itself.")
+
+        clicked = st.button("Check prescription", type="primary", width="stretch")
+
+        st.divider()
+        st.selectbox(
+            "Or load an example case",
+            options=list(EXAMPLES),
+            index=None,
+            placeholder="Choose an example…",
+            key="example",
+            on_change=apply_example,
         )
-    else:
-        rtl_box(
-            '<bdo dir="ltr"><strong>Safe</strong></bdo> — آمن نسبياً: لا توجد تداخلات أو موانع مسجلة في القاعدة.',
-            bg="#052E16",
-            border="#22C55E",
-            text_color="#BBF7D0",
-            icon="safe",
+        st.caption(f"{len(drug_ids):,} drugs and {len(conditions)} conditions in the graph.")
+
+    return selected_conditions, selected_current, selected_new, clicked
+
+
+def main() -> None:
+    st.markdown(CSS, unsafe_allow_html=True)
+    st.markdown(
+        '<div class="pg-brand">PharmaGuard <span>KG</span></div>'
+        '<div class="pg-tagline">Checks a new prescription against a patient\'s conditions and current '
+        "medications, using a Neo4j knowledge graph and rule-based inference.</div>",
+        unsafe_allow_html=True,
+    )
+
+    try:
+        drugs, conditions = load_options()
+    except Exception as exc:  # Neo4j down, wrong password, ...
+        st.error(f"Could not read from Neo4j at {NEO4J_URI}.")
+        st.markdown(
+            "Start Neo4j, check the credentials in `.env`, and load the graph with "
+            "`python scripts/02_load_neo4j.py`."
         )
+        st.caption(f"{type(exc).__name__}: {exc}")
+        st.stop()
+    if not drugs:
+        st.warning("Neo4j is running but the graph is empty. Run `python scripts/02_load_neo4j.py` first.")
+        st.stop()
 
-    col_left, col_right = st.columns([1.05, 1.15])
+    selected_conditions, selected_current, selected_new, clicked = sidebar_inputs(drugs, conditions)
+    inputs = (tuple(selected_conditions), tuple(selected_current), selected_new)
 
-    with col_left:
-        st.subheader(":material/psychology: Explainable Reasoning Chains")
+    if clicked:
+        with st.spinner("Querying the knowledge graph…"):
+            st.session_state["result"] = analyze_prescription(*inputs)
+            st.session_state["result_inputs"] = inputs
 
-        if res["ddi_alerts"]:
-            st.markdown("#### 1. Direct Drug–Drug Interactions (`INTERACTS_WITH`)")
-            for ddi in res["ddi_alerts"]:
-                badge = ":red[:material/error:]" if ddi["severity"] == "Critical" else ":orange[:material/warning:]"
-                st.markdown(
-                    f"- {badge} **{ddi['severity']}** with **{ddi['other_drug_name']}**: {ddi['description']}"
-                )
+    if "result" not in st.session_state:
+        st.markdown(
+            "Fill in the patient and the drug to prescribe in the sidebar, then press "
+            "**Check prescription**. To see how it works, load one of the example cases."
+        )
+        st.markdown(
+            '<p class="pg-muted" lang="ar" style="direction:rtl;text-align:left">'
+            "اختر أمراض المريض وأدويته الحالية والدواء الجديد من القائمة الجانبية ثم اضغط زر الفحص.</p>",
+            unsafe_allow_html=True,
+        )
+        return
 
-        if res["contraindications"]:
-            st.markdown("#### 2. Drug–Disease Contraindications (`CONTRAINDICATED_FOR`)")
-            for c in res["contraindications"]:
-                via = f" (via class `{c['via_class']}`)" if c.get("via_class") else ""
-                st.markdown(f"- :red[:material/block:] **{c['condition']}**{via}: {c['reason']}")
+    res = st.session_state["result"]
+    if st.session_state.get("result_inputs") != inputs:
+        st.info("The inputs changed since this result was produced. Press **Check prescription** to update it.")
 
-        if res["cumulative_toxicities"]:
-            st.markdown("#### 3. Cumulative Organ Toxicity (`HAS_ADVERSE_EFFECT`)")
-            for t in res["cumulative_toxicities"]:
-                st.markdown(
-                    f"- :orange[:material/warning:] Shared **{t['side_effect']}** (`{t['organ']}`) with **{t['other_drug_name']}**"
-                )
+    render_case_line(res)
+    render_verdict(res)
 
-        if not (res["ddi_alerts"] or res["contraindications"] or res["cumulative_toxicities"]):
-            st.write("No direct interactions, contraindications, or overlapping toxicities detected.")
+    left, right = st.columns([0.85, 1.3], gap="large")
+    with left:
+        st.subheader("Why")
+        render_findings(res)
+    with right:
+        st.subheader("Reasoning paths in the graph")
+        render_graph(res["subgraph"])
 
-        st.subheader(":material/lightbulb: Suggested Safer Alternatives")
-        if res["alternatives"]:
-            st.dataframe(res["alternatives"], use_container_width=True, hide_index=True)
-        else:
-            st.write("No alternative drugs found in the graph for the same treated condition.")
+    st.subheader("Safer alternatives")
+    render_alternatives(res)
 
-    with col_right:
-        st.subheader(":material/hub: Explainable Knowledge Graph Subgraph")
-        if res["subgraph"]["edges"]:
-            render_subgraph(res["subgraph"])
-        else:
-            st.write("No risk paths to visualize.")
+    st.subheader("Rules that fired")
+    render_rules(res)
 
-    st.divider()
-    st.subheader(":material/rule: Inference Rules Used")
-    with st.expander("Show rules (triggered rules are checked)", icon=":material/list_alt:", expanded=True):
-        render_rules_table(res)
+    st.markdown(
+        '<div class="pg-footer">Coursework prototype built on public Kaggle datasets (DrugBank '
+        "interactions, Drugs.com). A “Safe” verdict only means the implemented rules found nothing in "
+        "the available data. Not for clinical use.</div>",
+        unsafe_allow_html=True,
+    )
 
 
 if __name__ == "__main__":

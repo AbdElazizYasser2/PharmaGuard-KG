@@ -2,16 +2,17 @@
 
 from __future__ import annotations
 
-import os
 import re
 from pathlib import Path
 
 import pandas as pd
 from rapidfuzz import fuzz, process
 
-RAW_DDI_PATH = Path("data/raw/ddi/db_drug_interactions.csv")
-RAW_DRUGS_PATH = Path("data/raw/drugs/drugs_side_effects_drugs_com.csv")
-OUT_DIR = Path("data/processed")
+# Paths are anchored to the repo root so the script works from any directory.
+ROOT = Path(__file__).resolve().parent.parent
+RAW_DDI_PATH = ROOT / "data/raw/ddi/db_drug_interactions.csv"
+RAW_DRUGS_PATH = ROOT / "data/raw/drugs/drugs_side_effects_drugs_com.csv"
+OUT_DIR = ROOT / "data/processed"
 
 # Canonical pharmacology synonyms (lowercase -> canonical lowercase)
 SYNONYM_MAP: dict[str, str] = {
@@ -49,7 +50,9 @@ SIDE_EFFECT_PATTERNS: list[tuple[str, str, re.Pattern[str]]] = [
     ("Nausea / Vomiting", "GI", re.compile(r"\b(nausea|vomiting|upset stomach)\b", re.I)),
 ]
 
-# Clinical DrugClass -> MedicalCondition contraindication rules
+# Clinical DrugClass -> MedicalCondition contraindication rules.
+# Class names use the Drugs.com spelling (e.g. "Statins", not "HMG-CoA reductase
+# inhibitors"); main() fails loudly if a class here is missing from the data.
 CLASS_CONTRAINDICATIONS: list[tuple[str, str, str]] = [
     ("Nonsteroidal anti-inflammatory drugs", "Stomach Ulcer", "NSAIDs irritate the gastric mucosa and significantly increase the risk of GI bleeding and ulcer perforation."),
     ("Nonsteroidal anti-inflammatory drugs", "Chronic Kidney Disease", "NSAIDs reduce renal blood flow and can precipitate acute kidney injury."),
@@ -57,11 +60,11 @@ CLASS_CONTRAINDICATIONS: list[tuple[str, str, str]] = [
     ("Nonsteroidal anti-inflammatory drugs", "Heart Failure", "NSAIDs increase fluid retention and risk of heart failure exacerbation."),
     ("Salicylates", "Stomach Ulcer", "Salicylates irritate the gastric lining and increase GI bleeding risk."),
     ("Platelet aggregation inhibitors", "Stomach Ulcer", "Antiplatelet agents increase the risk of severe gastrointestinal bleeding."),
-    ("Beta-adrenergic blocking agents", "Asthma", "Non-selective beta-blockers can trigger bronchospasm in asthma patients."),
+    ("Non-cardioselective beta blockers", "Asthma", "Non-selective beta-blockers can trigger bronchospasm in asthma patients."),
     ("Angiotensin Converting Enzyme Inhibitors", "Pregnancy", "ACE inhibitors carry fetal toxicity risk during pregnancy."),
-    ("Angiotensin II receptor blockers", "Pregnancy", "ARBs are contraindicated in pregnancy due to fetal toxicity."),
-    ("HMG-CoA reductase inhibitors", "Liver Disease", "Statins are metabolized by the liver and contraindicated in active liver disease."),
-    ("Biguanides", "Chronic Kidney Disease", "Biguanides (e.g., Metformin) carry lactic acidosis risk in severe renal impairment."),
+    ("Angiotensin receptor blockers", "Pregnancy", "ARBs are contraindicated in pregnancy due to fetal toxicity."),
+    ("Statins", "Liver Disease", "Statins are metabolized by the liver and contraindicated in active liver disease."),
+    ("Non-sulfonylureas", "Chronic Kidney Disease", "Metformin and related agents carry lactic acidosis risk in severe renal impairment."),
     ("Sulfonylureas", "Liver Disease", "Impaired hepatic metabolism increases severe hypoglycemia risk."),
 ]
 
@@ -75,11 +78,20 @@ EXTRA_CONDITIONS = [
     "Alcohol Use",
 ]
 
-CRITICAL_DDI_KEYWORDS = re.compile(
-    r"\b(anticoagulant|bleeding|hemorrhage|fatal|severe|toxic|toxicity|arrhythmia|qt|hyperkalemia|hypoglycemia|serotonin|nephrotoxic|hepatotoxic|respiratory depression|lactic acidosis|ulcer)\b",
-    re.I,
+# The DrugBank descriptions follow a few fixed templates, e.g.
+#   "A may increase the anticoagulant activities of B."
+#   "The risk or severity of bleeding can be increased when A is combined with B."
+# An interaction is Critical when one of these effects is *increased*.
+CRITICAL_EFFECTS = (
+    "anticoagulant", "nephrotoxic", "hepatotoxic", "cardiotoxic", "neurotoxic",
+    "ototoxic", "arrhythmogenic", "qtc-prolonging", "serotonergic",
+    "respiratory depressant", "hyperkalemic", "myelosuppressive",
+    "rhabdomyolysis", "ulcerogenic", "thrombogenic",
 )
-MINOR_DDI_KEYWORDS = re.compile(r"\b(minor|mild|minimal)\b", re.I)
+CRITICAL_RISKS = ("bleeding", "hemorrhage", "qtc prolongation", "hyperkalemia", "heart failure")
+
+_ACTIVITY_RE = re.compile(r"may (increase|decrease) the (.+?) activities", re.I)
+_RISK_RE = re.compile(r"risk or severity of (.+?) can be increased", re.I)
 
 
 def normalize_drug_name(raw: str | float) -> str:
@@ -94,13 +106,23 @@ def normalize_drug_name(raw: str | float) -> str:
 
 
 def classify_ddi_severity(description: str) -> str:
-    """Classify interaction severity from its clinical description."""
+    """Classify an interaction as Critical or Moderate from its DrugBank description."""
     if not isinstance(description, str):
         return "Moderate"
-    if CRITICAL_DDI_KEYWORDS.search(description):
+
+    activity = _ACTIVITY_RE.search(description)
+    if activity:
+        direction, effect = activity.group(1).lower(), activity.group(2).lower()
+        if direction == "increase" and any(e in effect for e in CRITICAL_EFFECTS):
+            return "Critical"
+        # Losing anticoagulation is as dangerous as too much of it.
+        if direction == "decrease" and "anticoagulant" in effect:
+            return "Critical"
+        return "Moderate"
+
+    risk = _RISK_RE.search(description)
+    if risk and any(r in risk.group(1).lower() for r in CRITICAL_RISKS):
         return "Critical"
-    if MINOR_DDI_KEYWORDS.search(description):
-        return "Minor"
     return "Moderate"
 
 
@@ -187,7 +209,8 @@ def main() -> None:
             "source": source,
         }
 
-    pd.DataFrame(drug_records.values()).to_csv(OUT_DIR / "drugs.csv", index=False)
+    drugs_out = sorted(drug_records.values(), key=lambda r: str(r["drug_id"]))
+    pd.DataFrame(drugs_out).to_csv(OUT_DIR / "drugs.csv", index=False)
 
     # 2. DrugClass & BELONGS_TO
     classes_set: set[str] = set()
@@ -215,7 +238,8 @@ def main() -> None:
     treats_edges: set[tuple[str, str]] = set()
     for _, row in drugs_df.iterrows():
         d_id = row["drug_id"]
-        cond = str(row["medical_condition"]).strip()
+        cond = row["medical_condition"]
+        cond = cond.strip() if isinstance(cond, str) else ""
         if cond:
             conditions_set.add(cond)
             treats_edges.add((d_id, cond))
@@ -249,7 +273,7 @@ def main() -> None:
         OUT_DIR / "drug_has_side_effect.csv", index=False
     )
 
-    # 5. INTERACTS_WITH (deduplicated symmetric pairs)
+    # 5. INTERACTS_WITH (deduplicated symmetric pairs; the most severe description wins)
     ddi_edges: dict[tuple[str, str], tuple[str, str]] = {}
     for _, row in ddi_df.iterrows():
         d1, d2 = row["drug_1_id"], row["drug_2_id"]
@@ -258,24 +282,26 @@ def main() -> None:
         pair = (d1, d2) if d1 < d2 else (d2, d1)
         desc = str(row["Interaction Description"]).strip()
         sev = classify_ddi_severity(desc)
-        if pair not in ddi_edges:
+        if pair not in ddi_edges or (sev == "Critical" and ddi_edges[pair][0] != "Critical"):
             ddi_edges[pair] = (sev, desc)
 
     ddi_out = [
         {"drug_1": p[0], "drug_2": p[1], "severity": v[0], "description": v[1]}
-        for p, v in ddi_edges.items()
+        for p, v in sorted(ddi_edges.items())
     ]
     pd.DataFrame(ddi_out).to_csv(OUT_DIR / "drug_interactions.csv", index=False)
 
     # 6. CONTRAINDICATED_FOR (class-level + drug-level pregnancy/alcohol)
+    missing = sorted({cls for cls, _, _ in CLASS_CONTRAINDICATIONS} - classes_set)
+    if missing:
+        raise SystemExit(f"CLASS_CONTRAINDICATIONS names classes that are not in the data: {missing}")
     class_contras = [
         {"target_type": "DrugClass", "source_name": cls, "condition": cond, "reason": reason}
         for cls, cond, reason in CLASS_CONTRAINDICATIONS
-        if cls in classes_set
     ]
     drug_contras: list[dict[str, str]] = []
     seen_drug_contra: set[tuple[str, str]] = set()
-    for d_id, rec in drug_records.items():
+    for d_id, rec in sorted(drug_records.items()):
         if rec["pregnancy_category"] in ("D", "X") and (d_id, "Pregnancy") not in seen_drug_contra:
             seen_drug_contra.add((d_id, "Pregnancy"))
             drug_contras.append({
@@ -290,7 +316,7 @@ def main() -> None:
                 "target_type": "Drug",
                 "source_name": d_id,
                 "condition": "Alcohol Use",
-                "reason": "Severe interaction with alcohol.",
+                "reason": "Drugs.com flags an interaction between this drug and alcohol.",
             })
 
     pd.DataFrame(class_contras + drug_contras).to_csv(OUT_DIR / "contraindications.csv", index=False)

@@ -1,8 +1,91 @@
-## Inference Rules
+# PharmaGuard KG
 
-The system uses a Cypher-based multi-hop inference engine to analyze drug interactions, contraindications, overlapping adverse effects, and alternative medications.
+A clinical decision-support prototype. Given a patient's conditions, the drugs they
+already take and a new drug to prescribe, it queries a Neo4j knowledge graph and
+answers: is this prescription safe, why, and what could be given instead.
 
-### 1. Knowledge Graph Inference Rules
+Built from two public Kaggle datasets: DrugBank drug-drug interactions (191k pairs)
+and the Drugs.com drugs / side effects / conditions table (2.9k drugs).
+
+> Coursework project. Not for clinical use.
+
+## How it fits together
+
+```
+data/raw/*.csv
+   │  scripts/01_clean_and_merge.py   normalise names, resolve entities, grade severity
+   ▼
+data/processed/*.csv
+   │  scripts/02_load_neo4j.py        constraints + batched MERGE
+   ▼
+Neo4j graph ── src/inference_engine.py (Cypher rules + verdict) ── app.py (Streamlit)
+```
+
+Graph model:
+
+| Node | Key | Relationships |
+| --- | --- | --- |
+| `Drug` | `drug_id` | `INTERACTS_WITH` Drug, `BELONGS_TO` DrugClass, `TREATS` / `CONTRAINDICATED_FOR` MedicalCondition, `HAS_ADVERSE_EFFECT` SideEffect |
+| `DrugClass` | `name` | `CONTRAINDICATED_FOR` MedicalCondition |
+| `MedicalCondition` | `name` | |
+| `SideEffect` | `name` (+ `organ`) | |
+
+Size after loading: 3,370 drugs, 243 classes, 54 conditions, 15 adverse effects,
+191,135 interactions (12,997 graded Critical), 1,218 contraindications.
+
+## Setup
+
+Needs Python 3.10+ and Neo4j 5.
+
+```bash
+python -m venv .venv
+.venv\Scriptsctivate            # Linux/macOS: source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Start Neo4j any way you like, for example with Docker:
+
+```bash
+docker run -d --name pharmaguard-neo4j -p 7474:7474 -p 7687:7687 -e NEO4J_AUTH=neo4j/neo4j123 neo4j:5
+```
+
+The app connects to `bolt://localhost:7687` as `neo4j` / `neo4j123` by default.
+To use other settings, copy `.env.example` to `.env` and edit it.
+
+Load the graph (about a minute) and start the app:
+
+```bash
+python scripts/02_load_neo4j.py --reset
+streamlit run app.py
+```
+
+`data/processed/` is committed, so the cleaning step is only needed if you change
+the raw data or the cleaning rules:
+
+```bash
+python scripts/01_clean_and_merge.py
+```
+
+## Tests
+
+```bash
+pip install -r requirements-dev.txt
+playwright install chromium        # only for the browser test
+pytest
+```
+
+| File | What it checks | Needs |
+| --- | --- | --- |
+| `tests/test_cleaning.py` | name normalisation, severity grading, processed CSV integrity | nothing |
+| `tests/test_verdict.py` | verdict rules DR-01..DR-05 | nothing |
+| `tests/test_inference.py` | the Cypher rules against the real graph | Neo4j |
+| `tests/test_website.py` | the Streamlit app in a headless browser | Neo4j, Chromium |
+
+Tests that need Neo4j are skipped when it is not running.
+
+## Inference rules
+
+### Graph inference rules (Cypher)
 
 | Rule ID | Inference Rule                        | Condition (IF)                                                                                             | Conclusion (THEN)                                                      |
 | ------- | ------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
@@ -12,9 +95,9 @@ The system uses a Cypher-based multi-hop inference engine to analyze drug intera
 | IR-04   | Cumulative Organ Toxicity             | The new drug and a current drug share the same `HAS_ADVERSE_EFFECT` relationship.                          | Detect overlapping adverse effects and the potentially affected organ. |
 | IR-05   | Alternative Drug Recommendation       | Another drug treats the same medical condition and passes the implemented safety exclusion criteria.       | Recommend the drug as a potential alternative.                         |
 
-### 2. Prescription Risk Assessment Rules
+### Verdict rules (Python)
 
-The Python inference engine evaluates the detected findings and assigns a final prescription verdict.
+`decide_verdict()` in `src/inference_engine.py` turns the findings into one verdict.
 
 | Rule ID | Condition                                                                                  | Final Verdict             |
 | ------- | ------------------------------------------------------------------------------------------ | ------------------------- |
@@ -24,28 +107,39 @@ The Python inference engine evaluates the detected findings and assigns a final 
 | DR-04   | No critical findings or Drug-Drug Interactions exist, but cumulative toxicity is detected. | Moderate Warning          |
 | DR-05   | No Drug-Drug Interactions, contraindications, or cumulative toxicities are detected.       | Safe                      |
 
-### 3. Alternative Drug Ranking
+### How interaction severity is graded
 
-Potential alternatives are filtered and ranked according to the following criteria:
+The DrugBank descriptions follow fixed templates, so `classify_ddi_severity()` reads
+the effect out of the sentence instead of searching for loose keywords.
 
-1. Non-combination drugs are prioritized.
-2. Drugs with DDI data coverage from both sources are prioritized.
-3. OTC and Rx/OTC drugs are prioritized.
-4. Alternatives with fewer Moderate interactions are ranked higher.
-5. Drug names are sorted alphabetically as the final tie-breaker.
+An interaction is **Critical** when it *increases* an anticoagulant, nephrotoxic,
+hepatotoxic, cardiotoxic, neurotoxic, ototoxic, arrhythmogenic, QTc-prolonging,
+serotonergic, respiratory-depressant, hyperkalemic, myelosuppressive, ulcerogenic or
+thrombogenic effect, when it *decreases* anticoagulation, or when it raises the risk
+of bleeding, QTc prolongation, hyperkalemia or heart failure. Everything else is
+**Moderate**.
 
-A maximum of 10 alternative drugs is returned.
+### Alternative drug ranking
 
-**Alternative Exclusion Criteria:**
+A candidate must treat a condition the new drug treats. It is left out if it
 
-- The candidate is the same as the newly prescribed drug.
-- The candidate is already included in the patient's current medication list.
-- The candidate has a Critical interaction with any current drug.
-- The candidate has a direct contraindication with one of the patient's conditions.
-- The candidate's drug class has a contraindication with one of the patient's conditions.
+- is the new drug itself or one of the patient's current drugs,
+- has a Critical interaction with a current drug, or
+- is contraindicated (directly or through its class) for one of the patient's conditions.
 
-### 4. Inference Workflow
+The rest are ranked: single-ingredient drugs first, then drugs present in both
+datasets, then OTC availability, then fewest Moderate interactions, then name.
+At most 10 are returned, one row per drug.
 
-Patient Data → Cypher Inference Queries → Python Risk Assessment → Final Verdict → Alternative Recommendations and Graph Visualization
+## Known limits
 
-**Note:** A `Safe` verdict means that no risks were detected by the implemented rules and available knowledge graph data. It does not guarantee clinical safety.
+- Severity comes from the wording of the dataset, not from a clinical severity
+  scale. For example the data records an anticoagulant interaction between warfarin
+  and acetaminophen, so acetaminophen is not offered to a warfarin patient even
+  though it is the usual choice in practice.
+- Adverse effects are extracted from free text with 15 regular expressions, so the
+  "cumulative toxicity" rule is coarse.
+- The class-level contraindications are a hand-written list of 12 rules in
+  `scripts/01_clean_and_merge.py`.
+- A `Safe` verdict means the rules found nothing in the available data. It does not
+  mean the prescription is clinically safe.

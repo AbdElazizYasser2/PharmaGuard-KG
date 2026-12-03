@@ -1,23 +1,39 @@
-"""Bulk-load processed CSVs into Neo4j using constraints and batched MERGE."""
+"""Bulk-load the processed CSVs into Neo4j using constraints and batched MERGE.
+
+Usage:
+    python scripts/02_load_neo4j.py           # upsert into the existing graph
+    python scripts/02_load_neo4j.py --reset   # wipe the graph first (use after re-cleaning)
+"""
 
 from __future__ import annotations
-from dotenv import load_dotenv
 
-import os
+import argparse
+import sys
 from pathlib import Path
 
 import pandas as pd
-from neo4j import GraphDatabase, RoutingControl
+from neo4j import RoutingControl
 
-load_dotenv()
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
 
-DATA_DIR = Path("data/processed")
-CONSTRAINTS_PATH = Path("cypher/schema_constraints.cypher")
+from src.db import NEO4J_DATABASE, NEO4J_URI, close_driver, get_driver  # noqa: E402
 
-NEO4J_URI = os.getenv("NEO4J_URI", "bolt://localhost:7687")
-NEO4J_USER = os.getenv("NEO4J_USER", "neo4j")
-NEO4J_PASSWORD = os.getenv("NEO4J_PASSWORD", "neo4j123")
-NEO4J_DATABASE = os.getenv("NEO4J_DATABASE", "neo4j")
+DATA_DIR = ROOT / "data/processed"
+CONSTRAINTS_PATH = ROOT / "cypher/schema_constraints.cypher"
+
+
+def reset_graph(driver) -> None:
+    """Delete every node and relationship, a batch at a time so memory stays bounded."""
+    while True:
+        records, _, _ = driver.execute_query(
+            "MATCH (n) WITH n LIMIT 5000 DETACH DELETE n RETURN count(*) AS deleted",
+            database_=NEO4J_DATABASE,
+            routing_=RoutingControl.WRITE,
+        )
+        if records[0]["deleted"] == 0:
+            break
+    print("Cleared existing graph.")
 
 
 def run_batched(driver, query: str, records: list[dict], batch_size: int = 5000, label: str = "") -> None:
@@ -35,8 +51,18 @@ def run_batched(driver, query: str, records: list[dict], batch_size: int = 5000,
 
 
 def main() -> None:
-    driver = GraphDatabase.driver(NEO4J_URI, auth=(NEO4J_USER, NEO4J_PASSWORD))
-    driver.verify_connectivity()
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--reset", action="store_true", help="delete the existing graph before loading")
+    args = parser.parse_args()
+
+    driver = get_driver()
+    try:
+        driver.verify_connectivity()
+    except Exception as exc:
+        raise SystemExit(f"Cannot reach Neo4j at {NEO4J_URI}: {exc}") from exc
+
+    if args.reset:
+        reset_graph(driver)
 
     # 1. Apply schema constraints and indexes
     for stmt in CONSTRAINTS_PATH.read_text(encoding="utf-8").split(";"):
@@ -184,17 +210,19 @@ def main() -> None:
           UNION ALL MATCH (c:MedicalCondition) RETURN 'MedicalCondition' AS label, count(c) AS cnt
           UNION ALL MATCH (s:SideEffect) RETURN 'SideEffect' AS label, count(s) AS cnt
           UNION ALL MATCH (dc:DrugClass) RETURN 'DrugClass' AS label, count(dc) AS cnt
+          UNION ALL MATCH ()-[r:INTERACTS_WITH]->() RETURN 'INTERACTS_WITH' AS label, count(r) AS cnt
+          UNION ALL MATCH ()-[r:CONTRAINDICATED_FOR]->() RETURN 'CONTRAINDICATED_FOR' AS label, count(r) AS cnt
         }
         RETURN label, cnt
         """,
         database_=NEO4J_DATABASE,
         routing_=RoutingControl.READ,
     )
-    print("\n=== Neo4j Node Counts ===")
+    print("\n=== Neo4j counts ===")
     for r in recs:
         print(f"  {r['label']}: {r['cnt']}")
 
-    driver.close()
+    close_driver()
 
 
 if __name__ == "__main__":

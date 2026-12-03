@@ -1,12 +1,12 @@
-"""Shared Neo4j driver and query helper following Chapter 5 best practices."""
+"""Neo4j connection settings and the two query helpers used by the project."""
 
 from __future__ import annotations
-from dotenv import load_dotenv
 
 import os
 from functools import lru_cache
 from typing import Any
 
+from dotenv import load_dotenv
 from neo4j import Driver, GraphDatabase, RoutingControl
 
 load_dotenv()
@@ -19,14 +19,24 @@ NEO4J_DATABASE = os.getenv("NEO4J_DATABASE", "neo4j")
 
 @lru_cache(maxsize=1)
 def get_driver() -> Driver:
-    """Return a singleton Neo4j Driver instance for the application lifetime."""
-    return GraphDatabase.driver(NEO4J_URI, auth=(NEO4J_USER, NEO4J_PASSWORD))
+    """Return the single Driver shared by the whole process."""
+    return GraphDatabase.driver(
+        NEO4J_URI,
+        auth=(NEO4J_USER, NEO4J_PASSWORD),
+        connection_timeout=5,
+    )
+
+
+def close_driver() -> None:
+    """Close the shared driver (used by scripts and tests on shutdown)."""
+    if get_driver.cache_info().currsize:
+        get_driver().close()
+        get_driver.cache_clear()
 
 
 def run_read(query: str, params: dict[str, Any] | None = None) -> list[dict[str, Any]]:
-    """Execute a parameterized read-only Cypher query and return list of dicts."""
-    driver = get_driver()
-    records, _, _ = driver.execute_query(
+    """Run a parameterised read query and return the rows as plain dicts."""
+    records, _, _ = get_driver().execute_query(
         query,
         parameters_=params or {},
         database_=NEO4J_DATABASE,
@@ -36,9 +46,8 @@ def run_read(query: str, params: dict[str, Any] | None = None) -> list[dict[str,
 
 
 def run_write(query: str, params: dict[str, Any] | None = None) -> None:
-    """Execute a parameterized write Cypher query."""
-    driver = get_driver()
-    driver.execute_query(
+    """Run a parameterised write query."""
+    get_driver().execute_query(
         query,
         parameters_=params or {},
         database_=NEO4J_DATABASE,

@@ -5,1211 +5,1215 @@ DrugClass,Nonsteroidal anti-inflammatory drugs,Hypertension,NSAIDs can cause sod
 DrugClass,Nonsteroidal anti-inflammatory drugs,Heart Failure,NSAIDs increase fluid retention and risk of heart failure exacerbation.
 DrugClass,Salicylates,Stomach Ulcer,Salicylates irritate the gastric lining and increase GI bleeding risk.
 DrugClass,Platelet aggregation inhibitors,Stomach Ulcer,Antiplatelet agents increase the risk of severe gastrointestinal bleeding.
+DrugClass,Non-cardioselective beta blockers,Asthma,Non-selective beta-blockers can trigger bronchospasm in asthma patients.
 DrugClass,Angiotensin Converting Enzyme Inhibitors,Pregnancy,ACE inhibitors carry fetal toxicity risk during pregnancy.
+DrugClass,Angiotensin receptor blockers,Pregnancy,ARBs are contraindicated in pregnancy due to fetal toxicity.
+DrugClass,Statins,Liver Disease,Statins are metabolized by the liver and contraindicated in active liver disease.
+DrugClass,Non-sulfonylureas,Chronic Kidney Disease,Metformin and related agents carry lactic acidosis risk in severe renal impairment.
 DrugClass,Sulfonylureas,Liver Disease,Impaired hepatic metabolism increases severe hypoglycemia risk.
-Drug,ziprasidone,Alcohol Use,Severe interaction with alcohol.
-Drug,sertraline,Alcohol Use,Severe interaction with alcohol.
-Drug,glipizide,Alcohol Use,Severe interaction with alcohol.
-Drug,nortriptyline,Alcohol Use,Severe interaction with alcohol.
-Drug,sufentanil,Alcohol Use,Severe interaction with alcohol.
-Drug,levorphanol,Alcohol Use,Severe interaction with alcohol.
-Drug,benzphetamine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,benzphetamine,Alcohol Use,Severe interaction with alcohol.
-Drug,tranylcypromine,Alcohol Use,Severe interaction with alcohol.
-Drug,trospium,Alcohol Use,Severe interaction with alcohol.
-Drug,rosiglitazone,Alcohol Use,Severe interaction with alcohol.
-Drug,clevidipine,Alcohol Use,Severe interaction with alcohol.
-Drug,mycophenolate mofetil,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,zonisamide,Alcohol Use,Severe interaction with alcohol.
-Drug,dexchlorpheniramine maleate,Alcohol Use,Severe interaction with alcohol.
-Drug,zaleplon,Alcohol Use,Severe interaction with alcohol.
-Drug,zolpidem,Alcohol Use,Severe interaction with alcohol.
-Drug,oxazepam,Alcohol Use,Severe interaction with alcohol.
-Drug,quinapril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,saxagliptin,Alcohol Use,Severe interaction with alcohol.
-Drug,mefenamic acid,Alcohol Use,Severe interaction with alcohol.
-Drug,pentobarbital,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,pentobarbital,Alcohol Use,Severe interaction with alcohol.
-Drug,amoxapine,Alcohol Use,Severe interaction with alcohol.
-Drug,levetiracetam,Alcohol Use,Severe interaction with alcohol.
-Drug,desvenlafaxine,Alcohol Use,Severe interaction with alcohol.
-Drug,phenobarbital,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,phenobarbital,Alcohol Use,Severe interaction with alcohol.
-Drug,atenolol,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,atenolol,Alcohol Use,Severe interaction with alcohol.
-Drug,lixisenatide,Alcohol Use,Severe interaction with alcohol.
-Drug,dimenhydrinate,Alcohol Use,Severe interaction with alcohol.
-Drug,pindolol,Alcohol Use,Severe interaction with alcohol.
-Drug,cyproheptadine,Alcohol Use,Severe interaction with alcohol.
-Drug,azilsartan medoxomil,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,azilsartan medoxomil,Alcohol Use,Severe interaction with alcohol.
-Drug,chlordiazepoxide,Alcohol Use,Severe interaction with alcohol.
-Drug,alogliptin,Alcohol Use,Severe interaction with alcohol.
-Drug,irbesartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,desipramine,Alcohol Use,Severe interaction with alcohol.
-Drug,propranolol,Alcohol Use,Severe interaction with alcohol.
-Drug,lisinopril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,triazolam,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,triazolam,Alcohol Use,Severe interaction with alcohol.
-Drug,acarbose,Alcohol Use,Severe interaction with alcohol.
-Drug,nebivolol,Alcohol Use,Severe interaction with alcohol.
-Drug,brexpiprazole,Alcohol Use,Severe interaction with alcohol.
-Drug,cetirizine,Alcohol Use,Severe interaction with alcohol.
-Drug,codeine,Alcohol Use,Severe interaction with alcohol.
-Drug,orphenadrine,Alcohol Use,Severe interaction with alcohol.
-Drug,hydromorphone,Alcohol Use,Severe interaction with alcohol.
-Drug,oxcarbazepine,Alcohol Use,Severe interaction with alcohol.
-Drug,olopatadine,Alcohol Use,Severe interaction with alcohol.
-Drug,lorazepam,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,lorazepam,Alcohol Use,Severe interaction with alcohol.
-Drug,clonazepam,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,clonazepam,Alcohol Use,Severe interaction with alcohol.
-Drug,vincristine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,metformin,Alcohol Use,Severe interaction with alcohol.
-Drug,tolmetin,Alcohol Use,Severe interaction with alcohol.
-Drug,enalapril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,clemastine,Alcohol Use,Severe interaction with alcohol.
-Drug,tiagabine,Alcohol Use,Severe interaction with alcohol.
-Drug,etoposide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,nitroglycerin,Alcohol Use,Severe interaction with alcohol.
-Drug,hydroxyurea,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,nadolol,Alcohol Use,Severe interaction with alcohol.
-Drug,tramadol,Alcohol Use,Severe interaction with alcohol.
-Drug,tigecycline,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,verapamil,Alcohol Use,Severe interaction with alcohol.
-Drug,metolazone,Alcohol Use,Severe interaction with alcohol.
-Drug,fluvastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,fluvastatin,Alcohol Use,Severe interaction with alcohol.
-Drug,ifosfamide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,ifosfamide,Alcohol Use,Severe interaction with alcohol.
-Drug,asenapine,Alcohol Use,Severe interaction with alcohol.
-Drug,fluoxetine,Alcohol Use,Severe interaction with alcohol.
-Drug,labetalol,Alcohol Use,Severe interaction with alcohol.
-Drug,imipramine,Alcohol Use,Severe interaction with alcohol.
-Drug,temazepam,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,temazepam,Alcohol Use,Severe interaction with alcohol.
-Drug,sitagliptin,Alcohol Use,Severe interaction with alcohol.
-Drug,ramelteon,Alcohol Use,Severe interaction with alcohol.
-Drug,benazepril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,benazepril,Alcohol Use,Severe interaction with alcohol.
-Drug,suvorexant,Alcohol Use,Severe interaction with alcohol.
-Drug,olmesartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,tolterodine,Alcohol Use,Severe interaction with alcohol.
-Drug,promethazine,Alcohol Use,Severe interaction with alcohol.
-Drug,selegiline,Alcohol Use,Severe interaction with alcohol.
-Drug,fosinopril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,captopril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,terazosin,Alcohol Use,Severe interaction with alcohol.
-Drug,duloxetine,Alcohol Use,Severe interaction with alcohol.
-Drug,oxaprozin,Alcohol Use,Severe interaction with alcohol.
-Drug,minocycline,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,gabapentin,Alcohol Use,Severe interaction with alcohol.
-Drug,fenoprofen,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,fenoprofen,Alcohol Use,Severe interaction with alcohol.
-Drug,perampanel,Alcohol Use,Severe interaction with alcohol.
-Drug,metronidazole,Alcohol Use,Severe interaction with alcohol.
-Drug,doxorubicin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,nateglinide,Alcohol Use,Severe interaction with alcohol.
-Drug,amobarbital,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,amobarbital,Alcohol Use,Severe interaction with alcohol.
-Drug,losartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,esmolol,Alcohol Use,Severe interaction with alcohol.
-Drug,hydroxyzine,Alcohol Use,Severe interaction with alcohol.
-Drug,pitavastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,pitavastatin,Alcohol Use,Severe interaction with alcohol.
-Drug,lamotrigine,Alcohol Use,Severe interaction with alcohol.
-Drug,repaglinide,Alcohol Use,Severe interaction with alcohol.
-Drug,lisdexamfetamine,Alcohol Use,Severe interaction with alcohol.
-Drug,acetohydroxamic acid,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,sildenafil,Alcohol Use,Severe interaction with alcohol.
-Drug,buprenorphine,Alcohol Use,Severe interaction with alcohol.
-Drug,topiramate,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,topiramate,Alcohol Use,Severe interaction with alcohol.
-Drug,choline magnesium trisalicylate,Alcohol Use,Severe interaction with alcohol.
-Drug,moexipril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,eszopiclone,Alcohol Use,Severe interaction with alcohol.
-Drug,clomipramine,Alcohol Use,Severe interaction with alcohol.
-Drug,valproic acid,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,valproic acid,Alcohol Use,Severe interaction with alcohol.
-Drug,efavirenz,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,efavirenz,Alcohol Use,Severe interaction with alcohol.
-Drug,ivermectin,Alcohol Use,Severe interaction with alcohol.
-Drug,doxazosin,Alcohol Use,Severe interaction with alcohol.
-Drug,ramipril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,citalopram,Alcohol Use,Severe interaction with alcohol.
-Drug,orlistat,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,indapamide,Alcohol Use,Severe interaction with alcohol.
-Drug,valsartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,acebutolol,Alcohol Use,Severe interaction with alcohol.
-Drug,butorphanol,Alcohol Use,Severe interaction with alcohol.
-Drug,ketamine,Alcohol Use,Severe interaction with alcohol.
-Drug,tetracycline,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,lurasidone,Alcohol Use,Severe interaction with alcohol.
-Drug,vilazodone,Alcohol Use,Severe interaction with alcohol.
-Drug,diclofenac,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,diclofenac,Alcohol Use,Severe interaction with alcohol.
-Drug,glimepiride,Alcohol Use,Severe interaction with alcohol.
-Drug,paroxetine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,paroxetine,Alcohol Use,Severe interaction with alcohol.
-Drug,carbinoxamine,Alcohol Use,Severe interaction with alcohol.
-Drug,trazodone,Alcohol Use,Severe interaction with alcohol.
-Drug,quetiapine,Alcohol Use,Severe interaction with alcohol.
-Drug,magnesium salicylate,Alcohol Use,Severe interaction with alcohol.
-Drug,midazolam,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,midazolam,Alcohol Use,Severe interaction with alcohol.
-Drug,bendroflumethiazide,Alcohol Use,Severe interaction with alcohol.
-Drug,diethylpropion,Alcohol Use,Severe interaction with alcohol.
-Drug,doxylamine,Alcohol Use,Severe interaction with alcohol.
-Drug,thiotepa,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,mercaptopurine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,loperamide,Alcohol Use,Severe interaction with alcohol.
-Drug,amitriptyline,Alcohol Use,Severe interaction with alcohol.
-Drug,alprostadil,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,paliperidone,Alcohol Use,Severe interaction with alcohol.
-Drug,zoledronic acid,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,vortioxetine,Alcohol Use,Severe interaction with alcohol.
-Drug,levocetirizine,Alcohol Use,Severe interaction with alcohol.
-Drug,phendimetrazine,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen,Alcohol Use,Severe interaction with alcohol.
-Drug,avanafil,Alcohol Use,Severe interaction with alcohol.
-Drug,ethosuximide,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorothiazide,Alcohol Use,Severe interaction with alcohol.
-Drug,fentanyl,Alcohol Use,Severe interaction with alcohol.
-Drug,morphine,Alcohol Use,Severe interaction with alcohol.
-Drug,rosuvastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,rosuvastatin,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorpheniramine,Alcohol Use,Severe interaction with alcohol.
-Drug,risperidone,Alcohol Use,Severe interaction with alcohol.
-Drug,methylphenidate,Alcohol Use,Severe interaction with alcohol.
-Drug,doxycycline,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,doxycycline,Alcohol Use,Severe interaction with alcohol.
-Drug,guanabenz,Alcohol Use,Severe interaction with alcohol.
-Drug,ergotamine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,bromocriptine,Alcohol Use,Severe interaction with alcohol.
-Drug,escitalopram,Alcohol Use,Severe interaction with alcohol.
-Drug,fluvoxamine,Alcohol Use,Severe interaction with alcohol.
-Drug,methotrexate,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,methotrexate,Alcohol Use,Severe interaction with alcohol.
-Drug,lovastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,lovastatin,Alcohol Use,Severe interaction with alcohol.
-Drug,eprosartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,naproxen,Alcohol Use,Severe interaction with alcohol.
-Drug,trimipramine,Alcohol Use,Severe interaction with alcohol.
-Drug,miglitol,Alcohol Use,Severe interaction with alcohol.
-Drug,amphetamine,Alcohol Use,Severe interaction with alcohol.
-Drug,cariprazine,Alcohol Use,Severe interaction with alcohol.
-Drug,estazolam,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,estazolam,Alcohol Use,Severe interaction with alcohol.
-Drug,phentermine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,phentermine,Alcohol Use,Severe interaction with alcohol.
-Drug,lacosamide,Alcohol Use,Severe interaction with alcohol.
-Drug,hyoscyamine,Alcohol Use,Severe interaction with alcohol.
-Drug,empagliflozin,Alcohol Use,Severe interaction with alcohol.
-Drug,metoprolol,Alcohol Use,Severe interaction with alcohol.
-Drug,thioridazine,Alcohol Use,Severe interaction with alcohol.
-Drug,buspirone,Alcohol Use,Severe interaction with alcohol.
-Drug,atorvastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,atorvastatin,Alcohol Use,Severe interaction with alcohol.
-Drug,diazepam,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,diazepam,Alcohol Use,Severe interaction with alcohol.
-Drug,ibuprofen,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorpromazine,Alcohol Use,Severe interaction with alcohol.
-Drug,phenytoin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,phenytoin,Alcohol Use,Severe interaction with alcohol.
-Drug,cyclophosphamide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,cefotetan,Alcohol Use,Severe interaction with alcohol.
-Drug,flurazepam,Alcohol Use,Severe interaction with alcohol.
-Drug,torasemide,Alcohol Use,Severe interaction with alcohol.
-Drug,olanzapine,Alcohol Use,Severe interaction with alcohol.
-Drug,protriptyline,Alcohol Use,Severe interaction with alcohol.
-Drug,metoclopramide,Alcohol Use,Severe interaction with alcohol.
-Drug,venlafaxine,Alcohol Use,Severe interaction with alcohol.
-Drug,clonidine,Alcohol Use,Severe interaction with alcohol.
-Drug,linagliptin,Alcohol Use,Severe interaction with alcohol.
-Drug,oxymorphone,Alcohol Use,Severe interaction with alcohol.
-Drug,zolmitriptan,Alcohol Use,Severe interaction with alcohol.
-Drug,iloperidone,Alcohol Use,Severe interaction with alcohol.
-Drug,hydrochlorothiazide,Alcohol Use,Severe interaction with alcohol.
-Drug,chloral hydrate,Alcohol Use,Severe interaction with alcohol.
-Drug,meloxicam,Alcohol Use,Severe interaction with alcohol.
-Drug,vardenafil,Alcohol Use,Severe interaction with alcohol.
-Drug,nalbuphine,Alcohol Use,Severe interaction with alcohol.
-Drug,timolol,Alcohol Use,Severe interaction with alcohol.
-Drug,brompheniramine,Alcohol Use,Severe interaction with alcohol.
-Drug,cimetidine,Alcohol Use,Severe interaction with alcohol.
-Drug,meprobamate,Alcohol Use,Severe interaction with alcohol.
-Drug,nabumetone,Alcohol Use,Severe interaction with alcohol.
-Drug,perphenazine,Alcohol Use,Severe interaction with alcohol.
-Drug,salsalate,Alcohol Use,Severe interaction with alcohol.
-Drug,aripiprazole,Alcohol Use,Severe interaction with alcohol.
-Drug,carbamazepine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,carbamazepine,Alcohol Use,Severe interaction with alcohol.
-Drug,tobramycin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,gentamicin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,piroxicam,Alcohol Use,Severe interaction with alcohol.
-Drug,aspirin,Alcohol Use,Severe interaction with alcohol.
-Drug,carboplatin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,prochlorperazine,Alcohol Use,Severe interaction with alcohol.
-Drug,tapentadol,Alcohol Use,Severe interaction with alcohol.
-Drug,penicillamine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,fludarabine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,clozapine,Alcohol Use,Severe interaction with alcohol.
-Drug,azathioprine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,prazosin,Alcohol Use,Severe interaction with alcohol.
-Drug,methadone,Alcohol Use,Severe interaction with alcohol.
-Drug,ketorolac,Alcohol Use,Severe interaction with alcohol.
-Drug,tadalafil,Alcohol Use,Severe interaction with alcohol.
-Drug,isotretinoin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,isotretinoin,Alcohol Use,Severe interaction with alcohol.
-Drug,tazarotene,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,primidone,Alcohol Use,Severe interaction with alcohol.
-Drug,betaxolol,Alcohol Use,Severe interaction with alcohol.
-Drug,nimodipine,Alcohol Use,Severe interaction with alcohol.
-Drug,dextroamphetamine,Alcohol Use,Severe interaction with alcohol.
-Drug,lomitapide,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,lomitapide,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorambucil,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,topotecan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,cyclobenzaprine,Alcohol Use,Severe interaction with alcohol.
-Drug,thiothixene,Alcohol Use,Severe interaction with alcohol.
-Drug,leflunomide,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,leflunomide,Alcohol Use,Severe interaction with alcohol.
-Drug,ketoprofen,Alcohol Use,Severe interaction with alcohol.
-Drug,oxybutynin,Alcohol Use,Severe interaction with alcohol.
-Drug,glyburide,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorthalidone,Alcohol Use,Severe interaction with alcohol.
-Drug,bisoprolol,Alcohol Use,Severe interaction with alcohol.
-Drug,amiloride,Alcohol Use,Severe interaction with alcohol.
-Drug,fluorouracil,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,niacin,Alcohol Use,Severe interaction with alcohol.
-Drug,dihydroergotamine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,carvedilol,Alcohol Use,Severe interaction with alcohol.
-Drug,flurbiprofen,Alcohol Use,Severe interaction with alcohol.
-Drug,meperidine,Alcohol Use,Severe interaction with alcohol.
-Drug,abacavir,Alcohol Use,Severe interaction with alcohol.
-Drug,vigabatrin,Alcohol Use,Severe interaction with alcohol.
-Drug,methsuximide,Alcohol Use,Severe interaction with alcohol.
-Drug,methoxsalen,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,pioglitazone,Alcohol Use,Severe interaction with alcohol.
-Drug,mirtazapine,Alcohol Use,Severe interaction with alcohol.
-Drug,vinblastine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,trifluoperazine,Alcohol Use,Severe interaction with alcohol.
-Drug,raloxifene,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,bupropion,Alcohol Use,Severe interaction with alcohol.
-Drug,spironolactone,Alcohol Use,Severe interaction with alcohol.
-Drug,loxapine,Alcohol Use,Severe interaction with alcohol.
-Drug,alfentanil,Alcohol Use,Severe interaction with alcohol.
-Drug,pravastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,pravastatin,Alcohol Use,Severe interaction with alcohol.
-Drug,dapagliflozin,Alcohol Use,Severe interaction with alcohol.
-Drug,telmisartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,telmisartan,Alcohol Use,Severe interaction with alcohol.
-Drug,quazepam,Alcohol Use,Severe interaction with alcohol.
-Drug,oxycodone,Alcohol Use,Severe interaction with alcohol.
-Drug,furosemide,Alcohol Use,Severe interaction with alcohol.
-Drug,aliskiren,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,brivaracetam,Alcohol Use,Severe interaction with alcohol.
-Drug,azelastine,Alcohol Use,Severe interaction with alcohol.
-Drug,pregabalin,Alcohol Use,Severe interaction with alcohol.
-Drug,phenelzine,Alcohol Use,Severe interaction with alcohol.
-Drug,doxepin,Alcohol Use,Severe interaction with alcohol.
-Drug,amikacin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,canagliflozin,Alcohol Use,Severe interaction with alcohol.
-Drug,sulindac,Alcohol Use,Severe interaction with alcohol.
-Drug,isocarboxazid,Alcohol Use,Severe interaction with alcohol.
-Drug,alprazolam,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,alprazolam,Alcohol Use,Severe interaction with alcohol.
-Drug,nefazodone,Alcohol Use,Severe interaction with alcohol.
-Drug,acitretin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,acitretin,Alcohol Use,Severe interaction with alcohol.
-Drug,dexbrompheniramine,Alcohol Use,Severe interaction with alcohol.
-Drug,trandolapril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,etodolac,Alcohol Use,Severe interaction with alcohol.
-Drug,indomethacin,Alcohol Use,Severe interaction with alcohol.
-Drug,levomilnacipran,Alcohol Use,Severe interaction with alcohol.
-Drug,hydrocodone,Alcohol Use,Severe interaction with alcohol.
-Drug,guanfacine,Alcohol Use,Severe interaction with alcohol.
-Drug,perindopril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,dactinomycin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,eplerenone,Alcohol Use,Severe interaction with alcohol.
-Drug,simvastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,simvastatin,Alcohol Use,Severe interaction with alcohol.
-Drug,erythromycin,Alcohol Use,Severe interaction with alcohol.
-Drug,bactrim,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,bactrim,Alcohol Use,Severe interaction with alcohol.
-Drug,septra,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,septra,Alcohol Use,Severe interaction with alcohol.
-Drug,tazorac,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,acticlate,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,acticlate,Alcohol Use,Severe interaction with alcohol.
-Drug,doxy 100,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,doxy 100,Alcohol Use,Severe interaction with alcohol.
-Drug,sulfamethoxazole / trimethoprim,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,sulfamethoxazole / trimethoprim,Alcohol Use,Severe interaction with alcohol.
-Drug,targadox,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,targadox,Alcohol Use,Severe interaction with alcohol.
-Drug,adoxa,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,adoxa,Alcohol Use,Severe interaction with alcohol.
-Drug,avidoxy,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,avidoxy,Alcohol Use,Severe interaction with alcohol.
-Drug,bactrim ds,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,bactrim ds,Alcohol Use,Severe interaction with alcohol.
-Drug,morgidox,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,morgidox,Alcohol Use,Severe interaction with alcohol.
-Drug,oraxyl,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,oraxyl,Alcohol Use,Severe interaction with alcohol.
-Drug,yaz,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,yaz,Alcohol Use,Severe interaction with alcohol.
-Drug,septra ds,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,septra ds,Alcohol Use,Severe interaction with alcohol.
-Drug,yasmin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,yasmin,Alcohol Use,Severe interaction with alcohol.
+Drug,a-phedrin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,abacavir,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,abacavir / dolutegravir / lamivudine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,abacavir / lamivudine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,abacavir / lamivudine / zidovudine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,abatuss dmx,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
 Drug,absorica ld,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,absorica ld,Alcohol Use,Severe interaction with alcohol.
-Drug,achromycin v,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,amzeeq,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,beyaz,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,beyaz,Alcohol Use,Severe interaction with alcohol.
-Drug,drospirenone / ethinyl estradiol,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,drospirenone / ethinyl estradiol,Alcohol Use,Severe interaction with alcohol.
-Drug,estarylla,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,estarylla,Alcohol Use,Severe interaction with alcohol.
-Drug,ethinyl estradiol / norgestimate,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,ethinyl estradiol / norgestimate,Alcohol Use,Severe interaction with alcohol.
-Drug,gianvi,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,gianvi,Alcohol Use,Severe interaction with alcohol.
-Drug,loryna,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,loryna,Alcohol Use,Severe interaction with alcohol.
-Drug,ocella,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,ocella,Alcohol Use,Severe interaction with alcohol.
-Drug,tri-previfem,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,tri-previfem,Alcohol Use,Severe interaction with alcohol.
-Drug,tri-sprintec,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,tri-sprintec,Alcohol Use,Severe interaction with alcohol.
-Drug,arazlo,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,drospirenone / ethinyl estradiol / levomefolate calcium,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,drospirenone / ethinyl estradiol / levomefolate calcium,Alcohol Use,Severe interaction with alcohol.
-Drug,ethinyl estradiol / norethindrone,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,ethinyl estradiol / norethindrone,Alcohol Use,Severe interaction with alcohol.
-Drug,fabior,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,jasmiel,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,jasmiel,Alcohol Use,Severe interaction with alcohol.
-Drug,lo-zumandimine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,lo-zumandimine,Alcohol Use,Severe interaction with alcohol.
-Drug,mono-linyah,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,mono-linyah,Alcohol Use,Severe interaction with alcohol.
-Drug,nikki,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,nikki,Alcohol Use,Severe interaction with alcohol.
-Drug,syeda,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,syeda,Alcohol Use,Severe interaction with alcohol.
-Drug,tri-estarylla,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,tri-estarylla,Alcohol Use,Severe interaction with alcohol.
-Drug,tri-linyah,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,tri-linyah,Alcohol Use,Severe interaction with alcohol.
-Drug,tri-lo-marzia,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,tri-lo-marzia,Alcohol Use,Severe interaction with alcohol.
-Drug,zarah,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,zarah,Alcohol Use,Severe interaction with alcohol.
-Drug,zumandimine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,zumandimine,Alcohol Use,Severe interaction with alcohol.
-Drug,adderall,Alcohol Use,Severe interaction with alcohol.
-Drug,adderall xr,Alcohol Use,Severe interaction with alcohol.
-Drug,daytrana,Alcohol Use,Severe interaction with alcohol.
-Drug,jornay pm,Alcohol Use,Severe interaction with alcohol.
-Drug,quillichew er,Alcohol Use,Severe interaction with alcohol.
-Drug,amphetamine / dextroamphetamine,Alcohol Use,Severe interaction with alcohol.
-Drug,desoxyn,Alcohol Use,Severe interaction with alcohol.
-Drug,methamphetamine,Alcohol Use,Severe interaction with alcohol.
-Drug,metadate cd,Alcohol Use,Severe interaction with alcohol.
-Drug,adhansia xr,Alcohol Use,Severe interaction with alcohol.
-Drug,mydayis,Alcohol Use,Severe interaction with alcohol.
-Drug,relexxii,Alcohol Use,Severe interaction with alcohol.
-Drug,triumeq,Alcohol Use,Severe interaction with alcohol.
-Drug,atripla,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,atripla,Alcohol Use,Severe interaction with alcohol.
-Drug,abacavir / dolutegravir / lamivudine,Alcohol Use,Severe interaction with alcohol.
-Drug,epzicom,Alcohol Use,Severe interaction with alcohol.
-Drug,efavirenz / emtricitabine / tenofovir,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,efavirenz / emtricitabine / tenofovir,Alcohol Use,Severe interaction with alcohol.
-Drug,abacavir / lamivudine,Alcohol Use,Severe interaction with alcohol.
-Drug,trizivir,Alcohol Use,Severe interaction with alcohol.
-Drug,efavirenz / lamivudine / tenofovir,Alcohol Use,Severe interaction with alcohol.
-Drug,abacavir / lamivudine / zidovudine,Alcohol Use,Severe interaction with alcohol.
-Drug,symfi,Alcohol Use,Severe interaction with alcohol.
-Drug,symfi lo,Alcohol Use,Severe interaction with alcohol.
-Drug,triumeq pd,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorpheniramine / ibuprofen / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,dexbrompheniramine / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,equaline sleep aid,Alcohol Use,Severe interaction with alcohol.
-Drug,equate sleep aid,Alcohol Use,Severe interaction with alcohol.
-Drug,nitrostat,Alcohol Use,Severe interaction with alcohol.
-Drug,toprol-xl,Alcohol Use,Severe interaction with alcohol.
-Drug,amlodipine / atorvastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,amlodipine / atorvastatin,Alcohol Use,Severe interaction with alcohol.
-Drug,bayer aspirin regimen,Alcohol Use,Severe interaction with alcohol.
-Drug,caduet,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,caduet,Alcohol Use,Severe interaction with alcohol.
-Drug,aspiritab,Alcohol Use,Severe interaction with alcohol.
-Drug,nitro-dur,Alcohol Use,Severe interaction with alcohol.
-Drug,kapspargo sprinkle,Alcohol Use,Severe interaction with alcohol.
-Drug,nitro td patch-a,Alcohol Use,Severe interaction with alcohol.
-Drug,minitran,Alcohol Use,Severe interaction with alcohol.
-Drug,alprazolam intensol,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,alprazolam intensol,Alcohol Use,Severe interaction with alcohol.
-Drug,tranxene,Alcohol Use,Severe interaction with alcohol.
-Drug,clorazepate,Alcohol Use,Severe interaction with alcohol.
-Drug,amitriptyline / perphenazine,Alcohol Use,Severe interaction with alcohol.
-Drug,amitriptyline / chlordiazepoxide,Alcohol Use,Severe interaction with alcohol.
-Drug,tranxene t-tab,Alcohol Use,Severe interaction with alcohol.
-Drug,lithium,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,lithium,Alcohol Use,Severe interaction with alcohol.
-Drug,caplyta,Alcohol Use,Severe interaction with alcohol.
-Drug,lumateperone,Alcohol Use,Severe interaction with alcohol.
-Drug,lybalvi,Alcohol Use,Severe interaction with alcohol.
-Drug,depakote,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,depakote,Alcohol Use,Severe interaction with alcohol.
-Drug,divalproex sodium,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,divalproex sodium,Alcohol Use,Severe interaction with alcohol.
-Drug,depakote er,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,depakote er,Alcohol Use,Severe interaction with alcohol.
-Drug,saphris,Alcohol Use,Severe interaction with alcohol.
-Drug,symbyax,Alcohol Use,Severe interaction with alcohol.
-Drug,fluoxetine / olanzapine,Alcohol Use,Severe interaction with alcohol.
-Drug,lithobid,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,lithobid,Alcohol Use,Severe interaction with alcohol.
-Drug,depakote sprinkles,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,depakote sprinkles,Alcohol Use,Severe interaction with alcohol.
-Drug,zyprexa intramuscular,Alcohol Use,Severe interaction with alcohol.
-Drug,olanzapine / samidorphan,Alcohol Use,Severe interaction with alcohol.
-Drug,sulfatrim pediatric,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,sulfatrim pediatric,Alcohol Use,Severe interaction with alcohol.
-Drug,etopophos,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,vytorin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,vytorin,Alcohol Use,Severe interaction with alcohol.
-Drug,niaspan,Alcohol Use,Severe interaction with alcohol.
-Drug,ezetimibe / simvastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,ezetimibe / simvastatin,Alcohol Use,Severe interaction with alcohol.
-Drug,flolipid,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,flolipid,Alcohol Use,Severe interaction with alcohol.
-Drug,atorvastatin / ezetimibe,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,atorvastatin / ezetimibe,Alcohol Use,Severe interaction with alcohol.
-Drug,ezetimibe / rosuvastatin,Alcohol Use,Severe interaction with alcohol.
-Drug,lypqozet,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,lypqozet,Alcohol Use,Severe interaction with alcohol.
-Drug,roszet,Alcohol Use,Severe interaction with alcohol.
-Drug,vicks nyquil d cold and flu nighttime relief,Alcohol Use,Severe interaction with alcohol.
-Drug,vicks nyquil cold & flu nighttime relief,Alcohol Use,Severe interaction with alcohol.
-Drug,coricidin hbp cold & flu,Alcohol Use,Severe interaction with alcohol.
-Drug,vicks dayquil severe cold & flu,Alcohol Use,Severe interaction with alcohol.
-Drug,benadryl allergy,Alcohol Use,Severe interaction with alcohol.
-Drug,vicks dayquil cold & flu relief,Alcohol Use,Severe interaction with alcohol.
-Drug,vicks nyquil severe cold & flu,Alcohol Use,Severe interaction with alcohol.
-Drug,promethazine dm,Alcohol Use,Severe interaction with alcohol.
-Drug,tylenol cold & flu severe,Alcohol Use,Severe interaction with alcohol.
-Drug,coricidin hbp maximum strength flu,Alcohol Use,Severe interaction with alcohol.
-Drug,theraflu nighttime severe cold & cough,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / chlorpheniramine / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,sudafed pe cold & cough,Alcohol Use,Severe interaction with alcohol.
-Drug,banophen,Alcohol Use,Severe interaction with alcohol.
-Drug,benadryl allergy plus cold,Alcohol Use,Severe interaction with alcohol.
-Drug,pseudoephedrine / triprolidine,Alcohol Use,Severe interaction with alcohol.
-Drug,tussionex pennkinetic,Alcohol Use,Severe interaction with alcohol.
-Drug,diphen,Alcohol Use,Severe interaction with alcohol.
-Drug,complete allergy relief,Alcohol Use,Severe interaction with alcohol.
-Drug,tylenol cold,Alcohol Use,Severe interaction with alcohol.
-Drug,dicopanol,Alcohol Use,Severe interaction with alcohol.
-Drug,mucinex fast-max night time cold & flu,Alcohol Use,Severe interaction with alcohol.
-Drug,sudafed pe sinus & allergy,Alcohol Use,Severe interaction with alcohol.
-Drug,tylenol cold multi-symptom severe,Alcohol Use,Severe interaction with alcohol.
-Drug,virtussin dac,Alcohol Use,Severe interaction with alcohol.
-Drug,benadryl allergy plus sinus headache,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / dextromethorphan / doxylamine / pseudoephedrine,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / dextromethorphan / guaifenesin / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / dextromethorphan / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,mucinex fast-max severe cold,Alcohol Use,Severe interaction with alcohol.
-Drug,mucinex fast-max severe congestion & cold,Alcohol Use,Severe interaction with alcohol.
-Drug,sudafed pe pressure+pain+cold,Alcohol Use,Severe interaction with alcohol.
-Drug,sudafed pe severe cold,Alcohol Use,Severe interaction with alcohol.
-Drug,tylenol cold max day,Alcohol Use,Severe interaction with alcohol.
-Drug,vicks nyquil cold & flu nighttime relief (alcohol free),Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / chlorpheniramine / dextromethorphan / pseudoephedrine,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / chlorpheniramine,Alcohol Use,Severe interaction with alcohol.
-Drug,actifed cold and allergy,Alcohol Use,Severe interaction with alcohol.
-Drug,advil allergy sinus,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,advil allergy sinus,Alcohol Use,Severe interaction with alcohol.
-Drug,alka-seltzer plus cold formula sparkling original effervescent tablets,Alcohol Use,Severe interaction with alcohol.
-Drug,aprodine,Alcohol Use,Severe interaction with alcohol.
-Drug,aspirin / chlorpheniramine / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,cheratussin dac,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorpheniramine / hydrocodone,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorpheniramine / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,codeine / guaifenesin / pseudoephedrine,Alcohol Use,Severe interaction with alcohol.
-Drug,coricidin hbp nighttime multi-symptom cold,Alcohol Use,Severe interaction with alcohol.
-Drug,dextromethorphan / promethazine,Alcohol Use,Severe interaction with alcohol.
-Drug,diphenhydramine / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,drixoral cold and allergy,Alcohol Use,Severe interaction with alcohol.
-Drug,ed a-hist,Alcohol Use,Severe interaction with alcohol.
-Drug,robitussin peak cold nighttime nasal relief,Alcohol Use,Severe interaction with alcohol.
-Drug,theraflu daytime severe cold & cough,Alcohol Use,Severe interaction with alcohol.
-Drug,tussicaps,Alcohol Use,Severe interaction with alcohol.
-Drug,tylenol cold multi-symptom nighttime,Alcohol Use,Severe interaction with alcohol.
-Drug,a-phedrin,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / chlorpheniramine / dextromethorphan / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / dextromethorphan / doxylamine / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / dextromethorphan / doxylamine,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / dextromethorphan / guaifenesin / pseudoephedrine,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / dextromethorphan / pseudoephedrine,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / diphenhydramine / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / pheniramine / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,advil congestion relief,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,advil congestion relief,Alcohol Use,Severe interaction with alcohol.
-Drug,advil sinus congestion & pain,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,advil sinus congestion & pain,Alcohol Use,Severe interaction with alcohol.
-Drug,ala-hist pe,Alcohol Use,Severe interaction with alcohol.
-Drug,alka-seltzer plus-d multi-symptom sinus & cold liquid gels,Alcohol Use,Severe interaction with alcohol.
-Drug,allergy multi-symptom,Alcohol Use,Severe interaction with alcohol.
-Drug,biotussin dac,Alcohol Use,Severe interaction with alcohol.
-Drug,bromatan plus,Alcohol Use,Severe interaction with alcohol.
-Drug,bromax,Alcohol Use,Severe interaction with alcohol.
-Drug,capron dm,Alcohol Use,Severe interaction with alcohol.
-Drug,children's triacting night time,Alcohol Use,Severe interaction with alcohol.
-Drug,childrens tylenol cold plus cough,Alcohol Use,Severe interaction with alcohol.
-Drug,chlo hist,Alcohol Use,Severe interaction with alcohol.
-Drug,chlophedianol / pyrilamine,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorpheniramine / ibuprofen / pseudoephedrine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,chlorpheniramine / ibuprofen / pseudoephedrine,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorpheniramine / phenylephrine / pyrilamine,Alcohol Use,Severe interaction with alcohol.
-Drug,cold multi-symptom (nighttime),Alcohol Use,Severe interaction with alcohol.
-Drug,comtrex cold and cough maximum strength,Alcohol Use,Severe interaction with alcohol.
-Drug,comtrex cold and flu maximum strength tablet,Alcohol Use,Severe interaction with alcohol.
-Drug,contac cold + flu (night formula),Alcohol Use,Severe interaction with alcohol.
-Drug,delsym cough+ cold day time,Alcohol Use,Severe interaction with alcohol.
-Drug,delsym cough+ cold night time,Alcohol Use,Severe interaction with alcohol.
-Drug,deltuss dmx,Alcohol Use,Severe interaction with alcohol.
-Drug,dexbrompheniramine / pseudoephedrine,Alcohol Use,Severe interaction with alcohol.
-Drug,dextromethorphan / phenylephrine / pyrilamine,Alcohol Use,Severe interaction with alcohol.
-Drug,dextromethorphan / phenylephrine / triprolidine,Alcohol Use,Severe interaction with alcohol.
-Drug,diabetic tussin night time formula,Alcohol Use,Severe interaction with alcohol.
-Drug,dologen,Alcohol Use,Severe interaction with alcohol.
-Drug,doxylamine / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,dristan cold multi symptom formula,Alcohol Use,Severe interaction with alcohol.
-Drug,flutabs,Alcohol Use,Severe interaction with alcohol.
-Drug,ibuprofen / phenylephrine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,ibuprofen / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,"mucinex children's cold, cough & sore throat",Alcohol Use,Severe interaction with alcohol.
-Drug,ninjacof,Alcohol Use,Severe interaction with alcohol.
-Drug,norel ad,Alcohol Use,Severe interaction with alcohol.
-Drug,phenylephrine / promethazine,Alcohol Use,Severe interaction with alcohol.
-Drug,poly-tussin ac,Alcohol Use,Severe interaction with alcohol.
-Drug,poly hist forte,Alcohol Use,Severe interaction with alcohol.
-Drug,robitussin peak cold nighttime cold + flu,Alcohol Use,Severe interaction with alcohol.
-Drug,ru-hist forte,Alcohol Use,Severe interaction with alcohol.
-Drug,sinus & allergy pe,Alcohol Use,Severe interaction with alcohol.
-Drug,sudafed pe head congestion + pain,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,sudafed pe head congestion + pain,Alcohol Use,Severe interaction with alcohol.
-Drug,sudafed pe pressure+pain+cough,Alcohol Use,Severe interaction with alcohol.
-Drug,theraflu flu & sore throat,Alcohol Use,Severe interaction with alcohol.
-Drug,theraflu nighttime severe cold & cough caplets,Alcohol Use,Severe interaction with alcohol.
-Drug,theraflu sinus & cold,Alcohol Use,Severe interaction with alcohol.
-Drug,theraflu warming relief daytime severe cold & cough,Alcohol Use,Severe interaction with alcohol.
-Drug,theraflu warming relief nighttime severe cold & cough,Alcohol Use,Severe interaction with alcohol.
-Drug,triaminic multi-symptom fever,Alcohol Use,Severe interaction with alcohol.
-Drug,tylenol children’s cold + cough + runny nose,Alcohol Use,Severe interaction with alcohol.
-Drug,tylenol children’s cold + flu,Alcohol Use,Severe interaction with alcohol.
-Drug,tylenol cold & cough nighttime,Alcohol Use,Severe interaction with alcohol.
-Drug,tylenol cold multi-symptom nighttime liquid,Alcohol Use,Severe interaction with alcohol.
-Drug,tylenol plus children's cold,Alcohol Use,Severe interaction with alcohol.
-Drug,tylenol sinus congestion & pain nighttime,Alcohol Use,Severe interaction with alcohol.
-Drug,abatuss dmx,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / caffeine,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / chlorpheniramine / dextromethorphan / guaifenesin,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / chlorpheniramine / dextromethorphan,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / dexbrompheniramine,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / dextromethorphan / diphenhydramine,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / dextromethorphan / triprolidine,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / dextromethorphan,Alcohol Use,Severe interaction with alcohol.
-Drug,advil children's allergy sinus,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,advil children's allergy sinus,Alcohol Use,Severe interaction with alcohol.
-Drug,alahist d,Alcohol Use,Severe interaction with alcohol.
-Drug,allan tannate pediatric,Alcohol Use,Severe interaction with alcohol.
-Drug,allerest pe,Alcohol Use,Severe interaction with alcohol.
-Drug,allerfrim,Alcohol Use,Severe interaction with alcohol.
-Drug,ambifed cd,Alcohol Use,Severe interaction with alcohol.
-Drug,aphedrid,Alcohol Use,Severe interaction with alcohol.
-Drug,benadryl allergy plus congestion,Alcohol Use,Severe interaction with alcohol.
-Drug,bp allergy jr,Alcohol Use,Severe interaction with alcohol.
-Drug,brompheniramine / codeine / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,c-tanna 12,Alcohol Use,Severe interaction with alcohol.
-Drug,capron dmt,Alcohol Use,Severe interaction with alcohol.
-Drug,carbetapentane / chlorpheniramine,Alcohol Use,Severe interaction with alcohol.
-Drug,children's triacting,Alcohol Use,Severe interaction with alcohol.
-Drug,chlophedianol / dexbrompheniramine,Alcohol Use,Severe interaction with alcohol.
-Drug,chlophedianol / dexchlorpheniramine / pseudoephedrine,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorcyclizine / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorex-a 12,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorex a,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorpheniramine / codeine / pseudoephedrine,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorpheniramine / codeine,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorpheniramine / phenylephrine / phenyltoloxamine,Alcohol Use,Severe interaction with alcohol.
-Drug,chlortan d,Alcohol Use,Severe interaction with alcohol.
-Drug,clear cough pm multi-symptom,Alcohol Use,Severe interaction with alcohol.
-Drug,codar ar,Alcohol Use,Severe interaction with alcohol.
-Drug,codeine / phenylephrine / triprolidine,Alcohol Use,Severe interaction with alcohol.
-Drug,codimal dm,Alcohol Use,Severe interaction with alcohol.
-Drug,coditussin dac,Alcohol Use,Severe interaction with alcohol.
-Drug,comtrex cold & cough,Alcohol Use,Severe interaction with alcohol.
-Drug,comtrex nighttime cold & cough,Alcohol Use,Severe interaction with alcohol.
-Drug,comtrex severe cold & sinus,Alcohol Use,Severe interaction with alcohol.
-Drug,conal,Alcohol Use,Severe interaction with alcohol.
-Drug,conex,Alcohol Use,Severe interaction with alcohol.
-Drug,contac cold + flu (night) cooling relief liquid,Alcohol Use,Severe interaction with alcohol.
-Drug,dallergy,Alcohol Use,Severe interaction with alcohol.
-Drug,dallergy drops,Alcohol Use,Severe interaction with alcohol.
-Drug,decorel forte plus,Alcohol Use,Severe interaction with alcohol.
-Drug,delsym cough & sore throat,Alcohol Use,Severe interaction with alcohol.
-Drug,delsym night time multi-symptom,Alcohol Use,Severe interaction with alcohol.
-Drug,dexchlorpheniramine / dextromethorphan / pseudoephedrine,Alcohol Use,Severe interaction with alcohol.
-Drug,dextromethorphan / diphenhydramine / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,dextromethorphan / pyrilamine,Alcohol Use,Severe interaction with alcohol.
-Drug,dixaphedrine,Alcohol Use,Severe interaction with alcohol.
-Drug,duraflu,Alcohol Use,Severe interaction with alcohol.
-Drug,dytan-d,Alcohol Use,Severe interaction with alcohol.
-Drug,dytan-dm,Alcohol Use,Severe interaction with alcohol.
-Drug,ed chlorped d,Alcohol Use,Severe interaction with alcohol.
-Drug,excedrin quick tab,Alcohol Use,Severe interaction with alcohol.
-Drug,excedrin tension headache,Alcohol Use,Severe interaction with alcohol.
-Drug,flu & severe cold & cough daytime powder,Alcohol Use,Severe interaction with alcohol.
-Drug,gnp cold relief plus,Alcohol Use,Severe interaction with alcohol.
-Drug,guaifen dac,Alcohol Use,Severe interaction with alcohol.
-Drug,histafed,Alcohol Use,Severe interaction with alcohol.
-Drug,histex-ac,Alcohol Use,Severe interaction with alcohol.
-Drug,histex-dm,Alcohol Use,Severe interaction with alcohol.
-Drug,histex-pe,Alcohol Use,Severe interaction with alcohol.
-Drug,lortuss ex,Alcohol Use,Severe interaction with alcohol.
-Drug,m-end pe,Alcohol Use,Severe interaction with alcohol.
-Drug,medicidin-d,Alcohol Use,Severe interaction with alcohol.
-Drug,mucinex nightshift cold & flu,Alcohol Use,Severe interaction with alcohol.
-Drug,nalex-a,Alcohol Use,Severe interaction with alcohol.
-Drug,nalex a 12,Alcohol Use,Severe interaction with alcohol.
-Drug,nohist lq,Alcohol Use,Severe interaction with alcohol.
-Drug,novahistine,Alcohol Use,Severe interaction with alcohol.
-Drug,onset forte,Alcohol Use,Severe interaction with alcohol.
-Drug,panatuss ped,Alcohol Use,Severe interaction with alcohol.
-Drug,phena-plus,Alcohol Use,Severe interaction with alcohol.
-Drug,phenagil,Alcohol Use,Severe interaction with alcohol.
-Drug,pheniramine / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,phenylephrine / triprolidine,Alcohol Use,Severe interaction with alcohol.
-Drug,robitussin peak cold daytime cold + flu,Alcohol Use,Severe interaction with alcohol.
-Drug,sutan-dm,Alcohol Use,Severe interaction with alcohol.
-Drug,tannic-12 s,Alcohol Use,Severe interaction with alcohol.
-Drug,theracaps multi-symptom cough & cold reliever,Alcohol Use,Severe interaction with alcohol.
-Drug,triaminic softchews cough & sore throat,Alcohol Use,Severe interaction with alcohol.
-Drug,tricode gf,Alcohol Use,Severe interaction with alcohol.
-Drug,tusnel c,Alcohol Use,Severe interaction with alcohol.
-Drug,tuzistra xr,Alcohol Use,Severe interaction with alcohol.
-Drug,tylenol allergy multi-symptom,Alcohol Use,Severe interaction with alcohol.
-Drug,tylenol children’s cold + cough + sore throat,Alcohol Use,Severe interaction with alcohol.
-Drug,tylenol cough & sore throat nightime,Alcohol Use,Severe interaction with alcohol.
-Drug,tylenol cough and sore throat daytime,Alcohol Use,Severe interaction with alcohol.
-Drug,vanacof,Alcohol Use,Severe interaction with alcohol.
-Drug,vi-sudo,Alcohol Use,Severe interaction with alcohol.
-Drug,vicks formula 44 custom care cough & cold pm,Alcohol Use,Severe interaction with alcohol.
-Drug,zodryl dac,Alcohol Use,Severe interaction with alcohol.
-Drug,castor oil,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,breztri aerosphere,Alcohol Use,Severe interaction with alcohol.
-Drug,bevespi aerosphere,Alcohol Use,Severe interaction with alcohol.
-Drug,budesonide / formoterol / glycopyrrolate,Alcohol Use,Severe interaction with alcohol.
-Drug,formoterol / glycopyrrolate,Alcohol Use,Severe interaction with alcohol.
-Drug,remdesivir,Alcohol Use,Severe interaction with alcohol.
-Drug,veklury,Alcohol Use,Severe interaction with alcohol.
-Drug,effexor,Alcohol Use,Severe interaction with alcohol.
-Drug,forfivo xl,Alcohol Use,Severe interaction with alcohol.
-Drug,aplenzin,Alcohol Use,Severe interaction with alcohol.
-Drug,emsam,Alcohol Use,Severe interaction with alcohol.
-Drug,esketamine,Alcohol Use,Severe interaction with alcohol.
-Drug,spravato,Alcohol Use,Severe interaction with alcohol.
-Drug,humalog,Alcohol Use,Severe interaction with alcohol.
-Drug,lantus,Alcohol Use,Severe interaction with alcohol.
-Drug,novolog,Alcohol Use,Severe interaction with alcohol.
-Drug,insulin lispro,Alcohol Use,Severe interaction with alcohol.
-Drug,insulin aspart,Alcohol Use,Severe interaction with alcohol.
-Drug,lantus solostar,Alcohol Use,Severe interaction with alcohol.
-Drug,lyumjev,Alcohol Use,Severe interaction with alcohol.
-Drug,insulin detemir,Alcohol Use,Severe interaction with alcohol.
-Drug,levemir,Alcohol Use,Severe interaction with alcohol.
-Drug,insulin aspart/insulin aspart protamine,Alcohol Use,Severe interaction with alcohol.
-Drug,humalog kwikpen,Alcohol Use,Severe interaction with alcohol.
-Drug,novolog flexpen,Alcohol Use,Severe interaction with alcohol.
-Drug,apidra,Alcohol Use,Severe interaction with alcohol.
-Drug,insulin glargine,Alcohol Use,Severe interaction with alcohol.
-Drug,basaglar,Alcohol Use,Severe interaction with alcohol.
-Drug,tresiba,Alcohol Use,Severe interaction with alcohol.
-Drug,toujeo solostar,Alcohol Use,Severe interaction with alcohol.
-Drug,humulin n,Alcohol Use,Severe interaction with alcohol.
-Drug,humulin r,Alcohol Use,Severe interaction with alcohol.
-Drug,afrezza,Alcohol Use,Severe interaction with alcohol.
-Drug,novolin r,Alcohol Use,Severe interaction with alcohol.
-Drug,symlin,Alcohol Use,Severe interaction with alcohol.
-Drug,humulin 70/30,Alcohol Use,Severe interaction with alcohol.
-Drug,insulin regular,Alcohol Use,Severe interaction with alcohol.
-Drug,novolin n,Alcohol Use,Severe interaction with alcohol.
-Drug,admelog,Alcohol Use,Severe interaction with alcohol.
-Drug,fiasp,Alcohol Use,Severe interaction with alcohol.
-Drug,novolin 70/30,Alcohol Use,Severe interaction with alcohol.
-Drug,humalog mix 75/25,Alcohol Use,Severe interaction with alcohol.
-Drug,insulin glulisine,Alcohol Use,Severe interaction with alcohol.
-Drug,rezvoglar,Alcohol Use,Severe interaction with alcohol.
-Drug,semglee,Alcohol Use,Severe interaction with alcohol.
-Drug,toujeo max solostar,Alcohol Use,Severe interaction with alcohol.
-Drug,humulin r u-500 (concentrated),Alcohol Use,Severe interaction with alcohol.
-Drug,novolog mix 70/30,Alcohol Use,Severe interaction with alcohol.
-Drug,novolog penfill,Alcohol Use,Severe interaction with alcohol.
-Drug,pramlintide,Alcohol Use,Severe interaction with alcohol.
-Drug,"insulin inhalation, rapid acting",Alcohol Use,Severe interaction with alcohol.
-Drug,insulin isophane,Alcohol Use,Severe interaction with alcohol.
-Drug,novolog mix 70/30 flexpen,Alcohol Use,Severe interaction with alcohol.
-Drug,humulin n pen,Alcohol Use,Severe interaction with alcohol.
-Drug,humulin r u-500 kwikpen,Alcohol Use,Severe interaction with alcohol.
-Drug,insulin degludec,Alcohol Use,Severe interaction with alcohol.
-Drug,insulin isophane / insulin regular,Alcohol Use,Severe interaction with alcohol.
-Drug,myxredlin,Alcohol Use,Severe interaction with alcohol.
-Drug,humalog mix 50/50,Alcohol Use,Severe interaction with alcohol.
-Drug,humalog mix 75/25 kwikpen,Alcohol Use,Severe interaction with alcohol.
-Drug,insulin lispro/insulin lispro protamine,Alcohol Use,Severe interaction with alcohol.
-Drug,symlin pen,Alcohol Use,Severe interaction with alcohol.
-Drug,symlinpen 60,Alcohol Use,Severe interaction with alcohol.
-Drug,symlinpen 120,Alcohol Use,Severe interaction with alcohol.
-Drug,humalog mix 50/50 kwikpen,Alcohol Use,Severe interaction with alcohol.
-Drug,humulin 50/50,Alcohol Use,Severe interaction with alcohol.
-Drug,humulin 70/30 pen,Alcohol Use,Severe interaction with alcohol.
-Drug,relion/novolin 70/30,Alcohol Use,Severe interaction with alcohol.
-Drug,trulicity,Alcohol Use,Severe interaction with alcohol.
-Drug,rybelsus,Alcohol Use,Severe interaction with alcohol.
-Drug,dulaglutide,Alcohol Use,Severe interaction with alcohol.
-Drug,semaglutide,Alcohol Use,Severe interaction with alcohol.
-Drug,soliqua,Alcohol Use,Severe interaction with alcohol.
-Drug,insulin glargine / lixisenatide,Alcohol Use,Severe interaction with alcohol.
-Drug,mounjaro,Alcohol Use,Severe interaction with alcohol.
-Drug,victoza,Alcohol Use,Severe interaction with alcohol.
-Drug,janumet,Alcohol Use,Severe interaction with alcohol.
-Drug,byetta,Alcohol Use,Severe interaction with alcohol.
-Drug,ozempic,Alcohol Use,Severe interaction with alcohol.
-Drug,liraglutide,Alcohol Use,Severe interaction with alcohol.
-Drug,bydureon,Alcohol Use,Severe interaction with alcohol.
-Drug,metformin / sitagliptin,Alcohol Use,Severe interaction with alcohol.
-Drug,glipizide xl,Alcohol Use,Severe interaction with alcohol.
-Drug,exenatide,Alcohol Use,Severe interaction with alcohol.
-Drug,glimepiride / pioglitazone,Alcohol Use,Severe interaction with alcohol.
-Drug,glyburide / metformin,Alcohol Use,Severe interaction with alcohol.
-Drug,kombiglyze xr,Alcohol Use,Severe interaction with alcohol.
-Drug,xigduo xr,Alcohol Use,Severe interaction with alcohol.
-Drug,dapagliflozin / metformin,Alcohol Use,Severe interaction with alcohol.
-Drug,empagliflozin / metformin,Alcohol Use,Severe interaction with alcohol.
-Drug,glipizide / metformin,Alcohol Use,Severe interaction with alcohol.
-Drug,glucovance,Alcohol Use,Severe interaction with alcohol.
-Drug,janumet xr,Alcohol Use,Severe interaction with alcohol.
-Drug,jentadueto,Alcohol Use,Severe interaction with alcohol.
-Drug,metformin / pioglitazone,Alcohol Use,Severe interaction with alcohol.
-Drug,metformin / saxagliptin,Alcohol Use,Severe interaction with alcohol.
-Drug,synjardy,Alcohol Use,Severe interaction with alcohol.
-Drug,xultophy,Alcohol Use,Severe interaction with alcohol.
-Drug,actoplus met,Alcohol Use,Severe interaction with alcohol.
-Drug,albiglutide,Alcohol Use,Severe interaction with alcohol.
-Drug,alogliptin / metformin,Alcohol Use,Severe interaction with alcohol.
-Drug,alogliptin / pioglitazone,Alcohol Use,Severe interaction with alcohol.
-Drug,bydureon bcise,Alcohol Use,Severe interaction with alcohol.
-Drug,canagliflozin / metformin,Alcohol Use,Severe interaction with alcohol.
-Drug,dapagliflozin / saxagliptin,Alcohol Use,Severe interaction with alcohol.
-Drug,duetact,Alcohol Use,Severe interaction with alcohol.
-Drug,empagliflozin / linagliptin / metformin,Alcohol Use,Severe interaction with alcohol.
-Drug,empagliflozin / linagliptin,Alcohol Use,Severe interaction with alcohol.
-Drug,ertugliflozin / metformin,Alcohol Use,Severe interaction with alcohol.
-Drug,ertugliflozin / sitagliptin,Alcohol Use,Severe interaction with alcohol.
-Drug,ertugliflozin,Alcohol Use,Severe interaction with alcohol.
-Drug,glyxambi,Alcohol Use,Severe interaction with alcohol.
-Drug,insulin degludec / liraglutide,Alcohol Use,Severe interaction with alcohol.
-Drug,invokamet,Alcohol Use,Severe interaction with alcohol.
-Drug,invokamet xr,Alcohol Use,Severe interaction with alcohol.
-Drug,jentadueto xr,Alcohol Use,Severe interaction with alcohol.
-Drug,kazano,Alcohol Use,Severe interaction with alcohol.
-Drug,linagliptin / metformin,Alcohol Use,Severe interaction with alcohol.
-Drug,oseni,Alcohol Use,Severe interaction with alcohol.
-Drug,qtern,Alcohol Use,Severe interaction with alcohol.
-Drug,segluromet,Alcohol Use,Severe interaction with alcohol.
-Drug,steglatro,Alcohol Use,Severe interaction with alcohol.
-Drug,steglujan,Alcohol Use,Severe interaction with alcohol.
-Drug,synjardy xr,Alcohol Use,Severe interaction with alcohol.
-Drug,tanzeum,Alcohol Use,Severe interaction with alcohol.
-Drug,tirzepatide,Alcohol Use,Severe interaction with alcohol.
-Drug,trijardy xr,Alcohol Use,Severe interaction with alcohol.
-Drug,lomotil,Alcohol Use,Severe interaction with alcohol.
-Drug,atropine / diphenoxylate,Alcohol Use,Severe interaction with alcohol.
-Drug,anti-diarrheal,Alcohol Use,Severe interaction with alcohol.
-Drug,up and up anti-diarrheal solution,Alcohol Use,Severe interaction with alcohol.
-Drug,neomycin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,opium,Alcohol Use,Severe interaction with alcohol.
-Drug,atropine / difenoxin,Alcohol Use,Severe interaction with alcohol.
-Drug,motofen,Alcohol Use,Severe interaction with alcohol.
-Drug,prudoxin,Alcohol Use,Severe interaction with alcohol.
-Drug,zonalon,Alcohol Use,Severe interaction with alcohol.
-Drug,belladonna,Alcohol Use,Severe interaction with alcohol.
-Drug,astelin,Alcohol Use,Severe interaction with alcohol.
-Drug,astepro,Alcohol Use,Severe interaction with alcohol.
-Drug,dymista,Alcohol Use,Severe interaction with alcohol.
-Drug,aller-tec,Alcohol Use,Severe interaction with alcohol.
-Drug,zyrtec-d,Alcohol Use,Severe interaction with alcohol.
-Drug,all day allergy,Alcohol Use,Severe interaction with alcohol.
-Drug,all day allergy children's,Alcohol Use,Severe interaction with alcohol.
-Drug,aller-tec children's,Alcohol Use,Severe interaction with alcohol.
-Drug,cetirizine / pseudoephedrine,Alcohol Use,Severe interaction with alcohol.
-Drug,zyrtec-d 12 hour,Alcohol Use,Severe interaction with alcohol.
-Drug,acrivastine / pseudoephedrine,Alcohol Use,Severe interaction with alcohol.
-Drug,astepro allergy,Alcohol Use,Severe interaction with alcohol.
-Drug,azelastine / fluticasone,Alcohol Use,Severe interaction with alcohol.
-Drug,all day allergy-d,Alcohol Use,Severe interaction with alcohol.
-Drug,allerest maximum strength,Alcohol Use,Severe interaction with alcohol.
-Drug,allergy relief d,Alcohol Use,Severe interaction with alcohol.
-Drug,brohist d,Alcohol Use,Severe interaction with alcohol.
-Drug,bromaline,Alcohol Use,Severe interaction with alcohol.
-Drug,brompheniramine / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,brompheniramine / pseudoephedrine,Alcohol Use,Severe interaction with alcohol.
-Drug,brotapp,Alcohol Use,Severe interaction with alcohol.
-Drug,chlorpheniramine / pseudoephedrine,Alcohol Use,Severe interaction with alcohol.
-Drug,decon-a,Alcohol Use,Severe interaction with alcohol.
-Drug,deconamine,Alcohol Use,Severe interaction with alcohol.
-Drug,dexchlorpheniramine / phenylephrine,Alcohol Use,Severe interaction with alcohol.
-Drug,dexchlorpheniramine,Alcohol Use,Severe interaction with alcohol.
-Drug,dicel,Alcohol Use,Severe interaction with alcohol.
-Drug,dimetane decongestant,Alcohol Use,Severe interaction with alcohol.
-Drug,dimetapp children's cold & allergy,Alcohol Use,Severe interaction with alcohol.
-Drug,histex pd,Alcohol Use,Severe interaction with alcohol.
-Drug,lodrane d,Alcohol Use,Severe interaction with alcohol.
-Drug,lohist-d,Alcohol Use,Severe interaction with alcohol.
-Drug,mometasone / olopatadine,Alcohol Use,Severe interaction with alcohol.
-Drug,ru-hist d,Alcohol Use,Severe interaction with alcohol.
-Drug,ryaltris,Alcohol Use,Severe interaction with alcohol.
-Drug,ryclora,Alcohol Use,Severe interaction with alcohol.
-Drug,rymed,Alcohol Use,Severe interaction with alcohol.
-Drug,rynex pe,Alcohol Use,Severe interaction with alcohol.
-Drug,semprex-d,Alcohol Use,Severe interaction with alcohol.
-Drug,sudogest sinus & allergy,Alcohol Use,Severe interaction with alcohol.
-Drug,hydrochlorothiazide / lisinopril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,hydrochlorothiazide / lisinopril,Alcohol Use,Severe interaction with alcohol.
-Drug,hydrochlorothiazide / losartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,hydrochlorothiazide / losartan,Alcohol Use,Severe interaction with alcohol.
-Drug,hydrochlorothiazide / triamterene,Alcohol Use,Severe interaction with alcohol.
-Drug,amlodipine / benazepril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,amlodipine / benazepril,Alcohol Use,Severe interaction with alcohol.
-Drug,diovan hct,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,diovan hct,Alcohol Use,Severe interaction with alcohol.
-Drug,maxzide,Alcohol Use,Severe interaction with alcohol.
-Drug,benicar hct,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,benicar hct,Alcohol Use,Severe interaction with alcohol.
-Drug,candesartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,exforge,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,amlodipine / valsartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,atenolol / chlorthalidone,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,atenolol / chlorthalidone,Alcohol Use,Severe interaction with alcohol.
-Drug,azor,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,catapres-tts,Alcohol Use,Severe interaction with alcohol.
-Drug,dyazide,Alcohol Use,Severe interaction with alcohol.
-Drug,hydrochlorothiazide / valsartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,hydrochlorothiazide / valsartan,Alcohol Use,Severe interaction with alcohol.
-Drug,hyzaar,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,hyzaar,Alcohol Use,Severe interaction with alcohol.
-Drug,lotrel,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,lotrel,Alcohol Use,Severe interaction with alcohol.
-Drug,amlodipine / hydrochlorothiazide / valsartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,amlodipine / hydrochlorothiazide / valsartan,Alcohol Use,Severe interaction with alcohol.
-Drug,amlodipine / olmesartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,atacand,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,avalide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,avalide,Alcohol Use,Severe interaction with alcohol.
-Drug,benazepril / hydrochlorothiazide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,benazepril / hydrochlorothiazide,Alcohol Use,Severe interaction with alcohol.
-Drug,bendroflumethiazide / nadolol,Alcohol Use,Severe interaction with alcohol.
-Drug,bisoprolol / hydrochlorothiazide,Alcohol Use,Severe interaction with alcohol.
-Drug,exforge hct,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,exforge hct,Alcohol Use,Severe interaction with alcohol.
-Drug,hydrochlorothiazide / irbesartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,hydrochlorothiazide / irbesartan,Alcohol Use,Severe interaction with alcohol.
-Drug,hydrochlorothiazide / olmesartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,hydrochlorothiazide / olmesartan,Alcohol Use,Severe interaction with alcohol.
-Drug,hydrochlorothiazide / telmisartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,hydrochlorothiazide / telmisartan,Alcohol Use,Severe interaction with alcohol.
-Drug,micardis hct,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,micardis hct,Alcohol Use,Severe interaction with alcohol.
-Drug,zestoretic,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,zestoretic,Alcohol Use,Severe interaction with alcohol.
-Drug,ziac,Alcohol Use,Severe interaction with alcohol.
+Drug,absorica ld,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acarbose,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
 Drug,accuretic,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,accuretic,Alcohol Use,Severe interaction with alcohol.
-Drug,aldactazide,Alcohol Use,Severe interaction with alcohol.
-Drug,aldoril,Alcohol Use,Severe interaction with alcohol.
+Drug,accuretic,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acebutolol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / aspirin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / aspirin / caffeine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / aspirin / caffeine / salicylamide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / benzhydrocodone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / caffeine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / caffeine / dihydrocodeine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / chlorpheniramine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / chlorpheniramine / dextromethorphan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / chlorpheniramine / dextromethorphan / guaifenesin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / chlorpheniramine / dextromethorphan / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / chlorpheniramine / dextromethorphan / pseudoephedrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / chlorpheniramine / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / codeine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / dexbrompheniramine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / dextromethorphan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / dextromethorphan / diphenhydramine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / dextromethorphan / doxylamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / dextromethorphan / doxylamine / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / dextromethorphan / doxylamine / pseudoephedrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / dextromethorphan / guaifenesin / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / dextromethorphan / guaifenesin / pseudoephedrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / dextromethorphan / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / dextromethorphan / pseudoephedrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / dextromethorphan / triprolidine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / diphenhydramine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / diphenhydramine / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / hydrocodone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / ibuprofen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / oxycodone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / pheniramine / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / phenyltoloxamine / salicylamide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetaminophen / tramadol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acetohydroxamic acid,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,achromycin v,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,acitretin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,acitretin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acrivastine / pseudoephedrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,acticlate,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,acticlate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,actifed cold and allergy,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,actiq,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,actoplus met,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,adasuve,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,adderall,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,adderall xr,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,adhansia xr,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,admelog,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,adoxa,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,adoxa,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,advil allergy sinus,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,advil allergy sinus,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,advil children's allergy sinus,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,advil children's allergy sinus,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,advil congestion relief,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,advil congestion relief,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,advil liqui-gels,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,advil pm,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,advil sinus congestion & pain,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,advil sinus congestion & pain,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,afrezza,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ala-hist pe,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,alahist d,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,albiglutide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,aldactazide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,aldoril,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,aleve pm,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,alfentanil,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,aliskiren,Pregnancy,Pregnancy Category D: evidence of fetal risk.
 Drug,aliskiren / hydrochlorothiazide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,aliskiren / hydrochlorothiazide,Alcohol Use,Severe interaction with alcohol.
-Drug,amiloride / hydrochlorothiazide,Alcohol Use,Severe interaction with alcohol.
+Drug,aliskiren / hydrochlorothiazide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,alka-seltzer plus cold formula sparkling original effervescent tablets,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,alka-seltzer plus-d multi-symptom sinus & cold liquid gels,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,alka-seltzer wake-up call!,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,all day allergy,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,all day allergy children's,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,all day allergy-d,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,all day pain relief,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,all day relief,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,allan tannate pediatric,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,aller-tec,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,aller-tec children's,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,allerest maximum strength,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,allerest pe,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,allerfrim,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,allergy multi-symptom,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,allergy relief d,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,alogliptin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,alogliptin / metformin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,alogliptin / pioglitazone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,alprazolam,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,alprazolam,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,alprazolam intensol,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,alprazolam intensol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,alprostadil,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,ambifed cd,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,amikacin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,amiloride,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,amiloride / hydrochlorothiazide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,amitriptyline,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,amitriptyline / chlordiazepoxide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,amitriptyline / perphenazine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,amlodipine / atorvastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,amlodipine / atorvastatin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,amlodipine / benazepril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,amlodipine / benazepril,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
 Drug,amlodipine / hydrochlorothiazide / olmesartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,amlodipine / hydrochlorothiazide / olmesartan,Alcohol Use,Severe interaction with alcohol.
+Drug,amlodipine / hydrochlorothiazide / olmesartan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,amlodipine / hydrochlorothiazide / valsartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,amlodipine / hydrochlorothiazide / valsartan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,amlodipine / olmesartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
 Drug,amlodipine / perindopril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
 Drug,amlodipine / telmisartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,amlodipine / telmisartan,Alcohol Use,Severe interaction with alcohol.
-Drug,atacand hct,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,atacand hct,Alcohol Use,Severe interaction with alcohol.
-Drug,azilsartan medoxomil / chlorthalidone,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,azilsartan medoxomil / chlorthalidone,Alcohol Use,Severe interaction with alcohol.
-Drug,candesartan / hydrochlorothiazide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,candesartan / hydrochlorothiazide,Alcohol Use,Severe interaction with alcohol.
-Drug,captopril / hydrochlorothiazide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,captopril / hydrochlorothiazide,Alcohol Use,Severe interaction with alcohol.
-Drug,conjupri,Alcohol Use,Severe interaction with alcohol.
-Drug,corzide,Alcohol Use,Severe interaction with alcohol.
-Drug,corzide 40/5,Alcohol Use,Severe interaction with alcohol.
-Drug,corzide 80/5,Alcohol Use,Severe interaction with alcohol.
-Drug,demadex,Alcohol Use,Severe interaction with alcohol.
-Drug,dutoprol,Alcohol Use,Severe interaction with alcohol.
-Drug,edarbi,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,edarbi,Alcohol Use,Severe interaction with alcohol.
-Drug,edarbyclor,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,edarbyclor,Alcohol Use,Severe interaction with alcohol.
-Drug,enalapril / hydrochlorothiazide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,enalapril / hydrochlorothiazide,Alcohol Use,Severe interaction with alcohol.
-Drug,fosinopril / hydrochlorothiazide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,fosinopril / hydrochlorothiazide,Alcohol Use,Severe interaction with alcohol.
-Drug,hydrochlorothiazide / methyldopa,Alcohol Use,Severe interaction with alcohol.
-Drug,hydrochlorothiazide / metoprolol,Alcohol Use,Severe interaction with alcohol.
-Drug,hydrochlorothiazide / moexipril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,hydrochlorothiazide / moexipril,Alcohol Use,Severe interaction with alcohol.
-Drug,hydrochlorothiazide / quinapril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,hydrochlorothiazide / quinapril,Alcohol Use,Severe interaction with alcohol.
-Drug,hydrochlorothiazide / spironolactone,Alcohol Use,Severe interaction with alcohol.
-Drug,levamlodipine,Alcohol Use,Severe interaction with alcohol.
-Drug,lopressor hct,Alcohol Use,Severe interaction with alcohol.
-Drug,lotensin hct,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,lotensin hct,Alcohol Use,Severe interaction with alcohol.
-Drug,maxzide-25,Alcohol Use,Severe interaction with alcohol.
-Drug,nebivolol / valsartan,Alcohol Use,Severe interaction with alcohol.
-Drug,prestalia,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,tarka,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,tarka,Alcohol Use,Severe interaction with alcohol.
-Drug,tekturna hct,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,tekturna hct,Alcohol Use,Severe interaction with alcohol.
-Drug,tenoretic,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,tenoretic,Alcohol Use,Severe interaction with alcohol.
-Drug,tenoretic 50,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,tenoretic 50,Alcohol Use,Severe interaction with alcohol.
-Drug,tenoretic 100,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,tenoretic 100,Alcohol Use,Severe interaction with alcohol.
-Drug,trandolapril / verapamil,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,trandolapril / verapamil,Alcohol Use,Severe interaction with alcohol.
-Drug,tribenzor,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,tribenzor,Alcohol Use,Severe interaction with alcohol.
-Drug,twynsta,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,twynsta,Alcohol Use,Severe interaction with alcohol.
-Drug,vaseretic,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,vaseretic,Alcohol Use,Severe interaction with alcohol.
-Drug,oxytrol,Alcohol Use,Severe interaction with alcohol.
-Drug,flavoxate,Alcohol Use,Severe interaction with alcohol.
-Drug,dayvigo,Alcohol Use,Severe interaction with alcohol.
-Drug,daridorexant,Alcohol Use,Severe interaction with alcohol.
-Drug,lemborexant,Alcohol Use,Severe interaction with alcohol.
-Drug,quviviq,Alcohol Use,Severe interaction with alcohol.
-Drug,advil pm,Alcohol Use,Severe interaction with alcohol.
-Drug,tylenol pm,Alcohol Use,Severe interaction with alcohol.
-Drug,diphenhydramine / ibuprofen,Alcohol Use,Severe interaction with alcohol.
-Drug,nytol,Alcohol Use,Severe interaction with alcohol.
-Drug,unisom sleepmelts,Alcohol Use,Severe interaction with alcohol.
-Drug,zolpimist,Alcohol Use,Severe interaction with alcohol.
-Drug,zzzquil,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / diphenhydramine,Alcohol Use,Severe interaction with alcohol.
-Drug,ibuprofen pm,Alcohol Use,Severe interaction with alcohol.
-Drug,aleve pm,Alcohol Use,Severe interaction with alcohol.
-Drug,diphenhydramine / magnesium salicylate,Alcohol Use,Severe interaction with alcohol.
-Drug,diphenhydramine / naproxen,Alcohol Use,Severe interaction with alcohol.
-Drug,doans pm,Alcohol Use,Severe interaction with alcohol.
-Drug,headache relief pm,Alcohol Use,Severe interaction with alcohol.
-Drug,legatrin pm,Alcohol Use,Severe interaction with alcohol.
-Drug,midol pm,Alcohol Use,Severe interaction with alcohol.
-Drug,motrin pm,Alcohol Use,Severe interaction with alcohol.
-Drug,percogesic extra strength,Alcohol Use,Severe interaction with alcohol.
-Drug,percogesic original strength,Alcohol Use,Severe interaction with alcohol.
-Drug,esterified estrogens / methyltestosterone,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,eemt hs,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,covaryx,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,eemt,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,covaryx hs,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,excedrin migraine,Alcohol Use,Severe interaction with alcohol.
-Drug,fiorinal,Alcohol Use,Severe interaction with alcohol.
-Drug,treximet,Alcohol Use,Severe interaction with alcohol.
-Drug,aspirin / butalbital / caffeine,Alcohol Use,Severe interaction with alcohol.
-Drug,excedrin,Alcohol Use,Severe interaction with alcohol.
-Drug,naproxen / sumatriptan,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / aspirin / caffeine,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / aspirin / caffeine / salicylamide,Alcohol Use,Severe interaction with alcohol.
-Drug,cafergot,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,migergot,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,caffeine / ergotamine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,painaid,Alcohol Use,Severe interaction with alcohol.
-Drug,vanquish,Alcohol Use,Severe interaction with alcohol.
-Drug,anacin advanced headache formula,Alcohol Use,Severe interaction with alcohol.
-Drug,backaid inflammatory pain formula,Alcohol Use,Severe interaction with alcohol.
-Drug,fortabs,Alcohol Use,Severe interaction with alcohol.
-Drug,genace,Alcohol Use,Severe interaction with alcohol.
-Drug,goody's extra-strength headache powders,Alcohol Use,Severe interaction with alcohol.
-Drug,goody's extra strength,Alcohol Use,Severe interaction with alcohol.
-Drug,goody's headache powders,Alcohol Use,Severe interaction with alcohol.
-Drug,migraine relief,Alcohol Use,Severe interaction with alcohol.
-Drug,trudhesa,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,amlodipine / telmisartan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,amlodipine / valsartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,amobarbital,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,amobarbital,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,amoxapine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,amphetamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,amphetamine / dextroamphetamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,amzeeq,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,anacin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,anacin advanced headache formula,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,anti-diarrheal,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,apadaz,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,aphedrid,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,apidra,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,aplenzin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,aprodine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,aptiom,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,arazlo,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,aripiprazole,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,aristada initio,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
 Drug,arthrotec,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,arthrotec,Alcohol Use,Severe interaction with alcohol.
-Drug,vimovo,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / codeine,Alcohol Use,Severe interaction with alcohol.
-Drug,advil liqui-gels,Alcohol Use,Severe interaction with alcohol.
-Drug,diclofenac / misoprostol,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,diclofenac / misoprostol,Alcohol Use,Severe interaction with alcohol.
-Drug,duexis,Alcohol Use,Severe interaction with alcohol.
-Drug,motrin ib,Alcohol Use,Severe interaction with alcohol.
-Drug,all day pain relief,Alcohol Use,Severe interaction with alcohol.
-Drug,all day relief,Alcohol Use,Severe interaction with alcohol.
-Drug,flanax pain reliever,Alcohol Use,Severe interaction with alcohol.
-Drug,lofena,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,lofena,Alcohol Use,Severe interaction with alcohol.
-Drug,esomeprazole / naproxen,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / aspirin,Alcohol Use,Severe interaction with alcohol.
-Drug,famotidine / ibuprofen,Alcohol Use,Severe interaction with alcohol.
-Drug,meclofenamate,Alcohol Use,Severe interaction with alcohol.
-Drug,prolia,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,denosumab,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,premarin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,prempro,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,conjugated estrogens,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,arthrotec,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,asenapine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,aspirin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,aspirin / butalbital / caffeine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,aspirin / caffeine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,aspirin / caffeine / dihydrocodeine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,aspirin / carisoprodol / codeine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,aspirin / chlorpheniramine / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,aspirin / oxycodone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,aspiritab,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,astelin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,astepro,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,astepro allergy,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,atacand,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,atacand hct,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,atacand hct,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,atenolol,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,atenolol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,atenolol / chlorthalidone,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,atenolol / chlorthalidone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,atorvastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,atorvastatin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,atorvastatin / ezetimibe,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,atorvastatin / ezetimibe,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,atripla,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,atripla,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,atropine / difenoxin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,atropine / diphenoxylate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,avalide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,avalide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,avanafil,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,avidoxy,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,avidoxy,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,azathioprine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,azelastine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,azelastine / fluticasone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,azilsartan medoxomil,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,azilsartan medoxomil,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,azilsartan medoxomil / chlorthalidone,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,azilsartan medoxomil / chlorthalidone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,azor,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,azuphen mb,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,back & body extra strength,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,backaid inflammatory pain formula,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bactrim,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,bactrim,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bactrim ds,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,bactrim ds,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,banophen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,basaglar,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bayer aspirin regimen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bayer back & body,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bayer extra strength back & body,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
 Drug,bazedoxifene / conjugated estrogens,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,bc arthritis,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bc fast pain relief,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,belladonna,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,benadryl allergy,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,benadryl allergy plus cold,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,benadryl allergy plus congestion,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,benadryl allergy plus sinus headache,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,benazepril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,benazepril,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,benazepril / hydrochlorothiazide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,benazepril / hydrochlorothiazide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bendroflumethiazide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bendroflumethiazide / nadolol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,benicar hct,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,benicar hct,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,benzoic acid / hyoscyamine / methenamine / methylene blue / phenyl salicylate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,benzphetamine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,benzphetamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,betaxolol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bevespi aerosphere,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,beyaz,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,beyaz,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,biotussin dac,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bisoprolol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bisoprolol / hydrochlorothiazide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bp allergy jr,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,brexpiprazole,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,breztri aerosphere,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,brivaracetam,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,brohist d,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bromaline,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bromatan plus,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bromax,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bromocriptine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,brompheniramine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,brompheniramine / codeine / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,brompheniramine / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,brompheniramine / pseudoephedrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,brotapp,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,budesonide / formoterol / glycopyrrolate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,buprenex,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,buprenorphine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bupropion,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bupropion / naltrexone,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,bupropion / naltrexone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,buspirone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,butorphanol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,butrans,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bydureon,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,bydureon bcise,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,byetta,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,c-tanna 12,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,caduet,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,caduet,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,cafergot,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,caffeine / ergotamine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,caldolor,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,canagliflozin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,canagliflozin / metformin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,candesartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,candesartan / hydrochlorothiazide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,candesartan / hydrochlorothiazide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,caplyta,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,capron dm,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,capron dmt,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,captopril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,captopril / hydrochlorothiazide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,captopril / hydrochlorothiazide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,carbamazepine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,carbamazepine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,carbetapentane / chlorpheniramine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,carbinoxamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,carboplatin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,cariprazine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,carvedilol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,castor oil,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,catapres-tts,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,cefotetan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,celecoxib / tramadol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,cenobamate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,cetirizine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,cetirizine / pseudoephedrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,cheratussin dac,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,children's silapap,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,children's triacting,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,children's triacting night time,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,childrens tylenol cold plus cough,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlo hist,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlophedianol / dexbrompheniramine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlophedianol / dexchlorpheniramine / pseudoephedrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlophedianol / pyrilamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chloral hydrate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlorambucil,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,chlorcyclizine / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlordiazepoxide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlorex a,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlorex-a 12,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlorothiazide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlorpheniramine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlorpheniramine / codeine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlorpheniramine / codeine / pseudoephedrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlorpheniramine / hydrocodone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlorpheniramine / ibuprofen / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlorpheniramine / ibuprofen / pseudoephedrine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,chlorpheniramine / ibuprofen / pseudoephedrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlorpheniramine / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlorpheniramine / phenylephrine / phenyltoloxamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlorpheniramine / phenylephrine / pyrilamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlorpheniramine / pseudoephedrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlorpromazine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlortan d,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chlorthalidone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,choline magnesium trisalicylate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,chorionic gonadotropin (hcg),Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,cimetidine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,citalopram,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,clear cough pm multi-symptom,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,clemastine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,clevidipine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,clomipramine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,clonazepam,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,clonazepam,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,clonidine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,clorazepate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,clozapine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,codar ar,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,codeine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,codeine / guaifenesin / pseudoephedrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,codeine / phenylephrine / triprolidine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,codimal dm,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,coditussin dac,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,cold multi-symptom (nighttime),Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,complete allergy relief,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,comtrex cold & cough,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,comtrex cold and cough maximum strength,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,comtrex cold and flu maximum strength tablet,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,comtrex nighttime cold & cough,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,comtrex severe cold & sinus,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,conal,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,conex,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,conjugated estrogens,Pregnancy,Pregnancy Category X: evidence of fetal risk.
 Drug,conjugated estrogens / medroxyprogesterone,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,conjupri,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,contac cold + flu (night formula),Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,contac cold + flu (night) cooling relief liquid,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,contrave,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,contrave,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,cope,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,coricidin hbp cold & flu,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,coricidin hbp maximum strength flu,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,coricidin hbp nighttime multi-symptom cold,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,corzide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,corzide 40/5,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,corzide 80/5,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,covaryx,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,covaryx hs,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,cyclobenzaprine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,cyclophosphamide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,cyproheptadine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dactinomycin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,dallergy,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dallergy drops,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dapagliflozin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dapagliflozin / metformin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dapagliflozin / saxagliptin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,daridorexant,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,daytrana,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dayvigo,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,decon-a,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,deconamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,decorel forte plus,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,delsym cough & sore throat,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,delsym cough+ cold day time,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,delsym cough+ cold night time,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,delsym night time multi-symptom,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,deltuss dmx,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,demadex,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,denosumab,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,depakote,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,depakote,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,depakote er,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,depakote er,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,depakote sprinkles,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,depakote sprinkles,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,desipramine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,desoxyn,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,desvenlafaxine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dexbrompheniramine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dexbrompheniramine / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dexbrompheniramine / pseudoephedrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dexchlorpheniramine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dexchlorpheniramine / dextromethorphan / pseudoephedrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dexchlorpheniramine / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dexchlorpheniramine maleate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dextroamphetamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dextromethorphan / diphenhydramine / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dextromethorphan / phenylephrine / pyrilamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dextromethorphan / phenylephrine / triprolidine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dextromethorphan / promethazine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dextromethorphan / pyrilamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,diabetic tussin night time formula,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,diastat pediatric,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,diastat pediatric,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,diazepam,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,diazepam,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dicel,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,diclofenac,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,diclofenac,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,diclofenac / misoprostol,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,diclofenac / misoprostol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dicopanol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,diethylpropion,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dihydroergotamine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,dimenhydrinate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dimetane decongestant,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dimetapp children's cold & allergy,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,diovan hct,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,diovan hct,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,diphen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,diphenhydramine / ibuprofen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,diphenhydramine / magnesium salicylate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,diphenhydramine / naproxen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,diphenhydramine / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,divalproex sodium,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,divalproex sodium,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dixaphedrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,doans pm,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dologen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,doxazosin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,doxepin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,doxorubicin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,doxy 100,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,doxy 100,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,doxycycline,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,doxycycline,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,doxylamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,doxylamine / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dristan cold multi symptom formula,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,drixoral cold and allergy,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,drospirenone / ethinyl estradiol,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,drospirenone / ethinyl estradiol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,drospirenone / ethinyl estradiol / levomefolate calcium,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,drospirenone / ethinyl estradiol / levomefolate calcium,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dsuvia,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
 Drug,duavee,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,duetact,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,duexis,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dulaglutide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,duloxetine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,duraflu,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,duragesic,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,duraxin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dutoprol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dvorah,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dyazide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dymista,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dytan-d,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,dytan-dm,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ed a-hist,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ed chlorped d,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ed-flex,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,edarbi,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,edarbi,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,edarbyclor,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,edarbyclor,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,eemt,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,eemt hs,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,efavirenz,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,efavirenz,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,efavirenz / emtricitabine / tenofovir,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,efavirenz / emtricitabine / tenofovir,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,efavirenz / lamivudine / tenofovir,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,effexor,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,empagliflozin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,empagliflozin / linagliptin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,empagliflozin / linagliptin / metformin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,empagliflozin / metformin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,emsam,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,enalapril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,enalapril / hydrochlorothiazide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,enalapril / hydrochlorothiazide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,endodan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,eplerenone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,eprosartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,epzicom,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,equaline sleep aid,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,equate sleep aid,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ergotamine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,ertugliflozin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ertugliflozin / metformin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ertugliflozin / sitagliptin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,erythromycin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,escitalopram,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,esketamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,eslicarbazepine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,esmolol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,esomeprazole / naproxen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,estarylla,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,estarylla,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,estazolam,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,estazolam,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
 Drug,esterified estrogens,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,esterified estrogens / methyltestosterone,Pregnancy,Pregnancy Category X: evidence of fetal risk.
 Drug,estropipate,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,eszopiclone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ethinyl estradiol / norethindrone,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,ethinyl estradiol / norethindrone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ethinyl estradiol / norgestimate,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,ethinyl estradiol / norgestimate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ethosuximide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,etodolac,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,etopophos,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,etoposide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,excedrin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,excedrin migraine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,excedrin quick tab,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,excedrin tension headache,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,exenatide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,exforge,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,exforge hct,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,exforge hct,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ezetimibe / rosuvastatin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ezetimibe / simvastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,ezetimibe / simvastatin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,fabior,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,famotidine / ibuprofen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,febrol solution,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,fendique er,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,fenfluramine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,fenoprofen,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,fenoprofen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,fentanyl,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,fentanyl transdermal system,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,fentora,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,fiasp,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,fiorinal,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,flanax pain reliever,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,flavoxate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,flolipid,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,flolipid,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,flu & severe cold & cough daytime powder,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,fludarabine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,fluorouracil,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,fluoxetine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,fluoxetine / olanzapine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,flurazepam,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,flurbiprofen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,flutabs,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,fluvastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,fluvastatin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,fluvoxamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,forfivo xl,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,formoterol / glycopyrrolate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,fortabs,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,fosinopril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,fosinopril / hydrochlorothiazide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,fosinopril / hydrochlorothiazide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,furosemide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,gabapentin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ganaxolone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,genace,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,gentamicin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,gianvi,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,gianvi,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,glimepiride,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,glimepiride / pioglitazone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,glipizide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,glipizide / metformin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,glipizide xl,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,glucovance,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,glyburide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,glyburide / metformin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,glyxambi,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,gnp cold relief plus,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,goody's extra strength,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,goody's extra-strength headache powders,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,goody's headache powders,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,guaifen dac,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,guanabenz,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,guanfacine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,headache relief pm,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,histafed,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,histex pd,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,histex-ac,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,histex-dm,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,histex-pe,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,humalog,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,humalog kwikpen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,humalog mix 50/50,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,humalog mix 50/50 kwikpen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,humalog mix 75/25,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,humalog mix 75/25 kwikpen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,humulin 50/50,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,humulin 70/30,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,humulin 70/30 pen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,humulin n,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,humulin n pen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,humulin r,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,humulin r u-500 (concentrated),Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,humulin r u-500 kwikpen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hydrochlorothiazide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hydrochlorothiazide / irbesartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,hydrochlorothiazide / irbesartan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hydrochlorothiazide / lisinopril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,hydrochlorothiazide / lisinopril,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hydrochlorothiazide / losartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,hydrochlorothiazide / losartan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hydrochlorothiazide / methyldopa,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hydrochlorothiazide / metoprolol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hydrochlorothiazide / moexipril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,hydrochlorothiazide / moexipril,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hydrochlorothiazide / olmesartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,hydrochlorothiazide / olmesartan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hydrochlorothiazide / quinapril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,hydrochlorothiazide / quinapril,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hydrochlorothiazide / spironolactone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hydrochlorothiazide / telmisartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,hydrochlorothiazide / telmisartan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hydrochlorothiazide / triamterene,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hydrochlorothiazide / valsartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,hydrochlorothiazide / valsartan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hydrocodone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hydrocodone / ibuprofen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hydromorphone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hydroxyurea,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,hydroxyzine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hyolev mb,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hyophen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hyoscyamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hyoscyamine / methenamine / methylene blue / phenyl salicylate / sodium biphosphate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hyoscyamine / methenamine / methylene blue / sodium biphosphate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,hyzaar,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,hyzaar,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ibuprofen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ibuprofen / phenylephrine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,ibuprofen / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ibuprofen pm,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ifosfamide,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,ifosfamide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,iloperidone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,imipramine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,indapamide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,indomethacin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,infant's tylenol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,insulin aspart,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,insulin aspart/insulin aspart protamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,insulin degludec,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,insulin degludec / liraglutide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,insulin detemir,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,insulin glargine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,insulin glargine / lixisenatide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,insulin glulisine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,"insulin inhalation, rapid acting",Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,insulin isophane,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,insulin isophane / insulin regular,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,insulin lispro,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,insulin lispro/insulin lispro protamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,insulin regular,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,invega hafyera,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,invega trinza,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,invokamet,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,invokamet xr,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,irbesartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,isocarboxazid,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,isotretinoin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,isotretinoin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ivermectin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,janumet,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,janumet xr,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,jasmiel,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,jasmiel,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,jentadueto,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,jentadueto xr,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,jornay pm,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,jr. tylenol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,kapspargo sprinkle,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,kazano,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ketamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ketoprofen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ketorolac,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,kombiglyze xr,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,labetalol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lacosamide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lamotrigine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lantus,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lantus solostar,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,leflunomide,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,leflunomide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,legatrin pm,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lemborexant,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,levamlodipine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,levemir,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,levetiracetam,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,levocetirizine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,levomilnacipran,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,levorphanol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,linagliptin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,linagliptin / metformin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,liraglutide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lisdexamfetamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lisinopril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,lithium,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,lithium,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lithobid,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,lithobid,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lixisenatide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lo-zumandimine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,lo-zumandimine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lodrane d,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lofena,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,lofena,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lohist-d,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lomitapide,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,lomitapide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lomotil,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,loperamide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lopressor hct,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lorazepam,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,lorazepam,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lortuss ex,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,loryna,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,loryna,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,losartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,lotensin hct,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,lotensin hct,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lotrel,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,lotrel,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lovastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,lovastatin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,loxapine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lumateperone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lurasidone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lybalvi,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lypqozet,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,lypqozet,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,lyumjev,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,m-end pe,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,magnesium salicylate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,maxzide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,maxzide-25,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,meclofenamate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,medicidin-d,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,mefenamic acid,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,meloxicam,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
 Drug,menest,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,meperidine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,meprobamate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,mercaptopurine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,metadate cd,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,metformin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,metformin / pioglitazone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,metformin / saxagliptin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,metformin / sitagliptin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,methadone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,methamphetamine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,methotrexate,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,methotrexate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,methoxsalen,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,methsuximide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,methylphenidate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,metoclopramide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,metolazone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,metoprolol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,metronidazole,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,micardis hct,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,micardis hct,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,midazolam,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,midazolam,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,midol pm,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,migergot,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,miglitol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,migraine relief,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,minitran,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,minocycline,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,mirtazapine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,moexipril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,mometasone / olopatadine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,mono-linyah,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,mono-linyah,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,morgidox,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,morgidox,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,morphine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,motofen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,motrin ib,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,motrin junior strength,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,motrin pm,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,mounjaro,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,"mucinex children's cold, cough & sore throat",Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,mucinex fast-max night time cold & flu,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,mucinex fast-max severe cold,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,mucinex fast-max severe congestion & cold,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,mucinex nightshift cold & flu,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,mycophenolate mofetil,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,mydayis,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,myxredlin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,nabumetone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,nadolol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,nalbuphine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,nalex a 12,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,nalex-a,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,nalocet,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,naloxone / pentazocine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,naproxen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,naproxen / sumatriptan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,nateglinide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,nebivolol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,nebivolol / valsartan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,nefazodone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,neomycin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,niacin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,niaspan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,nikki,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,nikki,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,nimodipine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ninjacof,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,nitro td patch-a,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,nitro-dur,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,nitroglycerin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,nitrostat,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,nohist lq,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,norel ad,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,nortriptyline,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,novahistine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,novolin 70/30,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,novolin n,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,novolin r,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,novolog,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,novolog flexpen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,novolog mix 70/30,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,novolog mix 70/30 flexpen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,novolog penfill,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,nytol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ocella,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,ocella,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
 Drug,ogen,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,olanzapine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,olanzapine / samidorphan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,oliceridine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,olinvyk,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,olmesartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,olopatadine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,onset forte,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,opium,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,oraxyl,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,oraxyl,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,orlistat,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,orphenadrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,oseni,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,oxaprozin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,oxazepam,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,oxcarbazepine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,oxybutynin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,oxycodone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,oxymorphone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,oxytrol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ozempic,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,p-a-c,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,p-a-c analgesic,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,painaid,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,paliperidone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,panatuss ped,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,paroxetine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,paroxetine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,penicillamine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,pentobarbital,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,pentobarbital,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,perampanel,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,percocet,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,percodan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,percogesic extra strength,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,percogesic original strength,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,perindopril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,perphenazine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,phena-plus,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,phenagil,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,phendimetrazine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,phenelzine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,pheniramine / phenylephrine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,phenobarbital,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,phenobarbital,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,phentermine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,phentermine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,phentermine / topiramate,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,phentermine / topiramate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,phenylephrine / promethazine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,phenylephrine / triprolidine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,phenytoin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,phenytoin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,phenytoin sodium,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,phenytoin sodium,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,phosphasal,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,pindolol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,pioglitazone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,piroxicam,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,pitavastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,pitavastatin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,poly hist forte,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,poly-tussin ac,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,pramlintide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,pravastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,pravastatin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,prazosin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,pregabalin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,pregnyl,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,premarin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
 Drug,premarin intravenous,Pregnancy,Pregnancy Category X: evidence of fetal risk.
 Drug,premphase,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,acetaminophen / hydrocodone,Alcohol Use,Severe interaction with alcohol.
-Drug,buprenex,Alcohol Use,Severe interaction with alcohol.
-Drug,percocet,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / oxycodone,Alcohol Use,Severe interaction with alcohol.
-Drug,tylenol arthritis pain,Alcohol Use,Severe interaction with alcohol.
-Drug,fentanyl transdermal system,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / tramadol,Alcohol Use,Severe interaction with alcohol.
-Drug,hydrocodone / ibuprofen,Alcohol Use,Severe interaction with alcohol.
-Drug,tylenol 8 hour,Alcohol Use,Severe interaction with alcohol.
-Drug,caldolor,Alcohol Use,Severe interaction with alcohol.
-Drug,children's silapap,Alcohol Use,Severe interaction with alcohol.
-Drug,duragesic,Alcohol Use,Severe interaction with alcohol.
-Drug,febrol solution,Alcohol Use,Severe interaction with alcohol.
-Drug,infant's tylenol,Alcohol Use,Severe interaction with alcohol.
-Drug,jr. tylenol,Alcohol Use,Severe interaction with alcohol.
-Drug,motrin junior strength,Alcohol Use,Severe interaction with alcohol.
-Drug,qdolo,Alcohol Use,Severe interaction with alcohol.
-Drug,tylophen,Alcohol Use,Severe interaction with alcohol.
-Drug,ultracet,Alcohol Use,Severe interaction with alcohol.
-Drug,actiq,Alcohol Use,Severe interaction with alcohol.
-Drug,butrans,Alcohol Use,Severe interaction with alcohol.
-Drug,fentora,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / benzhydrocodone,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / caffeine / dihydrocodeine,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / ibuprofen,Alcohol Use,Severe interaction with alcohol.
-Drug,acetaminophen / phenyltoloxamine / salicylamide,Alcohol Use,Severe interaction with alcohol.
-Drug,alka-seltzer wake-up call!,Alcohol Use,Severe interaction with alcohol.
-Drug,anacin,Alcohol Use,Severe interaction with alcohol.
-Drug,apadaz,Alcohol Use,Severe interaction with alcohol.
-Drug,aspirin / caffeine / dihydrocodeine,Alcohol Use,Severe interaction with alcohol.
-Drug,aspirin / caffeine,Alcohol Use,Severe interaction with alcohol.
-Drug,aspirin / carisoprodol / codeine,Alcohol Use,Severe interaction with alcohol.
-Drug,aspirin / oxycodone,Alcohol Use,Severe interaction with alcohol.
-Drug,back & body extra strength,Alcohol Use,Severe interaction with alcohol.
-Drug,bayer back & body,Alcohol Use,Severe interaction with alcohol.
-Drug,bayer extra strength back & body,Alcohol Use,Severe interaction with alcohol.
-Drug,bc arthritis,Alcohol Use,Severe interaction with alcohol.
-Drug,bc fast pain relief,Alcohol Use,Severe interaction with alcohol.
-Drug,celecoxib / tramadol,Alcohol Use,Severe interaction with alcohol.
-Drug,cope,Alcohol Use,Severe interaction with alcohol.
-Drug,dsuvia,Alcohol Use,Severe interaction with alcohol.
-Drug,duraxin,Alcohol Use,Severe interaction with alcohol.
-Drug,dvorah,Alcohol Use,Severe interaction with alcohol.
-Drug,ed-flex,Alcohol Use,Severe interaction with alcohol.
-Drug,endodan,Alcohol Use,Severe interaction with alcohol.
-Drug,nalocet,Alcohol Use,Severe interaction with alcohol.
-Drug,naloxone / pentazocine,Alcohol Use,Severe interaction with alcohol.
-Drug,oliceridine,Alcohol Use,Severe interaction with alcohol.
-Drug,olinvyk,Alcohol Use,Severe interaction with alcohol.
-Drug,p-a-c,Alcohol Use,Severe interaction with alcohol.
-Drug,p-a-c analgesic,Alcohol Use,Severe interaction with alcohol.
-Drug,percodan,Alcohol Use,Severe interaction with alcohol.
-Drug,prialt,Alcohol Use,Severe interaction with alcohol.
-Drug,primlev,Alcohol Use,Severe interaction with alcohol.
-Drug,prolate,Alcohol Use,Severe interaction with alcohol.
-Drug,seglentis,Alcohol Use,Severe interaction with alcohol.
-Drug,trezix,Alcohol Use,Severe interaction with alcohol.
-Drug,xodol,Alcohol Use,Severe interaction with alcohol.
-Drug,xolox,Alcohol Use,Severe interaction with alcohol.
-Drug,ziconotide,Alcohol Use,Severe interaction with alcohol.
-Drug,zyfrel,Alcohol Use,Severe interaction with alcohol.
-Drug,tobi,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,invega trinza,Alcohol Use,Severe interaction with alcohol.
-Drug,aristada initio,Alcohol Use,Severe interaction with alcohol.
-Drug,adasuve,Alcohol Use,Severe interaction with alcohol.
-Drug,secuado,Alcohol Use,Severe interaction with alcohol.
-Drug,invega hafyera,Alcohol Use,Severe interaction with alcohol.
-Drug,valtoco,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,valtoco,Alcohol Use,Severe interaction with alcohol.
-Drug,aptiom,Alcohol Use,Severe interaction with alcohol.
-Drug,phenytoin sodium,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,phenytoin sodium,Alcohol Use,Severe interaction with alcohol.
-Drug,diastat pediatric,Pregnancy,Pregnancy Category D: evidence of fetal risk.
-Drug,diastat pediatric,Alcohol Use,Severe interaction with alcohol.
-Drug,roweepra,Alcohol Use,Severe interaction with alcohol.
-Drug,roweepra xr,Alcohol Use,Severe interaction with alcohol.
-Drug,xcopri,Alcohol Use,Severe interaction with alcohol.
-Drug,cenobamate,Alcohol Use,Severe interaction with alcohol.
-Drug,eslicarbazepine,Alcohol Use,Severe interaction with alcohol.
-Drug,ganaxolone,Alcohol Use,Severe interaction with alcohol.
-Drug,ztalmy,Alcohol Use,Severe interaction with alcohol.
-Drug,uribel,Alcohol Use,Severe interaction with alcohol.
-Drug,hyophen,Alcohol Use,Severe interaction with alcohol.
-Drug,urelle,Alcohol Use,Severe interaction with alcohol.
-Drug,uro-mp,Alcohol Use,Severe interaction with alcohol.
-Drug,urogesic blue,Alcohol Use,Severe interaction with alcohol.
-Drug,ustell,Alcohol Use,Severe interaction with alcohol.
-Drug,uta,Alcohol Use,Severe interaction with alcohol.
-Drug,utira-c,Alcohol Use,Severe interaction with alcohol.
-Drug,azuphen mb,Alcohol Use,Severe interaction with alcohol.
-Drug,benzoic acid / hyoscyamine / methenamine / methylene blue / phenyl salicylate,Alcohol Use,Severe interaction with alcohol.
-Drug,hyolev mb,Alcohol Use,Severe interaction with alcohol.
-Drug,hyoscyamine / methenamine / methylene blue / phenyl salicylate / sodium biphosphate,Alcohol Use,Severe interaction with alcohol.
-Drug,hyoscyamine / methenamine / methylene blue / sodium biphosphate,Alcohol Use,Severe interaction with alcohol.
-Drug,phosphasal,Alcohol Use,Severe interaction with alcohol.
-Drug,uretron ds,Alcohol Use,Severe interaction with alcohol.
-Drug,urimar-t,Alcohol Use,Severe interaction with alcohol.
-Drug,urin d/s,Alcohol Use,Severe interaction with alcohol.
-Drug,urised,Alcohol Use,Severe interaction with alcohol.
-Drug,uro-458,Alcohol Use,Severe interaction with alcohol.
-Drug,uro-sp,Alcohol Use,Severe interaction with alcohol.
-Drug,uroav-81,Alcohol Use,Severe interaction with alcohol.
-Drug,uroav-b,Alcohol Use,Severe interaction with alcohol.
-Drug,uticap,Alcohol Use,Severe interaction with alcohol.
-Drug,utrona-c,Alcohol Use,Severe interaction with alcohol.
-Drug,vilamit mb,Alcohol Use,Severe interaction with alcohol.
-Drug,vilevev mb,Alcohol Use,Severe interaction with alcohol.
-Drug,contrave,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,contrave,Alcohol Use,Severe interaction with alcohol.
+Drug,prempro,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,prestalia,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,prialt,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,primidone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,primlev,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,prochlorperazine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,prolate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,prolia,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,promethazine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,promethazine dm,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,propranolol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,protriptyline,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,prudoxin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,pseudoephedrine / triprolidine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,qdolo,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
 Drug,qsymia,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,qsymia,Alcohol Use,Severe interaction with alcohol.
-Drug,saxenda,Alcohol Use,Severe interaction with alcohol.
-Drug,pregnyl,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,wegovy,Alcohol Use,Severe interaction with alcohol.
-Drug,bupropion / naltrexone,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,bupropion / naltrexone,Alcohol Use,Severe interaction with alcohol.
-Drug,phentermine / topiramate,Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,phentermine / topiramate,Alcohol Use,Severe interaction with alcohol.
-Drug,chorionic gonadotropin (hcg),Pregnancy,Pregnancy Category X: evidence of fetal risk.
-Drug,fenfluramine,Alcohol Use,Severe interaction with alcohol.
-Drug,fendique er,Alcohol Use,Severe interaction with alcohol.
+Drug,qsymia,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,qtern,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,quazepam,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,quetiapine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,quillichew er,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,quinapril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,quviviq,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,raloxifene,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,ramelteon,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ramipril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,relexxii,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,relion/novolin 70/30,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,remdesivir,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,repaglinide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,rezvoglar,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,risperidone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,robitussin peak cold daytime cold + flu,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,robitussin peak cold nighttime cold + flu,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,robitussin peak cold nighttime nasal relief,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,rosiglitazone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,rosuvastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,rosuvastatin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,roszet,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,roweepra,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,roweepra xr,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ru-hist d,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ru-hist forte,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ryaltris,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,rybelsus,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ryclora,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,rymed,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,rynex pe,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,salsalate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,saphris,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,saxagliptin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,saxenda,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,secuado,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,seglentis,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,segluromet,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,selegiline,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,semaglutide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,semglee,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,semprex-d,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,septra,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,septra,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,septra ds,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,septra ds,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,sertraline,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,sildenafil,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,simvastatin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,simvastatin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,sinus & allergy pe,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,sitagliptin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,soliqua,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,spironolactone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,spravato,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,steglatro,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,steglujan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,sudafed pe cold & cough,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,sudafed pe head congestion + pain,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,sudafed pe head congestion + pain,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,sudafed pe pressure+pain+cold,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,sudafed pe pressure+pain+cough,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,sudafed pe severe cold,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,sudafed pe sinus & allergy,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,sudogest sinus & allergy,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,sufentanil,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,sulfamethoxazole / trimethoprim,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,sulfamethoxazole / trimethoprim,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,sulfatrim pediatric,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,sulfatrim pediatric,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,sulindac,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,sutan-dm,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,suvorexant,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,syeda,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,syeda,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,symbyax,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,symfi,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,symfi lo,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,symlin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,symlin pen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,symlinpen 120,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,symlinpen 60,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,synjardy,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,synjardy xr,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tadalafil,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tannic-12 s,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tanzeum,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tapentadol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,targadox,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,targadox,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tarka,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,tarka,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tazarotene,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,tazorac,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,tekturna hct,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,tekturna hct,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,telmisartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,telmisartan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,temazepam,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,temazepam,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tenoretic,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,tenoretic,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tenoretic 100,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,tenoretic 100,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tenoretic 50,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,tenoretic 50,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,terazosin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tetracycline,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,theracaps multi-symptom cough & cold reliever,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,theraflu daytime severe cold & cough,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,theraflu flu & sore throat,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,theraflu nighttime severe cold & cough,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,theraflu nighttime severe cold & cough caplets,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,theraflu sinus & cold,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,theraflu warming relief daytime severe cold & cough,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,theraflu warming relief nighttime severe cold & cough,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,thioridazine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,thiotepa,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,thiothixene,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tiagabine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tigecycline,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,timolol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tirzepatide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tobi,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,tobramycin,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,tolmetin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tolterodine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,topiramate,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,topiramate,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,topotecan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,toprol-xl,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,torasemide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,toujeo max solostar,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,toujeo solostar,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tramadol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,trandolapril,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,trandolapril / verapamil,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,trandolapril / verapamil,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tranxene,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tranxene t-tab,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tranylcypromine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,trazodone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tresiba,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,treximet,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,trezix,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tri-estarylla,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,tri-estarylla,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tri-linyah,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,tri-linyah,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tri-lo-marzia,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,tri-lo-marzia,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tri-previfem,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,tri-previfem,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tri-sprintec,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,tri-sprintec,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,triaminic multi-symptom fever,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,triaminic softchews cough & sore throat,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,triazolam,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,triazolam,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tribenzor,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,tribenzor,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tricode gf,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,trifluoperazine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,trijardy xr,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,trimipramine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,triumeq,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,triumeq pd,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,trizivir,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,trospium,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,trudhesa,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,trulicity,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tusnel c,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tussicaps,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tussionex pennkinetic,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tuzistra xr,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,twynsta,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,twynsta,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tylenol 8 hour,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tylenol allergy multi-symptom,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tylenol arthritis pain,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tylenol children’s cold + cough + runny nose,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tylenol children’s cold + cough + sore throat,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tylenol children’s cold + flu,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tylenol cold,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tylenol cold & cough nighttime,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tylenol cold & flu severe,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tylenol cold max day,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tylenol cold multi-symptom nighttime,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tylenol cold multi-symptom nighttime liquid,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tylenol cold multi-symptom severe,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tylenol cough & sore throat nightime,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tylenol cough and sore throat daytime,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tylenol plus children's cold,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tylenol pm,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tylenol sinus congestion & pain nighttime,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,tylophen,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ultracet,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,unisom sleepmelts,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,up and up anti-diarrheal solution,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,urelle,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,uretron ds,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,uribel,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,urimar-t,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,urin d/s,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,urised,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,uro-458,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,uro-mp,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,uro-sp,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,uroav-81,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,uroav-b,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,urogesic blue,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ustell,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,uta,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,uticap,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,utira-c,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,utrona-c,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,valproic acid,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,valproic acid,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,valsartan,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,valtoco,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,valtoco,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vanacof,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vanquish,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vardenafil,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vaseretic,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,vaseretic,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,veklury,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,venlafaxine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,verapamil,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vi-sudo,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vicks dayquil cold & flu relief,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vicks dayquil severe cold & flu,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vicks formula 44 custom care cough & cold pm,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vicks nyquil cold & flu nighttime relief,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vicks nyquil cold & flu nighttime relief (alcohol free),Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vicks nyquil d cold and flu nighttime relief,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vicks nyquil severe cold & flu,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,victoza,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vigabatrin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vilamit mb,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vilazodone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vilevev mb,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vimovo,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vinblastine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,vincristine,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,virtussin dac,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vortioxetine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,vytorin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,vytorin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,wegovy,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,xcopri,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,xigduo xr,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,xodol,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,xolox,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,xultophy,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,yasmin,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,yasmin,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,yaz,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,yaz,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,zaleplon,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,zarah,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,zarah,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,zestoretic,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,zestoretic,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ziac,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ziconotide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ziprasidone,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,zodryl dac,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,zoledronic acid,Pregnancy,Pregnancy Category D: evidence of fetal risk.
+Drug,zolmitriptan,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,zolpidem,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,zolpimist,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,zonalon,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,zonisamide,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,ztalmy,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,zumandimine,Pregnancy,Pregnancy Category X: evidence of fetal risk.
+Drug,zumandimine,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,zyfrel,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,zyprexa intramuscular,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,zyrtec-d,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,zyrtec-d 12 hour,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
+Drug,zzzquil,Alcohol Use,Drugs.com flags an interaction between this drug and alcohol.
