@@ -80,6 +80,7 @@ pytest
 | `tests/test_verdict.py` | verdict rules DR-01..DR-05 | nothing |
 | `tests/test_inference.py` | the Cypher rules against the real graph | Neo4j |
 | `tests/test_website.py` | the Streamlit app in a headless browser | Neo4j, Chromium |
+| `tests/test_ontology.py` | the OWL export, and that a reasoner reaches the app's verdicts | Java for the reasoner part |
 
 Tests that need Neo4j are skipped when it is not running.
 
@@ -130,6 +131,58 @@ A candidate must treat a condition the new drug treats. It is left out if it
 The rest are ranked: single-ingredient drugs first, then drugs present in both
 datasets, then OTC availability, then fewest Moderate interactions, then name.
 At most 10 are returned, one row per drug.
+
+## Ontology (Protege)
+
+The same model is also available as an OWL ontology, `ontology/pharmaguard.owl`,
+so it can be opened and reasoned over in [Protege](https://protege.stanford.edu/).
+Regenerate it from the processed CSVs with:
+
+```bash
+python scripts/03_export_ontology.py
+```
+
+| Graph | Ontology |
+| --- | --- |
+| node labels `Drug`, `DrugClass`, `MedicalCondition`, `SideEffect` | classes with the same names; every node is an individual |
+| `BELONGS_TO`, `TREATS`, `HAS_ADVERSE_EFFECT`, `CONTRAINDICATED_FOR` | object properties `belongsTo`, `treats`, `hasAdverseEffect`, `contraindicatedFor` |
+| `INTERACTS_WITH` with a `severity` property | symmetric `interactsWith` with sub-properties `criticallyInteractsWith` and `moderatelyInteractsWith` |
+| a request to the engine | a `PrescriptionCase` individual with `hasCondition`, `hasCurrentDrug`, `hasNewDrug` |
+| verdict | inferred classes `CriticalCase` and `WarningCase` |
+
+The rules are written in SWRL:
+
+| Rule | SWRL |
+| --- | --- |
+| IR-03 | `Drug(?d) ^ belongsTo(?d, ?c) ^ contraindicatedFor(?c, ?m) -> contraindicatedFor(?d, ?m)` |
+| IR-01, DR-01 | `hasNewDrug(?x, ?n) ^ hasCurrentDrug(?x, ?c) ^ criticallyInteractsWith(?n, ?c) -> CriticalCase(?x) ^ interactionAlert(?x, ?c)` |
+| IR-01, DR-03 | `hasNewDrug(?x, ?n) ^ hasCurrentDrug(?x, ?c) ^ moderatelyInteractsWith(?n, ?c) -> WarningCase(?x) ^ interactionAlert(?x, ?c)` |
+| IR-02, DR-02 | `hasNewDrug(?x, ?n) ^ hasCondition(?x, ?m) ^ contraindicatedFor(?n, ?m) -> CriticalCase(?x) ^ contraindicationAlert(?x, ?m)` |
+| IR-04, DR-04 | `hasNewDrug(?x, ?n) ^ hasCurrentDrug(?x, ?c) ^ hasAdverseEffect(?n, ?s) ^ hasAdverseEffect(?c, ?s) -> WarningCase(?x) ^ sharedAdverseEffect(?x, ?s)` |
+
+To see them work in Protege:
+
+1. File > Open, choose `ontology/pharmaguard.owl`.
+2. Reasoner > HermiT, then Reasoner > Start reasoner (about a minute).
+3. In the Entities tab open Classes > `PrescriptionCase` > `CriticalCase`. The
+   inferred members are the example cases the web app also flags as critical.
+4. Open the individual `case_asthma_propranolol`: the inferred `contraindicationAlert`
+   is Asthma, reached through the class "Non-cardioselective beta blockers".
+5. Window > Tabs > SWRLTab lists the five rules.
+
+To check another prescription, add a `PrescriptionCase` individual, give it
+`hasNewDrug`, `hasCurrentDrug` and `hasCondition` values, and run the reasoner again.
+
+What the ontology leaves out:
+
+- By default only the interactions between the drugs of the example cases are
+  exported, so the file stays quick to open. Use `--interactions critical` (12,997)
+  or `--interactions all` (191,135) for more; reasoning gets much slower.
+- IR-05 (alternatives) and the `Safe` verdict are not SWRL rules. Both need
+  "nothing was found", and OWL reasoning is open-world: missing facts are unknown,
+  not false. A case with no alert is simply not classified.
+- A case with both kinds of finding is a member of both `CriticalCase` and
+  `WarningCase`; the app reports only the more severe one.
 
 ## Known limits
 
